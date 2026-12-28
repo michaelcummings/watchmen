@@ -1,0 +1,1442 @@
+[
+  {
+    "slug": "nature",
+    "name": "Nature",
+    "org": "Springer Nature",
+    "category": "journal",
+    "homepage": "https://www.nature.com/",
+    "probe_url": "https://www.nature.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Nature and Nature Portfolio journals; flagship multidisciplinary",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.nature.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "springer-link",
+    "name": "SpringerLink",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://link.springer.com/",
+    "probe_url": "https://link.springer.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Millions of journal articles and book chapters across all fields",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://link.springer.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "springer",
+    "name": "Springer",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://www.springer.com/",
+    "probe_url": "https://www.springer.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Main Springer imprint site; journals and books",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.springer.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "springernature",
+    "name": "Springer Nature (corporate)",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://www.springernature.com/",
+    "probe_url": "https://www.springernature.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Corporate site of one of the largest research publishers",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.springernature.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "biomedcentral",
+    "name": "BioMed Central",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://www.biomedcentral.com/",
+    "probe_url": "https://www.biomedcentral.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Hundreds of open-access biomedical journals",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.biomedcentral.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "springeropen",
+    "name": "SpringerOpen",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://www.springeropen.com/",
+    "probe_url": "https://www.springeropen.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Open-access journals across science and humanities",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.springeropen.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "scientific-reports",
+    "name": "Scientific Reports",
+    "org": "Springer Nature",
+    "category": "journal",
+    "homepage": "https://www.nature.com/srep/",
+    "probe_url": "https://www.nature.com/srep/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Very high-volume open-access journal on nature.com",
+    "observed": {
+      "at": "2026-12-28T02:04:57Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.nature.com/srep/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "bmc-medicine",
+    "name": "BMC Medicine",
+    "org": "Springer Nature",
+    "category": "journal",
+    "homepage": "https://bmcmedicine.biomedcentral.com/",
+    "probe_url": "https://bmcmedicine.biomedcentral.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Flagship BMC journal on its own subdomain",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://bmcmedicine.biomedcentral.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "genome-biology",
+    "name": "Genome Biology",
+    "org": "Springer Nature",
+    "category": "journal",
+    "homepage": "https://genomebiology.biomedcentral.com/",
+    "probe_url": "https://genomebiology.biomedcentral.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Leading genomics journal on a BMC subdomain",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://genomebiology.biomedcentral.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "palgrave",
+    "name": "Palgrave Macmillan",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://www.palgrave.com/",
+    "probe_url": "https://www.palgrave.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major humanities and social science book and journal imprint",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.palgrave.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "apress",
+    "name": "Apress",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://www.apress.com/",
+    "probe_url": "https://www.apress.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Technical and computing book imprint",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.apress.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "springer-nature-experiments",
+    "name": "Springer Nature Experiments",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://experiments.springernature.com/",
+    "probe_url": "https://experiments.springernature.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Laboratory protocols and methods search",
+    "observed": {
+      "at": "2026-12-28T02:06:30Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://experiments.springernature.com/",
+      "note": "503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "springer-nature-api",
+    "name": "Springer Nature API",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://dev.springernature.com/",
+    "probe_url": "https://api.springernature.com/meta/v2/json?q=doi:10.1038/nature14539",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Programmatic access to Springer Nature metadata and open access content",
+    "observed": {
+      "at": "2026-12-28T02:04:57Z",
+      "state": "down",
+      "http": 502,
+      "final_url": "https://api.springernature.com/meta/v2/json?q=doi:10.1038/nature14539",
+      "note": "502 \"Server Error... Please try again in 30 seconds\" on /meta/v2 and /openaccess without an API key; root also 502"
+    }
+  },
+  {
+    "slug": "springer-nature-author-services",
+    "name": "Springer Nature Author Services",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://authorservices.springernature.com/",
+    "probe_url": "https://authorservices.springernature.com/",
+    "expect": "English Language Editing",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Author editing services; shows which Springer Nature properties still answer",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://authorservices.springernature.com/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "springer-nature-communities",
+    "name": "Research Communities by Springer Nature",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://communities.springernature.com/",
+    "probe_url": "https://communities.springernature.com/",
+    "expect": "Research Communities",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Researcher community site; shows which Springer Nature properties still answer",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://communities.springernature.com/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "springer-nature-support",
+    "name": "Springer Nature Support",
+    "org": "Springer Nature",
+    "category": "publisher",
+    "homepage": "https://support.springernature.com/en/support/home",
+    "probe_url": "https://support.springernature.com/",
+    "expect": "Libraries and Institutions",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Help centre for authors, readers and libraries",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://support.springernature.com/en/support/home",
+      "note": "200, normal help centre"
+    }
+  },
+  {
+    "slug": "scientific-american",
+    "name": "Scientific American",
+    "org": "Springer Nature",
+    "category": "journal",
+    "homepage": "https://www.scientificamerican.com/",
+    "probe_url": "https://www.scientificamerican.com/",
+    "expect": "Issue Archive",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major science magazine in the Springer Nature group",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.scientificamerican.com/",
+      "note": "200, normal site (CloudFront)"
+    }
+  },
+  {
+    "slug": "sciencedirect",
+    "name": "ScienceDirect",
+    "org": "Elsevier (RELX)",
+    "category": "publisher",
+    "homepage": "https://www.sciencedirect.com/",
+    "probe_url": "https://www.sciencedirect.com/",
+    "expect": null,
+    "alt_probe_url": "https://rss.sciencedirect.com/publication/science/00928674",
+    "alt_expect": "ScienceDirect Publication",
+    "status_page": null,
+    "why": "Elsevier's platform; thousands of journals, largest full-text source",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.sciencedirect.com/",
+      "note": "403 with cf-mitigated: challenge; page titled \"ScienceDirect\""
+    }
+  },
+  {
+    "slug": "cell-press",
+    "name": "Cell Press",
+    "org": "Elsevier (RELX)",
+    "category": "journal",
+    "homepage": "https://www.cell.com/",
+    "probe_url": "https://www.cell.com/",
+    "expect": null,
+    "alt_probe_url": "https://www.cell.com/cell/current.rss",
+    "alt_expect": "<title>Cell</title>",
+    "status_page": null,
+    "why": "Cell and sister journals; flagship life science",
+    "observed": {
+      "at": "2026-12-28T02:04:23Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.cell.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "the-lancet",
+    "name": "The Lancet",
+    "org": "Elsevier (RELX)",
+    "category": "journal",
+    "homepage": "https://www.thelancet.com/",
+    "probe_url": "https://www.thelancet.com/",
+    "expect": null,
+    "alt_probe_url": "https://www.thelancet.com/rssfeed/lancet_current.xml",
+    "alt_expect": "<title>The Lancet</title>",
+    "status_page": null,
+    "why": "Flagship medical journal family",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.thelancet.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "wiley-online-library",
+    "name": "Wiley Online Library",
+    "org": "Wiley",
+    "category": "publisher",
+    "homepage": "https://onlinelibrary.wiley.com/",
+    "probe_url": "https://onlinelibrary.wiley.com/",
+    "expect": null,
+    "alt_probe_url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "alt_expect": "Table of Contents",
+    "status_page": null,
+    "why": "1,500+ journals across all fields",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://onlinelibrary.wiley.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "agu-publications",
+    "name": "AGU Publications",
+    "org": "American Geophysical Union / Wiley",
+    "category": "publisher",
+    "homepage": "https://agupubs.onlinelibrary.wiley.com/",
+    "probe_url": "https://agupubs.onlinelibrary.wiley.com/",
+    "expect": null,
+    "alt_probe_url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
+    "alt_expect": "Geophysical Research Letters",
+    "status_page": null,
+    "why": "Core Earth and space science journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://agupubs.onlinelibrary.wiley.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "taylor-francis-online",
+    "name": "Taylor & Francis Online",
+    "org": "Taylor & Francis (Informa)",
+    "category": "publisher",
+    "homepage": "https://www.tandfonline.com/",
+    "probe_url": "https://www.tandfonline.com/",
+    "expect": null,
+    "alt_probe_url": "https://www.tandfonline.com/feed/rss/tjsm20",
+    "alt_expect": "Table of Contents",
+    "status_page": null,
+    "why": "2,500+ journals, strong in social sciences",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.tandfonline.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "sage-journals",
+    "name": "Sage Journals",
+    "org": "Sage",
+    "category": "publisher",
+    "homepage": "https://journals.sagepub.com/",
+    "probe_url": "https://journals.sagepub.com/",
+    "expect": null,
+    "alt_probe_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=asra&type=etoc&feed=rss",
+    "alt_expect": "SAGE Publications",
+    "status_page": null,
+    "why": "1,000+ journals, social sciences and medicine",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://journals.sagepub.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "oxford-academic",
+    "name": "Oxford Academic",
+    "org": "Oxford University Press",
+    "category": "publisher",
+    "homepage": "https://academic.oup.com/",
+    "probe_url": "https://academic.oup.com/",
+    "expect": null,
+    "alt_probe_url": "https://academic.oup.com/rss/site_5127/3091.xml",
+    "alt_expect": "Nucleic Acids Research",
+    "status_page": null,
+    "why": "Hundreds of society journals and OUP books",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://academic.oup.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "cambridge-core",
+    "name": "Cambridge Core",
+    "org": "Cambridge University Press",
+    "category": "publisher",
+    "homepage": "https://www.cambridge.org/core",
+    "probe_url": "https://www.cambridge.org/core",
+    "expect": "The home of academic content",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major university press journals and books platform",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.cambridge.org/core",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "science",
+    "name": "Science",
+    "org": "AAAS",
+    "category": "journal",
+    "homepage": "https://www.science.org/",
+    "probe_url": "https://www.science.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+    "alt_expect": "AAAS: Science",
+    "status_page": null,
+    "why": "Flagship multidisciplinary journal",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.science.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "pnas",
+    "name": "PNAS",
+    "org": "National Academy of Sciences",
+    "category": "journal",
+    "homepage": "https://www.pnas.org/",
+    "probe_url": "https://www.pnas.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=PNAS",
+    "alt_expect": "National Academy of Sciences",
+    "status_page": null,
+    "why": "High-volume flagship multidisciplinary journal",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.pnas.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "acs-publications",
+    "name": "ACS Publications",
+    "org": "American Chemical Society",
+    "category": "publisher",
+    "homepage": "https://pubs.acs.org/",
+    "probe_url": "https://pubs.acs.org/",
+    "expect": null,
+    "alt_probe_url": "https://pubs.acs.org/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Leading chemistry journals",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://pubs.acs.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge); its RSS feed was challenged too"
+    }
+  },
+  {
+    "slug": "rsc-publishing",
+    "name": "RSC Publishing",
+    "org": "Royal Society of Chemistry",
+    "category": "publisher",
+    "homepage": "https://pubs.rsc.org/",
+    "probe_url": "https://pubs.rsc.org/",
+    "expect": null,
+    "alt_probe_url": "http://feeds.rsc.org/rss/sc",
+    "alt_expect": "Chemical Science",
+    "status_page": null,
+    "why": "Leading chemistry journals and books",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://pubs.rsc.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "iopscience",
+    "name": "IOPscience",
+    "org": "IOP Publishing",
+    "category": "publisher",
+    "homepage": "https://iopscience.iop.org/",
+    "probe_url": "https://iopscience.iop.org/",
+    "expect": "Publishing partners",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Physics, materials and astronomy journals",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://iopscience.iop.org/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "ieee-xplore",
+    "name": "IEEE Xplore",
+    "org": "IEEE",
+    "category": "publisher",
+    "homepage": "https://ieeexplore.ieee.org/Xplore/home.jsp",
+    "probe_url": "https://ieeexplore.ieee.org/Xplore/home.jsp",
+    "expect": "View Purchased Documents",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://ieeexplore.statuspage.io/",
+    "why": "Primary electrical engineering and computing library",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ieeexplore.ieee.org/Xplore/home.jsp",
+      "note": "200, application shell with IEEE Xplore title and account menu"
+    }
+  },
+  {
+    "slug": "acm-digital-library",
+    "name": "ACM Digital Library",
+    "org": "Association for Computing Machinery",
+    "category": "publisher",
+    "homepage": "https://dl.acm.org/",
+    "probe_url": "https://dl.acm.org/",
+    "expect": null,
+    "alt_probe_url": "https://dl.acm.org/robots.txt",
+    "alt_expect": "Sitemap:",
+    "status_page": null,
+    "why": "Primary computer science library",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://dl.acm.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge); a guessed RSS feed URL returned 404"
+    }
+  },
+  {
+    "slug": "aps-journals",
+    "name": "APS Physical Review Journals",
+    "org": "American Physical Society",
+    "category": "publisher",
+    "homepage": "https://journals.aps.org/",
+    "probe_url": "https://journals.aps.org/",
+    "expect": "All Journals",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.aps.org/",
+    "why": "Physical Review family; core physics",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://journals.aps.org/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "aip-publishing",
+    "name": "AIP Publishing",
+    "org": "American Institute of Physics",
+    "category": "publisher",
+    "homepage": "https://pubs.aip.org/",
+    "probe_url": "https://pubs.aip.org/",
+    "expect": null,
+    "alt_probe_url": "https://pubs.aip.org/rss/site_1000043/1000024.xml",
+    "alt_expect": "Journal of Chemical Physics",
+    "status_page": null,
+    "why": "Applied and chemical physics journals",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://pubs.aip.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "nejm",
+    "name": "New England Journal of Medicine",
+    "org": "Massachusetts Medical Society",
+    "category": "journal",
+    "homepage": "https://www.nejm.org/",
+    "probe_url": "https://www.nejm.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss",
+    "alt_expect": "New England Journal of Medicine",
+    "status_page": null,
+    "why": "Flagship medical journal",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.nejm.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "jama-network",
+    "name": "JAMA Network",
+    "org": "American Medical Association",
+    "category": "journal",
+    "homepage": "https://jamanetwork.com/",
+    "probe_url": "https://jamanetwork.com/",
+    "expect": null,
+    "alt_probe_url": "https://jamanetwork.com/rss/site_3/67.xml",
+    "alt_expect": "JAMA Current Issue",
+    "status_page": null,
+    "why": "JAMA and specialty medical journals",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://jamanetwork.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "bmj",
+    "name": "The BMJ",
+    "org": "BMJ Group",
+    "category": "journal",
+    "homepage": "https://www.bmj.com/",
+    "probe_url": "https://www.bmj.com/",
+    "expect": null,
+    "alt_probe_url": "https://www.bmj.com/rss/recent.xml",
+    "alt_expect": "BMJ Recent Articles",
+    "status_page": null,
+    "why": "Flagship medical journal",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.bmj.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "plos",
+    "name": "PLOS",
+    "org": "Public Library of Science",
+    "category": "publisher",
+    "homepage": "https://plos.org/",
+    "probe_url": "https://plos.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.plos.org/search?q=title:cancer&rows=1",
+    "alt_expect": "numFound",
+    "status_page": null,
+    "why": "Pioneer open-access publisher",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://plos.org/",
+      "note": "Cloudflare \"Just a moment...\" page (403) on plos.org; journals.plos.org answered 200"
+    }
+  },
+  {
+    "slug": "plos-one",
+    "name": "PLOS One",
+    "org": "Public Library of Science",
+    "category": "journal",
+    "homepage": "https://journals.plos.org/plosone/",
+    "probe_url": "https://journals.plos.org/plosone/",
+    "expect": "Submission Guidelines",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Very high-volume open-access journal",
+    "observed": {
+      "at": "2026-12-28T02:04:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://journals.plos.org/plosone/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "frontiers",
+    "name": "Frontiers",
+    "org": "Frontiers Media",
+    "category": "publisher",
+    "homepage": "https://www.frontiersin.org/",
+    "probe_url": "https://www.frontiersin.org/",
+    "expect": "Where scientists empower society",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Large open-access publisher",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.frontiersin.org/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "mdpi",
+    "name": "MDPI",
+    "org": "MDPI",
+    "category": "publisher",
+    "homepage": "https://www.mdpi.com/",
+    "probe_url": "https://www.mdpi.com/",
+    "expect": "View Active Journals",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Very large open-access publisher, 400+ journals",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.mdpi.com/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "elife",
+    "name": "eLife",
+    "org": "eLife Sciences Publications",
+    "category": "journal",
+    "homepage": "https://elifesciences.org/",
+    "probe_url": "https://elifesciences.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.elifesciences.org/articles?per-page=1",
+    "alt_expect": "\"total\"",
+    "status_page": null,
+    "why": "Influential life science journal",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 406,
+      "final_url": "https://elifesciences.org/",
+      "note": "406 Not Acceptable with empty body to curl, on / and /about"
+    }
+  },
+  {
+    "slug": "wolters-kluwer-lww",
+    "name": "Wolters Kluwer / LWW Journals",
+    "org": "Wolters Kluwer",
+    "category": "publisher",
+    "homepage": "https://journals.lww.com/",
+    "probe_url": "https://journals.lww.com/",
+    "expect": "List of Journals",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Hundreds of medical and nursing journals",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ovid.com/browse",
+      "note": "journals.lww.com 301-redirects to www.ovid.com/browse (\"Browse: Ovid\"), 200"
+    }
+  },
+  {
+    "slug": "aha-journals",
+    "name": "AHA Journals",
+    "org": "American Heart Association / Wolters Kluwer",
+    "category": "publisher",
+    "homepage": "https://www.ahajournals.org/",
+    "probe_url": "https://www.ahajournals.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.ahajournals.org/robots.txt",
+    "alt_expect": "Sitemap:",
+    "status_page": null,
+    "why": "Circulation and core cardiology journals",
+    "observed": {
+      "at": "2026-12-28T02:04:27Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.ahajournals.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "ascopubs",
+    "name": "ASCO Publications",
+    "org": "American Society of Clinical Oncology",
+    "category": "publisher",
+    "homepage": "https://ascopubs.org/",
+    "probe_url": "https://ascopubs.org/",
+    "expect": null,
+    "alt_probe_url": "https://ascopubs.org/action/showFeed?type=etoc&feed=rss&jc=jco",
+    "alt_expect": "Journal of Clinical Oncology",
+    "status_page": null,
+    "why": "Journal of Clinical Oncology and others",
+    "observed": {
+      "at": "2026-12-28T02:04:27Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://ascopubs.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "karger",
+    "name": "Karger",
+    "org": "S. Karger AG",
+    "category": "publisher",
+    "homepage": "https://karger.com/",
+    "probe_url": "https://karger.com/",
+    "expect": null,
+    "alt_probe_url": "https://karger.com/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Medical and health science journals",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://karger.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "thieme",
+    "name": "Thieme Connect",
+    "org": "Thieme",
+    "category": "publisher",
+    "homepage": "https://www.thieme-connect.com/products/all/home.html",
+    "probe_url": "https://www.thieme-connect.com/products/all/home.html",
+    "expect": null,
+    "alt_probe_url": "https://www.thieme-connect.com/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Medicine and chemistry journals and books",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://www.thieme-connect.com/products/all/home.html",
+      "note": "200 but only a \"Please wait\" JavaScript challenge page"
+    }
+  },
+  {
+    "slug": "de-gruyter-brill",
+    "name": "De Gruyter Brill",
+    "org": "De Gruyter Brill",
+    "category": "publisher",
+    "homepage": "https://www.degruyterbrill.com/",
+    "probe_url": "https://www.degruyterbrill.com/",
+    "expect": "Committed to your research",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Large humanities and science publisher",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.degruyterbrill.com/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "brill",
+    "name": "Brill",
+    "org": "De Gruyter Brill",
+    "category": "publisher",
+    "homepage": "https://brill.com/",
+    "probe_url": "https://brill.com/",
+    "expect": null,
+    "alt_probe_url": "https://brill.com/sitemap.xml",
+    "alt_expect": "<sitemapindex",
+    "status_page": null,
+    "why": "Humanities and international law journals",
+    "observed": {
+      "at": "2026-12-28T02:04:27Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://brill.com/",
+      "note": "202 empty body, x-amzn-waf-action: challenge"
+    }
+  },
+  {
+    "slug": "emerald",
+    "name": "Emerald Insight",
+    "org": "Emerald Publishing",
+    "category": "publisher",
+    "homepage": "https://www.emerald.com/",
+    "probe_url": "https://www.emerald.com/",
+    "expect": null,
+    "alt_probe_url": "https://www.emerald.com/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Management and social science journals",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.emerald.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "annual-reviews",
+    "name": "Annual Reviews",
+    "org": "Annual Reviews",
+    "category": "publisher",
+    "homepage": "https://www.annualreviews.org/",
+    "probe_url": "https://www.annualreviews.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.annualreviews.org/robots.txt",
+    "alt_expect": "Sitemap:",
+    "status_page": null,
+    "why": "Highly cited review journals",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.annualreviews.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "royal-society-publishing",
+    "name": "Royal Society Publishing",
+    "org": "The Royal Society",
+    "category": "publisher",
+    "homepage": "https://royalsocietypublishing.org/",
+    "probe_url": "https://royalsocietypublishing.org/",
+    "expect": null,
+    "alt_probe_url": "https://royalsocietypublishing.org/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Oldest scientific journal publisher",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://royalsocietypublishing.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "cshl-press",
+    "name": "Cold Spring Harbor Laboratory Press",
+    "org": "Cold Spring Harbor Laboratory",
+    "category": "publisher",
+    "homepage": "https://www.cshlpress.com/",
+    "probe_url": "https://www.cshlpress.com/",
+    "expect": "Cold Spring Harbor Laboratory Press",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Life science journals, protocols and manuals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.cshlpress.com/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "genes-and-development",
+    "name": "Genes & Development",
+    "org": "Cold Spring Harbor Laboratory Press",
+    "category": "journal",
+    "homepage": "https://genesdev.cshlp.org/",
+    "probe_url": "https://genesdev.cshlp.org/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Flagship CSHL journal host (cshlp.org)",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://genesdev.cshlp.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "uchicago-press-journals",
+    "name": "University of Chicago Press Journals",
+    "org": "University of Chicago Press",
+    "category": "publisher",
+    "homepage": "https://www.journals.uchicago.edu/",
+    "probe_url": "https://www.journals.uchicago.edu/",
+    "expect": null,
+    "alt_probe_url": "https://www.journals.uchicago.edu/action/showFeed?type=etoc&feed=rss&jc=ajs",
+    "alt_expect": "American Journal of Sociology",
+    "status_page": null,
+    "why": "Key social science and humanities journals",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.journals.uchicago.edu/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "mit-press-direct",
+    "name": "MIT Press Direct",
+    "org": "MIT Press",
+    "category": "publisher",
+    "homepage": "https://direct.mit.edu/",
+    "probe_url": "https://direct.mit.edu/",
+    "expect": null,
+    "alt_probe_url": "https://direct.mit.edu/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "MIT Press journals and books",
+    "observed": {
+      "at": "2026-12-28T02:04:25Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://direct.mit.edu/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "project-muse",
+    "name": "Project MUSE",
+    "org": "Johns Hopkins University Press",
+    "category": "publisher",
+    "homepage": "https://muse.jhu.edu/",
+    "probe_url": "https://muse.jhu.edu/",
+    "expect": "Institutional Login",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Core humanities and social science platform",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://muse.jhu.edu/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "ams-publications",
+    "name": "AMS Publications",
+    "org": "American Mathematical Society",
+    "category": "publisher",
+    "homepage": "https://www.ams.org/journals",
+    "probe_url": "https://www.ams.org/journals",
+    "expect": null,
+    "alt_probe_url": "https://pubs.ams.org/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Core mathematics journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://pubs.ams.org/journals",
+      "note": "pubs.ams.org \"Verifying your connection\" page (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "siam",
+    "name": "SIAM Publications",
+    "org": "Society for Industrial and Applied Mathematics",
+    "category": "publisher",
+    "homepage": "https://epubs.siam.org/",
+    "probe_url": "https://epubs.siam.org/",
+    "expect": null,
+    "alt_probe_url": "https://epubs.siam.org/action/showFeed?type=etoc&feed=rss&jc=smjmap",
+    "alt_expect": "SIAM Journal",
+    "status_page": null,
+    "why": "Core applied mathematics journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://epubs.siam.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "asm-journals",
+    "name": "ASM Journals",
+    "org": "American Society for Microbiology",
+    "category": "publisher",
+    "homepage": "https://journals.asm.org/",
+    "probe_url": "https://journals.asm.org/",
+    "expect": null,
+    "alt_probe_url": "https://journals.asm.org/robots.txt",
+    "alt_expect": "Sitemap:",
+    "status_page": null,
+    "why": "Core microbiology journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://journals.asm.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "optica",
+    "name": "Optica Publishing Group",
+    "org": "Optica",
+    "category": "publisher",
+    "homepage": "https://opg.optica.org/",
+    "probe_url": "https://opg.optica.org/",
+    "expect": "Optics &amp; Photonics Topics",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Core optics and photonics journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://opg.optica.org/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "copernicus",
+    "name": "Copernicus Publications",
+    "org": "Copernicus GmbH",
+    "category": "publisher",
+    "homepage": "https://publications.copernicus.org/",
+    "probe_url": "https://publications.copernicus.org/",
+    "expect": "Open-access journals",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Leading open-access geoscience journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://publications.copernicus.org/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "f1000research",
+    "name": "F1000Research",
+    "org": "Taylor & Francis (F1000)",
+    "category": "publisher",
+    "homepage": "https://f1000research.com/",
+    "probe_url": "https://f1000research.com/",
+    "expect": "Submit your Research",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Open peer review publishing platform",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://f1000research.com/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "peerj",
+    "name": "PeerJ",
+    "org": "PeerJ",
+    "category": "publisher",
+    "homepage": "https://peerj.com/",
+    "probe_url": "https://peerj.com/",
+    "expect": "committed to open",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Open-access life and environmental science journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://peerj.com/",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "hindawi",
+    "name": "Hindawi",
+    "org": "Wiley",
+    "category": "publisher",
+    "homepage": "https://www.hindawi.com/",
+    "probe_url": "https://www.hindawi.com/",
+    "expect": null,
+    "alt_probe_url": "https://www.hindawi.com/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Legacy open-access portfolio, widely cited URLs",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.hindawi.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "jmir",
+    "name": "JMIR Publications",
+    "org": "JMIR Publications",
+    "category": "publisher",
+    "homepage": "https://www.jmir.org/",
+    "probe_url": "https://www.jmir.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.jmir.org/feed/atom",
+    "alt_expect": "Journal of Medical Internet Research",
+    "status_page": null,
+    "why": "Leading digital health journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://www.jmir.org/",
+      "note": "202 empty body, x-amzn-waf-action: challenge"
+    }
+  },
+  {
+    "slug": "embo-press",
+    "name": "EMBO Press",
+    "org": "EMBO / Springer Nature",
+    "category": "publisher",
+    "homepage": "https://www.embopress.org/",
+    "probe_url": "https://www.embopress.org/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Leading molecular biology journals",
+    "observed": {
+      "at": "2026-12-28T02:04:27Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://link.springer.com/partners/embo-press",
+      "note": "www.embopress.org redirects to link.springer.com/partners/embo-press, which returned 503 \"This Springer Nature service is currently unavailable... Error details: 503 Backend is unhealthy\""
+    }
+  },
+  {
+    "slug": "company-of-biologists",
+    "name": "The Company of Biologists",
+    "org": "The Company of Biologists",
+    "category": "publisher",
+    "homepage": "https://journals.biologists.com/",
+    "probe_url": "https://journals.biologists.com/",
+    "expect": null,
+    "alt_probe_url": "https://journals.biologists.com/rss/site_1000005/1000005.xml",
+    "alt_expect": "Development Current Issue",
+    "status_page": null,
+    "why": "Development, J Cell Science and related journals",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://journals.biologists.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (403, cf-mitigated: challenge)"
+    }
+  },
+  {
+    "slug": "aea-journals",
+    "name": "AEA Journals",
+    "org": "American Economic Association",
+    "category": "publisher",
+    "homepage": "https://www.aeaweb.org/journals",
+    "probe_url": "https://www.aeaweb.org/journals",
+    "expect": "AEA Journals",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "American Economic Review and core economics journals",
+    "observed": {
+      "at": "2026-12-28T02:04:27Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.aeaweb.org/journals",
+      "note": "200, normal site"
+    }
+  },
+  {
+    "slug": "apa-psycnet",
+    "name": "APA PsycNet",
+    "org": "American Psychological Association",
+    "category": "publisher",
+    "homepage": "https://psycnet.apa.org/",
+    "probe_url": "https://psycnet.apa.org/",
+    "expect": null,
+    "alt_probe_url": "https://psycnet.apa.org/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Primary psychology literature database",
+    "observed": {
+      "at": "2026-12-28T02:04:26Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://psycnet.apa.org/",
+      "note": "200 but only an Imperva Incapsula challenge iframe"
+    }
+  },
+  {
+    "slug": "jci",
+    "name": "Journal of Clinical Investigation",
+    "org": "American Society for Clinical Investigation",
+    "category": "journal",
+    "homepage": "https://www.jci.org/",
+    "probe_url": "https://www.jci.org/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major biomedical research journal",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "down",
+      "http": null,
+      "final_url": "https://www.jci.org/",
+      "note": "curl (28) connection timed out after 25 s on three tries"
+    }
+  }
+]

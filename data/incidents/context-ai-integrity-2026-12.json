@@ -1,0 +1,652 @@
+{
+  "title": "Background: AI audits of published papers and the outage claims, October to December 2026",
+  "events": [
+    {
+      "at": "2026-10-23",
+      "event": "A researcher posted on Bluesky about matching data in a published scatterplot to a NumPy random-number sequence with seed 42, and reported it on PubPeer. Elton later described this as an origin of the method.",
+      "actors": [
+        "Matteo Lisi",
+        "PubPeer"
+      ],
+      "source": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-10-31",
+      "event": "Retraction Watch linked to a Nature news report that a publisher had pulled 1,400 conference papers on one day. The listing does not tie this to an AI audit, and the Nature report could not be opened because the site is offline.",
+      "actors": [
+        "Retraction Watch",
+        "Nature news"
+      ],
+      "source": "https://retractionwatch.com/2026/10/31/weekend-reads-mega-journal-on-hold-at-pubmed-1-billion-lawsuit-against-elsevier-tossed-i-used-ai-to-fake-a-scientific-paper/",
+      "kind": "news"
+    },
+    {
+      "at": "2026-11-24",
+      "event": "Frontiers told Dan Elton that it would retract a liver-cancer meta-analysis whose table matched random-number output, by Elton’s account.",
+      "actors": [
+        "Dan Elton",
+        "Metascience Observatory",
+        "Frontiers"
+      ],
+      "source": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-07",
+      "event": "Casey Handmer posted that AI could now find improper image reuse quickly. Futurism later reported Handmer’s image checks of Alzheimer’s research.",
+      "actors": [
+        "Casey Handmer"
+      ],
+      "source": "https://x.com/CJHandmer/status/2129832279635882406",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-10",
+      "event": "Blacklight Science published a list of 500 papers in which numbers presented as data match random-number generator output. It said it made no claims about intent.",
+      "actors": [
+        "Blacklight Science",
+        "Derik Kauffman"
+      ],
+      "source": "https://blacklight.science/posts/papers-report-rng-data/",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-10",
+      "event": "The Metascience Observatory released a list of 380 papers with similar matches, 147 of them also on the Blacklight list. About 30 had been reviewed in detail by a person.",
+      "actors": [
+        "Metascience Observatory",
+        "Dan Elton"
+      ],
+      "source": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-11",
+      "event": "Frontiers in Nuclear Medicine published the retraction notice for the liver-cancer meta-analysis. It cites a failure to provide raw data or a satisfactory explanation.",
+      "actors": [
+        "Frontiers"
+      ],
+      "source": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-12",
+      "event": "Nobel laureate David Baker acknowledged data abnormalities in a 2026 Nature paper, apologised and thanked Blacklight.",
+      "actors": [
+        "David Baker",
+        "Institute for Protein Design"
+      ],
+      "source": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-14",
+      "event": "STAT reported more than 700 papers flagged in total, including 168 in Nature Communications on the Blacklight list. Springer Nature’s research integrity director told STAT that substantiated concerns would lead to editorial action.",
+      "actors": [
+        "STAT",
+        "Springer Nature",
+        "Chris Graf"
+      ],
+      "source": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+      "kind": "news"
+    },
+    {
+      "at": "2026-12-15",
+      "event": "Science Audit began its own AI screening of published data files. By 26 December it reported inconsistencies reproduced by a second AI system in at least 5,200 papers. It says a listing does not indicate fraud.",
+      "actors": [
+        "Science Audit"
+      ],
+      "source": "https://scienceaudit.ai",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-17",
+      "event": "Baker’s institute reported potential concerns in three more papers after an AI review of over 200 of its own papers.",
+      "actors": [
+        "David Baker",
+        "Institute for Protein Design"
+      ],
+      "source": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-17",
+      "event": "Nature’s news team reported that Springer Nature, PLOS, Frontiers and Taylor & Francis were starting to look into the flagged papers. The original is offline, so this rests on later reports of it.",
+      "actors": [
+        "Springer Nature",
+        "PLOS",
+        "Frontiers",
+        "Taylor & Francis"
+      ],
+      "source": "https://news.sulat.com/2026/12/27/ai-science-paper-audits",
+      "kind": "news"
+    },
+    {
+      "at": "2026-12-17",
+      "event": "STAT reported objections from scientists, including one who said a flagged graph was a disclosed illustration made with simulated data. Blacklight updated and corrected entries the same day.",
+      "actors": [
+        "STAT",
+        "Alexander Tsankov",
+        "Blacklight Science"
+      ],
+      "source": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+      "kind": "news"
+    },
+    {
+      "at": "2026-12-19",
+      "event": "Elsevier began retracting 21 papers from one finance journal, continuing to 23 December. The notices cite an editor’s conflict of interest, not AI findings or faked data.",
+      "actors": [
+        "Elsevier"
+      ],
+      "source": "https://news.sulat.com/2026/12/28/elsevier-finance-retractions/",
+      "kind": "news"
+    },
+    {
+      "at": "2026-12-20",
+      "event": "A computational social scientist published a critique arguing that several flagged cases were harmless, and that Blacklight had corrected at least one entry.",
+      "actors": [
+        "Joe Bak-Coleman"
+      ],
+      "source": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-21",
+      "event": "STAT reported that critics of science were using the \"Great AI Audit\" to sow doubt, and that many flagged issues were minor.",
+      "actors": [
+        "STAT"
+      ],
+      "source": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/",
+      "kind": "news"
+    },
+    {
+      "at": "2026-12-22",
+      "event": "Harvard Dataverse stopped registering new DOIs and users logged errors, according to CASRAI. Harvard’s status page gives no cause.",
+      "actors": [
+        "Harvard Dataverse"
+      ],
+      "source": "https://casrai.org/news/harvard-dataverse-offline-january-2027",
+      "kind": "news"
+    },
+    {
+      "at": "2026-12-23",
+      "event": "Nature published a study estimating more than 100,000 AI-fabricated citations in 2025 papers. It analysed citations and is not an audit of data fraud.",
+      "actors": [
+        "Nature",
+        "Cornell",
+        "UCLA",
+        "UC Berkeley"
+      ],
+      "source": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "kind": "news"
+    },
+    {
+      "at": "2026-12-24",
+      "event": "Springer Nature sites went offline. The company attributes this to a cybersecurity incident uncovered that day.",
+      "actors": [
+        "Springer Nature"
+      ],
+      "source": "https://x.com/SpringerNature/status/2137283649468846143",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-26",
+      "event": "Posts summarising the AI audits spread widely on X. One had more than a million views; it did not mention the outages.",
+      "actors": [
+        "@aisearchio"
+      ],
+      "source": "https://x.com/aisearchio/status/2136685834460135556",
+      "kind": "social"
+    },
+    {
+      "at": "2026-12-27T02:01:55Z",
+      "event": "A Hacker News comment described \"rampant speculation\" that the Harvard Dataverse outage was linked to AI fraud searches. This is the earliest text making the link that was found.",
+      "actors": [
+        "Hacker News user A_D_E_P_T"
+      ],
+      "source": "https://news.ycombinator.com/item?id=51069136",
+      "kind": "social"
+    },
+    {
+      "at": "2026-12-27T05:52:28Z",
+      "event": "Mike Cernovich posted that Harvard had taken \"many of its journals offline\" because AI had found fraud, calling it a cover-up.",
+      "actors": [
+        "Mike Cernovich"
+      ],
+      "source": "https://x.com/Cernovich/status/2137064047615131801",
+      "kind": "social"
+    },
+    {
+      "at": "2026-12-27T20:25:05Z",
+      "event": "Springer Nature posted that there was no evidence that research records had been impacted and that phased restoration was expected in the coming week.",
+      "actors": [
+        "Springer Nature"
+      ],
+      "source": "https://x.com/SpringerNature/status/2137283649468846143",
+      "kind": "primary"
+    },
+    {
+      "at": "2026-12-28T00:49:20Z",
+      "event": "Cernovich quoted that statement and called it a \"cover story\".",
+      "actors": [
+        "Mike Cernovich"
+      ],
+      "source": "https://x.com/Cernovich/status/2137350149227925830",
+      "kind": "social"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "There is speculation that the Dataverse outage is a bandwidth spike or damage control caused by people using AI to search research for fraud.",
+      "made_by": "A_D_E_P_T on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51069136",
+      "made_at": "2026-12-27T02:01:55Z",
+      "reach": "Not visible; the thread had 6 points",
+      "evidence_offered": "A link to an X post alleging a problem in one 2017 cancer paper. The commenter says it is only speculation.",
+      "corroboration": "None found for a link to fraud findings. CASRAI reports that Harvard’s status page gives no cause and says nothing about removing datasets, and that a separate Harvard notice cites security concerns for other sites (https://casrai.org/news/harvard-dataverse-offline-january-2027). The linked X post (https://x.com/mathluvr3000/status/2136879835129520233) does not mention any outage."
+    },
+    {
+      "claim": "Harvard has taken many of its journals offline as a result of AI finding fraud; a cover-up in real time.",
+      "made_by": "Mike Cernovich (@Cernovich)",
+      "url": "https://x.com/Cernovich/status/2137064047615131801",
+      "made_at": "2026-12-27T05:52:28Z",
+      "reach": "1,448,343 followers; 1,623,111 views, 58,805 likes and 9,911 reposts at 2026-12-28T02:13Z",
+      "evidence_offered": "None in the post.",
+      "corroboration": "None found for a link to fraud findings. CASRAI reports that Harvard’s status page gives no cause and says nothing about removing datasets, and that a separate Harvard notice cites security concerns for other sites (https://casrai.org/news/harvard-dataverse-offline-january-2027). CASRAI describes Dataverse as a data repository; no report was found of Harvard journals being taken offline."
+    },
+    {
+      "claim": "AI is uncovering pervasive fraud and Harvard has now taken a large number of its journals offline.",
+      "made_by": "Brett Pike (@ClassicLearner)",
+      "url": "https://x.com/ClassicLearner/status/2137080298781475000",
+      "made_at": "2026-12-27T06:57:02Z",
+      "reach": "160,178 followers; 213,574 views at 2026-12-28T02:13Z",
+      "evidence_offered": "None in the post.",
+      "corroboration": "None found for a link to fraud findings. CASRAI reports that Harvard’s status page gives no cause and says nothing about removing datasets, and that a separate Harvard notice cites security concerns for other sites (https://casrai.org/news/harvard-dataverse-offline-january-2027)."
+    },
+    {
+      "claim": "Harvard’s data portal is down until January; are they deleting material because of AI fraud detection? (posed as a question)",
+      "made_by": "Jamie Andrews (@JamieAA_Again)",
+      "url": "https://x.com/JamieAA_Again/status/2137118794401345551",
+      "made_at": "2026-12-27T09:30:00Z",
+      "reach": "30,182 followers; 83,898 views at 2026-12-28T02:13Z",
+      "evidence_offered": "The outage notice itself. No evidence of deletion.",
+      "corroboration": "None found for a link to fraud findings. CASRAI reports that Harvard’s status page gives no cause and says nothing about removing datasets, and that a separate Harvard notice cites security concerns for other sites (https://casrai.org/news/harvard-dataverse-offline-january-2027). CASRAI says the post offers no evidence of deletion."
+    },
+    {
+      "claim": "The closures of Springer Nature and Dataverse \"coincidentally\" occur together with the AI audits.",
+      "made_by": "Shadow Runners (Substack)",
+      "url": "https://shadowrunners.substack.com/p/ai-and-the-research-fraud-crisis",
+      "made_at": "2026-12-27T10:45:31Z",
+      "reach": "Not visible",
+      "evidence_offered": "Timing only.",
+      "corroboration": "The timing is documented: the audits were published from 10 December and the outages began on 22 and 24 December. No source found shows a causal link. The post says both cited security breaches; Harvard’s Dataverse page gives no cause (https://casrai.org/news/harvard-dataverse-offline-january-2027)."
+    },
+    {
+      "claim": "Nature claims to have been hacked and Dataverse is down; sarcastically, none of it has to do with the discovery of scientific fraud.",
+      "made_by": "Karl Denninger, The Market Ticker",
+      "url": "https://market-ticker.org/akcs-www?singlepost=4379788",
+      "made_at": "2026-12-27T09:39:08 (time zone not stated)",
+      "reach": "Not visible",
+      "evidence_offered": "Timing only.",
+      "corroboration": "None found. Springer Nature attributes the outage to a cybersecurity incident (https://x.com/SpringerNature/status/2137283649468846143). No report found links it to the audits."
+    },
+    {
+      "claim": "Harvard takes down site after AI exposes fake data in Nobel winner’s research (headline); X users raised suspicions over the timing.",
+      "made_by": "Inshorts",
+      "url": "https://inshorts.com/en/news/harvard-takes-down-site-after-ai-exposes-fake-data-in-nobel-winner-s-research-1798384543278",
+      "made_at": "2026-12-27T15:15:43Z",
+      "reach": "Not visible",
+      "evidence_offered": "Timing, and unnamed X users.",
+      "corroboration": "The Nobel laureate in question, David Baker, is at the University of Washington, not Harvard (https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)."
+    },
+    {
+      "claim": "Dataverse went down as soon as the AI fraud findings came out, and two excuses suggest someone is lying.",
+      "made_by": "100 Percent Fed Up",
+      "url": "https://100percentfedup.com/breaking-super-intelligence-exposing-massive-fraud-elite-institutions/",
+      "made_at": "2026-12-27T12:06:48-06:00",
+      "reach": "Not visible; also published on wltreport.com",
+      "evidence_offered": "Timing, embedded X posts and the author’s reading of Harvard’s notice.",
+      "corroboration": "The same article includes a passage saying the deletion claim is \"speculation, not something confirmed by any official statement or evidence\" (https://100percentfedup.com/breaking-super-intelligence-exposing-massive-fraud-elite-institutions/)."
+    },
+    {
+      "claim": "Nature went offline after fraud was being discovered in its papers; the cybersecurity statement is a cover story.",
+      "made_by": "Mike Cernovich (@Cernovich)",
+      "url": "https://x.com/Cernovich/status/2137350149227925830",
+      "made_at": "2026-12-28T00:49:20Z",
+      "reach": "1,448,340 followers; 25,347 views, 1,448 likes at 2026-12-28T02:13Z",
+      "evidence_offered": "A quoted Springer Nature statement. No other evidence.",
+      "corroboration": "None found. Springer Nature attributes the outage to a cybersecurity incident (https://x.com/SpringerNature/status/2137283649468846143). No report found links it to the audits. Papers in Nature-branded journals were flagged before the outage (https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/), and Baker acknowledged abnormal data in one Nature paper (https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/). The Blacklight list was still online on 28 December UTC (https://blacklight.science/posts/papers-report-rng-data/)."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "title": "500 papers report randomly generated numbers as data",
+      "publisher": "Blacklight Science",
+      "kind": "primary",
+      "published_at": "2026-12-10",
+      "retrieved_at": "2026-12-28T02:06:56Z",
+      "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+      "relevance": "The original audit and its stated limits."
+    },
+    {
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "title": "Detecting unreported random number generator usage in scientific papers and datasets",
+      "publisher": "Dan Elton / Metascience Observatory",
+      "kind": "primary",
+      "published_at": "2026-12-10T23:58:25Z",
+      "retrieved_at": "2026-12-28T02:10:31Z",
+      "quote": "Now I am following by releasing information about 380 papers where I’ve found problematic unreported RNG usage. 147 of those overlap with Blacklight’s initial set.",
+      "relevance": "The second audit, its overlap with the first and the origin of the method."
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "title": "Screening projects and findings",
+      "publisher": "Metascience Observatory",
+      "kind": "primary",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T02:06:56Z",
+      "quote": "Currently, 220 of these findings overlap with the initial tranche of 500 findings reported by blacklight.science, while 343 do not.",
+      "relevance": "Current count and method; papers were read from open-access copies in PubMed Central."
+    },
+    {
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "title": "Statement on this week’s Blacklight findings",
+      "publisher": "UW Institute for Protein Design",
+      "kind": "primary",
+      "published_at": "2026-12-12T22:40:50Z",
+      "retrieved_at": "2026-12-28T02:06:56Z",
+      "quote": "I am very concerned about the data abnormalities found in one of our papers",
+      "relevance": "Baker’s acknowledgement and the later updates."
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full",
+      "title": "Retraction: Meta-analysis of efficacy and safety of Yttrium-90 radioembolization (TARE)",
+      "publisher": "Frontiers in Nuclear Medicine",
+      "kind": "primary",
+      "published_at": "2026-12-11",
+      "retrieved_at": "2026-12-28T02:10:32Z",
+      "quote": "The authors failed to provide the raw data or a satisfactory explanation during the investigation",
+      "relevance": "A retraction that followed an AI-assisted finding."
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+      "title": "More than 700 papers, including 3 by David Baker, flagged as possibly containing fake data",
+      "publisher": "STAT",
+      "kind": "news",
+      "published_at": "2026-12-14",
+      "retrieved_at": "2026-12-28T02:06:50Z",
+      "quote": "They included 168 published in Nature Communications",
+      "relevance": "Counts by journal."
+    },
+    {
+      "url": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+      "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data",
+      "publisher": "Smithsonian Magazine",
+      "kind": "news",
+      "published_at": "2026-12-16T15:39:12-05:00",
+      "retrieved_at": "2026-12-28T02:07:36Z",
+      "quote": "Where concerns are substantiated, we will take appropriate editorial action.",
+      "relevance": "Springer Nature’s statement to STAT on the flagged papers."
+    },
+    {
+      "url": "https://yournews.com/2026/12/19/7313556/ai-audits-flag-740-scientific-papers-for-potentially-fabricated-data/",
+      "title": "AI Audits Flag 740 Scientific Papers for Potentially Fabricated Data",
+      "publisher": "YourNews",
+      "kind": "news",
+      "published_at": "2026-12-19T08:55:56Z",
+      "retrieved_at": "2026-12-28T02:06:50Z",
+      "quote": "Of the 500 papers initially identified by Blacklight, 221 appeared in journals owned by Springer Nature.",
+      "relevance": "Publisher breakdown. Another report found in search put the Springer Nature figure above 250, so it is unsettled."
+    },
+    {
+      "url": "https://www.the-scientist.com/a-startup-s-claim-that-500-papers-contain-random-data-divides-scientists-75411",
+      "title": "A Startup’s Claim That 500 Papers Contain Random Data Divides Scientists",
+      "publisher": "The Scientist",
+      "kind": "news",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-28T02:06:50Z",
+      "quote": "Dumping hundreds of as-yet-unvalidated findings churned out by AI is not.",
+      "relevance": "Criticism from a research integrity scientist."
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+      "title": "Truth-squadding or smearing? Experts see a \"witch hunt\" in AI scientific sleuthing",
+      "publisher": "STAT",
+      "kind": "news",
+      "published_at": "2026-12-17T09:30:00Z",
+      "retrieved_at": "2026-12-28T02:06:56Z",
+      "quote": "It was made with simulated data, he said, to help readers interpret real data beneath.",
+      "relevance": "A disputed flag."
+    },
+    {
+      "url": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+      "title": "What Blacklights Reveal",
+      "publisher": "Joe Bak-Coleman",
+      "kind": "primary",
+      "published_at": "2026-12-20",
+      "retrieved_at": "2026-12-28T02:07:37Z",
+      "quote": "The simulated data flagged by Blacklight are not the data behind Figure 3E.",
+      "relevance": "Detailed critique of individual flags."
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/",
+      "title": "Science critics have seized on the \"Great AI Audit\" of research papers to sow public doubt",
+      "publisher": "STAT",
+      "kind": "news",
+      "published_at": "2026-12-21T09:30:00Z",
+      "retrieved_at": "2026-12-28T02:06:56Z",
+      "quote": "Many of the papers flagged by sleuths have relatively minor issues, and many sleuths themselves acknowledge that fact.",
+      "relevance": "Press account of how the findings were being used before the outages."
+    },
+    {
+      "url": "https://scienceaudit.ai",
+      "title": "Science Audit: published papers, questioned in public in the last 30 days",
+      "publisher": "Science Audit",
+      "kind": "primary",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T02:07:37Z",
+      "quote": "Being listed does not indicate fraud or scientific dishonesty.",
+      "relevance": "Tracker of flagged papers: 14,560 questioned, 82 retracted or with an expression of concern."
+    },
+    {
+      "url": "https://news.sulat.com/2026/12/27/ai-science-paper-audits",
+      "title": "AI is flagging science papers by the thousand",
+      "publisher": "Sulat",
+      "kind": "news",
+      "published_at": "2026-12-27T08:42:00Z",
+      "retrieved_at": "2026-12-28T02:07:37Z",
+      "quote": "told Nature they’re starting to look into the flagged papers.",
+      "relevance": "Reports the publishers’ responses given to Nature’s news team."
+    },
+    {
+      "url": "https://news.sulat.com/2026/12/28/elsevier-finance-retractions/",
+      "title": "Elsevier retracts 21 finance papers over who edited them",
+      "publisher": "Sulat",
+      "kind": "news",
+      "published_at": "2026-12-27T13:02:00Z",
+      "retrieved_at": "2026-12-28T02:10:31Z",
+      "quote": "None of the 20 notices I read says the data was faked or the results were wrong.",
+      "relevance": "Shows that this retraction wave was not driven by AI audits."
+    },
+    {
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year",
+      "publisher": "The Decoder",
+      "kind": "news",
+      "published_at": "2026-12-26T11:32:50Z",
+      "retrieved_at": "2026-12-28T02:10:54Z",
+      "quote": "A study published in Nature estimates that more than 100,000 appeared in 2025 alone",
+      "relevance": "The Nature study on fabricated citations."
+    },
+    {
+      "url": "https://retractionwatch.com/2026/10/31/weekend-reads-mega-journal-on-hold-at-pubmed-1-billion-lawsuit-against-elsevier-tossed-i-used-ai-to-fake-a-scientific-paper/",
+      "title": "Weekend reads, 31 October 2026",
+      "publisher": "Retraction Watch",
+      "kind": "news",
+      "published_at": "2026-10-31",
+      "retrieved_at": "2026-12-28T02:06:36Z",
+      "quote": "Record-breaking retraction: scholarly publisher pulls 1,400 conference papers on one day.",
+      "relevance": "Large retraction in the period; no link to AI audits stated."
+    },
+    {
+      "url": "https://retractionwatch.com/2026/12/26/weekend-reads-vaccine-autism-paper-retracted-the-legacy-of-a-1978-joke-more-stolen-identities/",
+      "title": "Weekend reads, 26 December 2026",
+      "publisher": "Retraction Watch",
+      "kind": "news",
+      "published_at": "2026-12-26T11:00:00Z",
+      "retrieved_at": "2026-12-28T02:06:36Z",
+      "quote": "also note that all of Springer Nature’s sites have been down for a few days",
+      "relevance": "A research-integrity outlet mentions the outage without linking it to the audits."
+    },
+    {
+      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+      "title": "Nature’s website is down as publisher probes a cybersecurity incident",
+      "publisher": "The Next Web",
+      "kind": "news",
+      "published_at": "2026-12-26T17:58:27Z",
+      "retrieved_at": "2026-12-28T02:10:32Z",
+      "quote": "The statement does not say what happened, or whether anyone broke in.",
+      "relevance": "Press account of the outage; does not mention the audits."
+    },
+    {
+      "url": "https://casrai.org/news/harvard-dataverse-offline-january-2027",
+      "title": "Harvard Dataverse offline until January",
+      "publisher": "CASRAI",
+      "kind": "news",
+      "published_at": "2026-12-27T21:32:24Z",
+      "retrieved_at": "2026-12-28T02:07:36Z",
+      "quote": "The post offers no evidence of deletion.",
+      "relevance": "The only report found that examines the fraud claim directly."
+    },
+    {
+      "url": "https://100percentfedup.com/breaking-super-intelligence-exposing-massive-fraud-elite-institutions/",
+      "title": "BREAKING: Super Intelligence Exposing MASSIVE FRAUD",
+      "publisher": "100 Percent Fed Up",
+      "kind": "claim",
+      "published_at": "2026-12-27T12:06:48-06:00",
+      "retrieved_at": "2026-12-28T02:07:37Z",
+      "quote": "No public information supports data deletion or a cover-up related to research fraud.",
+      "relevance": "Repeats the claim and also carries this contrary passage."
+    },
+    {
+      "url": "https://inshorts.com/en/news/harvard-takes-down-site-after-ai-exposes-fake-data-in-nobel-winner-s-research-1798384543278",
+      "title": "Harvard takes down site after AI exposes fake data in Nobel winner’s research",
+      "publisher": "Inshorts",
+      "kind": "claim",
+      "published_at": "2026-12-27T15:15:43Z",
+      "retrieved_at": "2026-12-28T02:07:37Z",
+      "quote": "X users raised suspicions over the timing",
+      "relevance": "A news digest repeating the claim."
+    },
+    {
+      "url": "https://market-ticker.org/akcs-www?singlepost=4379788",
+      "title": "AI Catching Frauds All Over",
+      "publisher": "The Market Ticker",
+      "kind": "claim",
+      "published_at": "2026-12-27T09:39:08",
+      "retrieved_at": "2026-12-28T02:07:37Z",
+      "quote": "I'm sure none of it has to do with the discovery of industrial scale scientific fraud.",
+      "relevance": "Early blog version of the claim about Nature."
+    },
+    {
+      "url": "https://shadowrunners.substack.com/p/ai-and-the-research-fraud-crisis",
+      "title": "AI and the research fraud crisis",
+      "publisher": "Shadow Runners (Substack)",
+      "kind": "claim",
+      "published_at": "2026-12-27T10:45:31Z",
+      "retrieved_at": "2026-12-28T02:07:37Z",
+      "quote": "This coincidentally occurs together with the recent spate of “AI-powered” audits",
+      "relevance": "Links the events by timing."
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51069136",
+      "title": "Harvard Dataverse has been taken offline (comments)",
+      "publisher": "Hacker News",
+      "kind": "social",
+      "published_at": "2026-12-27T02:01:55Z",
+      "retrieved_at": "2026-12-28T02:09:00Z",
+      "quote": "There's rampant speculation -- though only speculation",
+      "relevance": "Earliest text found linking an outage to AI fraud searches."
+    },
+    {
+      "url": "https://x.com/SpringerNature/status/2137283649468846143",
+      "title": "Springer Nature statement",
+      "publisher": "X",
+      "kind": "official",
+      "published_at": "2026-12-27T20:25:05Z",
+      "retrieved_at": "2026-12-28T02:08:07Z",
+      "quote": "There is no evidence that research records have been impacted.",
+      "relevance": "The company’s position."
+    },
+    {
+      "url": "https://x.com/Cernovich/status/2137064047615131801",
+      "title": "Cernovich post on Harvard",
+      "publisher": "X",
+      "kind": "claim",
+      "published_at": "2026-12-27T05:52:28Z",
+      "retrieved_at": "2026-12-28T02:08:07Z",
+      "quote": "As a result of AI finding the fraud, Harvard has taken many of its journals offline. A cover-up in real time.",
+      "relevance": "The widest-reaching version of the claim found."
+    },
+    {
+      "url": "https://x.com/ClassicLearner/status/2137080298781475000",
+      "title": "ClassicLearner post on Harvard",
+      "publisher": "X",
+      "kind": "claim",
+      "published_at": "2026-12-27T06:57:02Z",
+      "retrieved_at": "2026-12-28T02:08:07Z",
+      "quote": "AI is uncovering pervasive levels of scientific fraud & now Harvard has taken a large number of their journals off-line.",
+      "relevance": "A second wide-reaching version."
+    },
+    {
+      "url": "https://x.com/JamieAA_Again/status/2137118794401345551",
+      "title": "Jamie Andrews post on Dataverse",
+      "publisher": "X",
+      "kind": "claim",
+      "published_at": "2026-12-27T09:30:00Z",
+      "retrieved_at": "2026-12-28T02:08:07Z",
+      "quote": "Are they furiously deleting stuff given the tidal wave of AI fraud detection?",
+      "relevance": "Origin of the deletion question quoted by other outlets."
+    },
+    {
+      "url": "https://x.com/Cernovich/status/2137350149227925830",
+      "title": "Cernovich post on Nature",
+      "publisher": "X",
+      "kind": "claim",
+      "published_at": "2026-12-28T00:49:20Z",
+      "retrieved_at": "2026-12-28T02:06:16Z",
+      "quote": "Nature went offline after fraud was being discovered in its papers. This is their cover story.",
+      "relevance": "The explicit cover-story claim about Nature."
+    },
+    {
+      "url": "https://x.com/CJHandmer/status/2129832279635882406",
+      "title": "Casey Handmer post on image checks",
+      "publisher": "X",
+      "kind": "primary",
+      "published_at": "2026-12-07T06:56:00Z",
+      "retrieved_at": "2026-12-28T02:08:07Z",
+      "quote": "The evidence is rock solid, it is not a victimless crime",
+      "relevance": "Early public notice of image audits."
+    },
+    {
+      "url": "https://x.com/aisearchio/status/2136685834460135556",
+      "title": "AI Search post summarising the audits",
+      "publisher": "X",
+      "kind": "social",
+      "published_at": "2026-12-26T04:49:35Z",
+      "retrieved_at": "2026-12-28T02:08:07Z",
+      "quote": "AI is being used to audit millions of scientific papers for errors and potential fraud.",
+      "relevance": "Widely viewed summary (1,031,299 views) that does not mention the outages."
+    }
+  ],
+  "summary": "AI-assisted audits did flag hundreds of published papers before the outages. Blacklight Science listed 500 on 10 December 2026 and the Metascience Observatory listed 380 the same day, with 147 in common. Papers in Springer Nature journals were prominent, and Nobel laureate David Baker acknowledged abnormal data in one Nature paper on 12 December. Both groups said a flag is not proof of fraud, few flags had been checked by a person, and some scientists disputed specific cases. Harvard Dataverse began failing on 22 December and Springer Nature went offline on 24 December, so the outages came after the audits were public. The earliest text found that ties an outage to the audits is from 27 December, and the claims found rest on timing. No document, official statement or news report found shows that either outage was caused by, or meant to hide, fraud findings. Springer Nature blames a cybersecurity incident without giving details, and Harvard’s page gives no cause, so the full reasons are not public.",
+  "searched": [
+    "Web search: Springer Nature offline AI fraud cover story; AI tool audits published papers December 2026; Blacklight Science; Metascience Observatory; Great AI Audit; Retraction Watch weekend reads; Elsevier retractions December 2026; Frontiers retraction; Nature fake citations study; denials or debunks of the cover-up claim; prominent X accounts on the outages",
+    "Pages read: Blacklight Science, Metascience Observatory, UW Institute for Protein Design, Frontiers, Science Audit, Retraction Watch (31 October, 5, 19 and 26 December), STAT (openings only for the 14 and 17 December stories, which are paywalled), The Scientist, GeekWire, Futurism, Smithsonian, CASRAI, The Next Web",
+    "X: 29 posts read as JSON through api.fxtwitter.com. X search was unavailable, so earlier or larger posts may exist.",
+    "Hacker News through its public search API, for Springer Nature, nature.com, Dataverse, Blacklight and other terms",
+    "Not readable: Science’s 15 December story (HTTP 403), Nature’s own news stories (site offline, and the Internet Archive returned an error), Forbes (403), Reddit and Bluesky search, X trending pages"
+  ]
+}

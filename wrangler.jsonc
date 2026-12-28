@@ -1,0 +1,20 @@
+// Where the public site is served from: Cloudflare Workers static assets, no code.
+// `bin/watchmen publish` rebuilds ./site and runs `wrangler deploy` with this file.
+// The API token and account ID are not here; they live in ~/.config/watchmen/cloudflare.env.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "watchmen-research",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    // /claims is served from claims/index.html, and /claims/ redirects to /claims
+    "html_handling": "drop-trailing-slash",
+    // an unknown address gets 404.html with status 404
+    "not_found_handling": "404-page"
+  },
+  // Cloudflare creates the DNS record and the certificate for a custom domain.
+  "routes": [{ "pattern": "watchmen-research.michaelcummings.co", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false
+}

@@ -1,0 +1,1242 @@
+[
+  {
+    "slug": "arxiv",
+    "name": "arXiv",
+    "org": "arXiv",
+    "category": "preprint",
+    "homepage": "https://arxiv.org/",
+    "probe_url": "https://arxiv.org/",
+    "expect": "open-access archive for",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.arxiv.org/",
+    "why": "Over 3.2 million preprints; physics, math, CS",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://arxiv.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "biorxiv",
+    "name": "bioRxiv",
+    "org": "openRxiv",
+    "category": "preprint",
+    "homepage": "https://www.biorxiv.org/",
+    "probe_url": "https://www.biorxiv.org/",
+    "expect": "the preprint server for Biology",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Primary biology preprint server",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.biorxiv.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "medrxiv",
+    "name": "medRxiv",
+    "org": "openRxiv",
+    "category": "preprint",
+    "homepage": "https://www.medrxiv.org/",
+    "probe_url": "https://www.medrxiv.org/",
+    "expect": "preprint server for Health Sciences",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Primary health sciences preprint server",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.medrxiv.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "ssrn",
+    "name": "SSRN",
+    "org": "Elsevier",
+    "category": "preprint",
+    "homepage": "https://www.ssrn.com/",
+    "probe_url": "https://www.ssrn.com/index.cfm/en/",
+    "expect": "Tomorrow&#x27;s Research Today",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Over 1.5 million papers; social sciences, law, economics",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ssrn.com:443/ssrn/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "chemrxiv",
+    "name": "ChemRxiv",
+    "org": "American Chemical Society and partner societies",
+    "category": "preprint",
+    "homepage": "https://chemrxiv.org/",
+    "probe_url": "https://chemrxiv.org/",
+    "expect": null,
+    "alt_probe_url": "https://chemrxiv.org/robots.txt",
+    "alt_expect": "Sitemap: https://chemrxiv.org/",
+    "status_page": null,
+    "why": "Main chemistry preprint server",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://chemrxiv.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); public-api also challenged; robots.txt answers"
+    }
+  },
+  {
+    "slug": "research-square",
+    "name": "Research Square",
+    "org": "Springer Nature",
+    "category": "preprint",
+    "homepage": "https://www.researchsquare.com/",
+    "probe_url": "https://www.researchsquare.com/",
+    "expect": "Browse Preprints",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Large multidisciplinary preprint platform, tied to journal submission",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.researchsquare.com/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "preprints-org",
+    "name": "Preprints.org",
+    "org": "MDPI",
+    "category": "preprint",
+    "homepage": "https://www.preprints.org/",
+    "probe_url": "https://www.preprints.org/",
+    "expect": "The Multidisciplinary Preprint Platform",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Large multidisciplinary preprint server",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.preprints.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "osf-preprints",
+    "name": "OSF Preprints",
+    "org": "Center for Open Science",
+    "category": "preprint",
+    "homepage": "https://osf.io/preprints",
+    "probe_url": "https://osf.io/preprints",
+    "expect": "assets/ace-builds/ace.js",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.cos.io/",
+    "why": "Infrastructure for many community preprint servers",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://osf.io/preprints",
+      "note": "JavaScript app shell, title \"OSF\"; content not rendered to curl"
+    }
+  },
+  {
+    "slug": "psyarxiv",
+    "name": "PsyArXiv",
+    "org": "Society for the Improvement of Psychological Science / COS",
+    "category": "preprint",
+    "homepage": "https://psyarxiv.org/",
+    "probe_url": "https://psyarxiv.org/",
+    "expect": "preprint service for psychology",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.cos.io/",
+    "why": "Main psychology preprint server",
+    "observed": {
+      "at": "2026-12-28T02:06:41Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.psyarxiv.org/",
+      "note": "osf.io/preprints/psyarxiv redirected to psyarxiv.org; title \"PsyArXiv\""
+    }
+  },
+  {
+    "slug": "socarxiv",
+    "name": "SocArXiv",
+    "org": "SocArXiv / COS",
+    "category": "preprint",
+    "homepage": "https://osf.io/preprints/socarxiv",
+    "probe_url": "https://osf.io/preprints/socarxiv",
+    "expect": "assets/ace-builds/ace.js",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.cos.io/",
+    "why": "Main open sociology and social science preprint server",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://osf.io/preprints/socarxiv",
+      "note": "OSF JavaScript app shell; content not rendered to curl"
+    }
+  },
+  {
+    "slug": "eartharxiv",
+    "name": "EarthArXiv",
+    "org": "California Digital Library",
+    "category": "preprint",
+    "homepage": "https://eartharxiv.org/",
+    "probe_url": "https://eartharxiv.org/",
+    "expect": "Latest Preprints",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Earth and planetary science preprints",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://eartharxiv.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "engrxiv",
+    "name": "engrXiv",
+    "org": "Open Engineering Inc",
+    "category": "preprint",
+    "homepage": "https://engrxiv.org/",
+    "probe_url": "https://engrxiv.org/",
+    "expect": "Latest preprints",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Engineering preprints",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://engrxiv.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "techrxiv",
+    "name": "TechRxiv",
+    "org": "IEEE",
+    "category": "preprint",
+    "homepage": "https://www.techrxiv.org/",
+    "probe_url": "https://www.techrxiv.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.techrxiv.org/robots.txt",
+    "alt_expect": "Sitemap: https://www.techrxiv.org/",
+    "status_page": null,
+    "why": "Electrical engineering and computing preprints",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.techrxiv.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); robots.txt answers"
+    }
+  },
+  {
+    "slug": "essoar",
+    "name": "ESS Open Archive",
+    "org": "American Geophysical Union",
+    "category": "preprint",
+    "homepage": "https://essopenarchive.org/",
+    "probe_url": "https://essopenarchive.org/",
+    "expect": null,
+    "alt_probe_url": "https://essopenarchive.org/robots.txt",
+    "alt_expect": "Sitemap: https://essopenarchive.org/",
+    "status_page": null,
+    "why": "Earth and space science preprints",
+    "observed": {
+      "at": "2026-12-28T02:04:41Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://essopenarchive.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); robots.txt answers"
+    }
+  },
+  {
+    "slug": "authorea",
+    "name": "Authorea",
+    "org": "Wiley",
+    "category": "preprint",
+    "homepage": "https://www.authorea.com/",
+    "probe_url": "https://www.authorea.com/",
+    "expect": null,
+    "alt_probe_url": "https://www.authorea.com/robots.txt",
+    "alt_expect": "Sitemap: https://www.authorea.com/",
+    "status_page": null,
+    "why": "Multidisciplinary preprint and collaborative writing platform",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.authorea.com/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); robots.txt answers"
+    }
+  },
+  {
+    "slug": "hal",
+    "name": "HAL",
+    "org": "CCSD (CNRS, France)",
+    "category": "preprint",
+    "homepage": "https://hal.science/",
+    "probe_url": "https://hal.science/",
+    "expect": null,
+    "alt_probe_url": "https://api.archives-ouvertes.fr/search/?q=*:*&rows=1",
+    "alt_expect": "\"numFound\"",
+    "status_page": null,
+    "why": "French national open archive; about 4.8 million records",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://hal.science/",
+      "note": "200 but Anubis challenge page \"Making sure you're not a bot!\"; search API answers"
+    }
+  },
+  {
+    "slug": "scielo-preprints",
+    "name": "SciELO Preprints",
+    "org": "SciELO",
+    "category": "preprint",
+    "homepage": "https://preprints.scielo.org/index.php/scielo",
+    "probe_url": "https://preprints.scielo.org/index.php/scielo",
+    "expect": "Preprints mais recentes",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Main Latin American preprint server",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://preprints.scielo.org/index.php/scielo",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "qeios",
+    "name": "Qeios",
+    "org": "Qeios Ltd",
+    "category": "preprint",
+    "homepage": "https://www.qeios.com/",
+    "probe_url": "https://www.qeios.com/",
+    "expect": "Research you can trust",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Multidisciplinary preprints with open peer review",
+    "observed": {
+      "at": "2026-12-28T02:04:46Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.qeios.com/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "researchgate",
+    "name": "ResearchGate",
+    "org": "ResearchGate GmbH",
+    "category": "archive-library",
+    "homepage": "https://www.researchgate.net/",
+    "probe_url": "https://www.researchgate.net/",
+    "expect": null,
+    "alt_probe_url": "https://www.researchgate.net/robots.txt",
+    "alt_expect": "Disallow: /connector/",
+    "status_page": null,
+    "why": "Very large researcher network hosting full texts",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.researchgate.net/",
+      "note": "403, title \"ResearchGate - Temporarily Unavailable\", cf-mitigated: challenge; robots.txt answers"
+    }
+  },
+  {
+    "slug": "academia-edu",
+    "name": "Academia.edu",
+    "org": "Academia.edu",
+    "category": "archive-library",
+    "homepage": "https://www.academia.edu/",
+    "probe_url": "https://www.academia.edu/",
+    "expect": null,
+    "alt_probe_url": "https://www.academia.edu/robots.txt",
+    "alt_expect": "support@academia.edu",
+    "status_page": null,
+    "why": "Very large paper-sharing network",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.academia.edu/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); robots.txt answers"
+    }
+  },
+  {
+    "slug": "nber",
+    "name": "NBER Working Papers",
+    "org": "National Bureau of Economic Research",
+    "category": "preprint",
+    "homepage": "https://www.nber.org/papers",
+    "probe_url": "https://www.nber.org/papers",
+    "expect": "Working Papers",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Leading economics working paper series",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.nber.org/papers",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "repec-ideas",
+    "name": "RePEc / IDEAS",
+    "org": "Research Division, Federal Reserve Bank of St. Louis",
+    "category": "archive-library",
+    "homepage": "https://ideas.repec.org/",
+    "probe_url": "https://ideas.repec.org/",
+    "expect": "Economic literature",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Main open economics bibliography and paper index",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ideas.repec.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "econstor",
+    "name": "EconStor",
+    "org": "ZBW Leibniz Information Centre for Economics",
+    "category": "archive-library",
+    "homepage": "https://www.econstor.eu/",
+    "probe_url": "https://www.econstor.eu/",
+    "expect": null,
+    "alt_probe_url": "https://www.econstor.eu/oai/request?verb=Identify",
+    "alt_expect": "<repositoryName>",
+    "status_page": null,
+    "why": "Large open-access economics repository",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://www.econstor.eu/",
+      "note": "200 but Anubis challenge page \"Making sure you're not a bot!\"; OAI-PMH answers"
+    }
+  },
+  {
+    "slug": "philpapers",
+    "name": "PhilPapers",
+    "org": "PhilPapers Foundation",
+    "category": "archive-library",
+    "homepage": "https://philpapers.org/",
+    "probe_url": "https://philpapers.org/",
+    "expect": null,
+    "alt_probe_url": "https://philpapers.org/oai.pl?verb=Identify",
+    "alt_expect": "<repositoryName>",
+    "status_page": null,
+    "why": "Central philosophy index and archive",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://philpapers.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); OAI-PMH answers"
+    }
+  },
+  {
+    "slug": "philarchive",
+    "name": "PhilArchive",
+    "org": "PhilPapers Foundation",
+    "category": "preprint",
+    "homepage": "https://philarchive.org/",
+    "probe_url": "https://philarchive.org/",
+    "expect": "Philosophy E-Print Archive",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest open philosophy e-print archive",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://philarchive.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "iacr-eprint",
+    "name": "IACR Cryptology ePrint Archive",
+    "org": "International Association for Cryptologic Research",
+    "category": "preprint",
+    "homepage": "https://eprint.iacr.org/",
+    "probe_url": "https://eprint.iacr.org/",
+    "expect": "Cryptology ePrint Archive",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Primary cryptography preprint archive",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "degraded",
+      "http": 200,
+      "final_url": "https://eprint.iacr.org/",
+      "note": "Banner: \"iacr.org is currently experiencing some network attacks. Some services are operating at a reduced level.\""
+    }
+  },
+  {
+    "slug": "openreview",
+    "name": "OpenReview",
+    "org": "OpenReview",
+    "category": "preprint",
+    "homepage": "https://openreview.net/",
+    "probe_url": "https://openreview.net/",
+    "expect": "Open Peer Review",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Submissions and reviews for major machine learning venues",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://openreview.net/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "vixra",
+    "name": "viXra",
+    "org": "Scientific God Inc.",
+    "category": "preprint",
+    "homepage": "https://vixra.org/",
+    "probe_url": "https://vixra.org/",
+    "expect": "open e-Print archive",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Alternative e-print archive outside arXiv moderation",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://vixra.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "pmc",
+    "name": "PubMed Central",
+    "org": "NIH National Library of Medicine",
+    "category": "archive-library",
+    "homepage": "https://pmc.ncbi.nlm.nih.gov/",
+    "probe_url": "https://pmc.ncbi.nlm.nih.gov/",
+    "expect": "Full-Text Archive",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Core biomedical full-text archive",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "europe-pmc",
+    "name": "Europe PMC",
+    "org": "EMBL-EBI",
+    "category": "archive-library",
+    "homepage": "https://europepmc.org/",
+    "probe_url": "https://europepmc.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=cancer&pageSize=1&format=json",
+    "alt_expect": "\"hitCount\"",
+    "status_page": null,
+    "why": "European biomedical literature archive",
+    "observed": {
+      "at": "2026-12-28T02:04:42Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://europepmc.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); EBI REST API answers"
+    }
+  },
+  {
+    "slug": "jstor",
+    "name": "JSTOR",
+    "org": "ITHAKA",
+    "category": "archive-library",
+    "homepage": "https://www.jstor.org/",
+    "probe_url": "https://www.jstor.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.jstor.org/robots.txt",
+    "alt_expect": "Sitemap: https://www.jstor.org/",
+    "status_page": null,
+    "why": "Core scholarly journal and book archive",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://www.jstor.org/",
+      "note": "200 but \"Client Challenge\" page requiring JavaScript; robots.txt answers"
+    }
+  },
+  {
+    "slug": "hathitrust",
+    "name": "HathiTrust Digital Library",
+    "org": "HathiTrust",
+    "category": "archive-library",
+    "homepage": "https://www.hathitrust.org/",
+    "probe_url": "https://www.hathitrust.org/",
+    "expect": null,
+    "alt_probe_url": "https://catalog.hathitrust.org/api/volumes/brief/oclc/424023.json",
+    "alt_expect": "\"records\"",
+    "status_page": null,
+    "why": "Millions of digitized volumes from research libraries",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.hathitrust.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); Bib API answers"
+    }
+  },
+  {
+    "slug": "internet-archive",
+    "name": "Internet Archive",
+    "org": "Internet Archive",
+    "category": "archive-library",
+    "homepage": "https://archive.org/",
+    "probe_url": "https://archive.org/",
+    "expect": "Digital Library of Free",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest public web and text archive",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://archive.org/",
+      "note": "Page shell served; text says JavaScript is required"
+    }
+  },
+  {
+    "slug": "ia-scholar",
+    "name": "Internet Archive Scholar",
+    "org": "Internet Archive",
+    "category": "archive-library",
+    "homepage": "https://scholar.archive.org/",
+    "probe_url": "https://scholar.archive.org/",
+    "expect": "full text search of",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Full-text search of about 43 million preserved papers",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://scholar.archive.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "scielo",
+    "name": "SciELO",
+    "org": "SciELO / FAPESP",
+    "category": "archive-library",
+    "homepage": "https://www.scielo.org/",
+    "probe_url": "https://www.scielo.org/",
+    "expect": "Scientific Electronic Library Online",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major Latin American open-access collection",
+    "observed": {
+      "at": "2026-12-28T02:04:44Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.scielo.org/pt-br/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "redalyc",
+    "name": "Redalyc",
+    "org": "Universidad Autónoma del Estado de México",
+    "category": "archive-library",
+    "homepage": "https://www.redalyc.org/",
+    "probe_url": "https://www.redalyc.org/",
+    "expect": "Sistema de Información Científica",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major Ibero-American open-access journal archive",
+    "observed": {
+      "at": "2026-12-28T02:04:48Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.redalyc.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "jstage",
+    "name": "J-STAGE",
+    "org": "Japan Science and Technology Agency",
+    "category": "archive-library",
+    "homepage": "https://www.jstage.jst.go.jp/browse/-char/en",
+    "probe_url": "https://www.jstage.jst.go.jp/browse/-char/en",
+    "expect": "J-STAGE home",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "About 6 million articles from Japanese societies",
+    "observed": {
+      "at": "2026-12-28T02:04:44Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/browse/-char/en",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "cnki",
+    "name": "CNKI (Overseas)",
+    "org": "Tongfang Knowledge Network",
+    "category": "archive-library",
+    "homepage": "https://oversea.cnki.net/index/",
+    "probe_url": "https://oversea.cnki.net/index/",
+    "expect": "CNKI Overseas",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Dominant Chinese academic full-text database",
+    "observed": {
+      "at": "2026-12-28T02:05:26Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://oversea.cnki.net/index/",
+      "note": "www.cnki.net gave a \"Loading\" JavaScript redirect; /index/ serves the portal"
+    }
+  },
+  {
+    "slug": "cyberleninka",
+    "name": "CyberLeninka",
+    "org": "CyberLeninka",
+    "category": "archive-library",
+    "homepage": "https://cyberleninka.ru/",
+    "probe_url": "https://cyberleninka.ru/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major Russian open-access library",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://cyberleninka.ru/",
+      "note": "403 \"Browser verification\" page on home, OAI and robots.txt"
+    }
+  },
+  {
+    "slug": "bhl",
+    "name": "Biodiversity Heritage Library",
+    "org": "BHL consortium",
+    "category": "archive-library",
+    "homepage": "https://www.biodiversitylibrary.org/",
+    "probe_url": "https://www.biodiversitylibrary.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.biodiversitylibrary.org/robots.txt",
+    "alt_expect": "content signals",
+    "status_page": null,
+    "why": "Core digitized biodiversity literature",
+    "observed": {
+      "at": "2026-12-28T02:04:43Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.biodiversitylibrary.org/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); robots.txt answers"
+    }
+  },
+  {
+    "slug": "nasa-ntrs",
+    "name": "NASA Technical Reports Server",
+    "org": "NASA",
+    "category": "archive-library",
+    "homepage": "https://ntrs.nasa.gov/",
+    "probe_url": "https://ntrs.nasa.gov/",
+    "expect": "NASA Technical Reports Server",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Public NASA research reports",
+    "observed": {
+      "at": "2026-12-28T02:04:44Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ntrs.nasa.gov/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "osti",
+    "name": "OSTI.GOV",
+    "org": "US Department of Energy",
+    "category": "archive-library",
+    "homepage": "https://www.osti.gov/",
+    "probe_url": "https://www.osti.gov/",
+    "expect": "Scientific and Technical Information",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "DOE-funded research outputs",
+    "observed": {
+      "at": "2026-12-28T02:04:44Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.osti.gov/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "dtic",
+    "name": "DTIC",
+    "org": "US Defense Technical Information Center",
+    "category": "archive-library",
+    "homepage": "https://apps.dtic.mil/",
+    "probe_url": "https://apps.dtic.mil/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "US defense technical reports",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "degraded",
+      "http": 200,
+      "final_url": "https://apps.dtic.mil/landingpage/maint.html",
+      "note": "Redirected to maint.html: \"Under Maintenance ... We are currently performing scheduled maintenance to improve our services.\""
+    }
+  },
+  {
+    "slug": "eric",
+    "name": "ERIC",
+    "org": "US Institute of Education Sciences",
+    "category": "archive-library",
+    "homepage": "https://eric.ed.gov/",
+    "probe_url": "https://eric.ed.gov/",
+    "expect": "Include Synonyms",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Main education research database",
+    "observed": {
+      "at": "2026-12-28T02:05:00Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://eric.ed.gov/",
+      "note": "First try: connection reset by peer; retry returned 200"
+    }
+  },
+  {
+    "slug": "agecon",
+    "name": "AgEcon Search",
+    "org": "University of Minnesota",
+    "category": "archive-library",
+    "homepage": "https://ageconsearch.umn.edu/",
+    "probe_url": "https://ageconsearch.umn.edu/",
+    "expect": null,
+    "alt_probe_url": "https://ageconsearch.umn.edu/robots.txt",
+    "alt_expect": "Sitemap: https://ageconsearch.umn.edu",
+    "status_page": null,
+    "why": "Agricultural and applied economics repository",
+    "observed": {
+      "at": "2026-12-28T02:04:44Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://ageconsearch.umn.edu/",
+      "note": "Empty 202 with x-amzn-waf-action: challenge; OAI returned 403; robots.txt answers"
+    }
+  },
+  {
+    "slug": "ndltd",
+    "name": "NDLTD",
+    "org": "Networked Digital Library of Theses and Dissertations",
+    "category": "archive-library",
+    "homepage": "https://ndltd.org/",
+    "probe_url": "https://ndltd.org/",
+    "expect": "Global ETD Search",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "International theses and dissertations network",
+    "observed": {
+      "at": "2026-12-28T02:04:49Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ndltd.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "proquest-dissertations",
+    "name": "ProQuest Dissertations & Theses",
+    "org": "ProQuest (Clarivate)",
+    "category": "archive-library",
+    "homepage": "https://about.proquest.com/en/products-services/pqdtglobal/",
+    "probe_url": "https://about.proquest.com/en/products-services/pqdtglobal/",
+    "expect": "Dissertations &amp; Theses Global",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest commercial dissertation collection",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://about.proquest.com/en/products-services/pqdtglobal/",
+      "note": "Product page 200; www.proquest.com looped past 50 redirects without cookies, 200 with a cookie jar"
+    }
+  },
+  {
+    "slug": "ethos",
+    "name": "EThOS",
+    "org": "British Library",
+    "category": "archive-library",
+    "homepage": "https://ethos.bl.uk/",
+    "probe_url": "https://ethos.bl.uk/",
+    "expect": "Search the metadata of over",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "UK doctoral theses, 650,000+ records",
+    "observed": {
+      "at": "2026-12-28T02:04:46Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ethos.bl.uk/",
+      "note": "Says EThOS \"is now available again following restoration work\""
+    }
+  },
+  {
+    "slug": "core",
+    "name": "CORE",
+    "org": "The Open University",
+    "category": "archive-library",
+    "homepage": "https://core.ac.uk/",
+    "probe_url": "https://core.ac.uk/",
+    "expect": "open access research papers",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest aggregator of open-access full texts",
+    "observed": {
+      "at": "2026-12-28T02:04:47Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://core.ac.uk/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "doab",
+    "name": "Directory of Open Access Books",
+    "org": "DOAB Foundation",
+    "category": "archive-library",
+    "homepage": "https://doabooks.org/",
+    "probe_url": "https://doabooks.org/",
+    "expect": "peer-reviewed books",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Main index of open-access scholarly books",
+    "observed": {
+      "at": "2026-12-28T02:04:47Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://doabooks.org/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "openedition",
+    "name": "OpenEdition Journals",
+    "org": "OpenEdition (France)",
+    "category": "archive-library",
+    "homepage": "https://journals.openedition.org/",
+    "probe_url": "https://journals.openedition.org/",
+    "expect": null,
+    "alt_probe_url": "https://oai.openedition.org/?verb=Identify",
+    "alt_expect": "<repositoryName>",
+    "status_page": null,
+    "why": "Major European humanities and social science platform",
+    "observed": {
+      "at": "2026-12-28T02:04:48Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://journals.openedition.org/",
+      "note": "200 but Anubis challenge page \"Making sure you're not a bot!\"; OAI-PMH answers"
+    }
+  },
+  {
+    "slug": "dialnet",
+    "name": "Dialnet",
+    "org": "Universidad de La Rioja",
+    "category": "archive-library",
+    "homepage": "https://dialnet.unirioja.es/",
+    "probe_url": "https://dialnet.unirioja.es/",
+    "expect": "Buscar en la ayuda",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major Spanish-language scholarly index and archive",
+    "observed": {
+      "at": "2026-12-28T02:05:03Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://dialnet.unirioja.es/",
+      "note": "First try: connection reset by peer; retry returned 200"
+    }
+  },
+  {
+    "slug": "harvard-dash",
+    "name": "Harvard DASH",
+    "org": "Harvard Library",
+    "category": "institutional-repository",
+    "homepage": "https://dash.harvard.edu/",
+    "probe_url": "https://dash.harvard.edu/",
+    "expect": null,
+    "alt_probe_url": "https://dash.harvard.edu/sitemap_index.xml",
+    "alt_expect": "<sitemapindex",
+    "status_page": null,
+    "why": "Harvard open-access repository",
+    "observed": {
+      "at": "2026-12-28T02:04:45Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://dash.harvard.edu/",
+      "note": "Empty 202 with x-amzn-waf-action: challenge; REST API returned 429; sitemap answers"
+    }
+  },
+  {
+    "slug": "mit-dspace",
+    "name": "DSpace@MIT",
+    "org": "MIT Libraries",
+    "category": "institutional-repository",
+    "homepage": "https://dspace.mit.edu/home",
+    "probe_url": "https://dspace.mit.edu/home",
+    "expect": "MIT Open Scholarship",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "MIT open-access repository and theses",
+    "observed": {
+      "at": "2026-12-28T02:04:45Z",
+      "state": "degraded",
+      "http": 200,
+      "final_url": "https://dspace.mit.edu/home",
+      "note": "Banner: \"Our repository is under heavy load. This intermittently causes errors with pages loading, files appearing, and media being played.\""
+    }
+  },
+  {
+    "slug": "stanford-sdr",
+    "name": "Stanford Digital Repository",
+    "org": "Stanford University Libraries",
+    "category": "institutional-repository",
+    "homepage": "https://purl.stanford.edu/",
+    "probe_url": "https://purl.stanford.edu/",
+    "expect": "Persistent URLs (PURLs)",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Stanford repository behind persistent URLs",
+    "observed": {
+      "at": "2026-12-28T02:04:46Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://purl.stanford.edu/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "caltech-authors",
+    "name": "CaltechAUTHORS",
+    "org": "Caltech Library",
+    "category": "institutional-repository",
+    "homepage": "https://authors.library.caltech.edu/",
+    "probe_url": "https://authors.library.caltech.edu/",
+    "expect": "Recent uploads",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Caltech research repository",
+    "observed": {
+      "at": "2026-12-28T02:04:46Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://authors.library.caltech.edu/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "oxford-ora",
+    "name": "Oxford ORA",
+    "org": "University of Oxford",
+    "category": "institutional-repository",
+    "homepage": "https://ora.ox.ac.uk/",
+    "probe_url": "https://ora.ox.ac.uk/",
+    "expect": "Oxford University Research Archive",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Oxford research and theses repository",
+    "observed": {
+      "at": "2026-12-28T02:04:46Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ora.ox.ac.uk/",
+      "note": "Up; notes ORA office closed 24 Dec 2026 to 4 Jan 2027"
+    }
+  },
+  {
+    "slug": "cambridge-apollo",
+    "name": "Apollo (Cambridge)",
+    "org": "University of Cambridge",
+    "category": "institutional-repository",
+    "homepage": "https://www.repository.cam.ac.uk/",
+    "probe_url": "https://www.repository.cam.ac.uk/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Cambridge research repository",
+    "observed": {
+      "at": "2026-12-28T02:05:43Z",
+      "state": "down",
+      "http": 503,
+      "final_url": "https://www.repository.cam.ac.uk/",
+      "note": "503 \"No server is available to handle this request.\" on three probes"
+    }
+  },
+  {
+    "slug": "eth-research-collection",
+    "name": "ETH Research Collection",
+    "org": "ETH Library",
+    "category": "institutional-repository",
+    "homepage": "https://www.research-collection.ethz.ch/",
+    "probe_url": "https://www.research-collection.ethz.ch/",
+    "expect": "Research Collection | ETH Library",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "ETH Zurich publications and theses",
+    "observed": {
+      "at": "2026-12-28T02:04:52Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.research-collection.ethz.ch/",
+      "note": "JavaScript app shell with title only; /server/api also returned 200"
+    }
+  },
+  {
+    "slug": "cern-cds",
+    "name": "CERN Document Server",
+    "org": "CERN",
+    "category": "institutional-repository",
+    "homepage": "https://cds.cern.ch/",
+    "probe_url": "https://cds.cern.ch/",
+    "expect": "Latest LHC papers",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://cern.service-now.com/service-portal?id=service_status_board",
+    "why": "Core high-energy physics repository",
+    "observed": {
+      "at": "2026-12-28T02:04:47Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://cds.cern.ch/",
+      "note": "Home page content served"
+    }
+  },
+  {
+    "slug": "escholarship",
+    "name": "eScholarship",
+    "org": "California Digital Library",
+    "category": "institutional-repository",
+    "homepage": "https://escholarship.org/",
+    "probe_url": "https://escholarship.org/",
+    "expect": null,
+    "alt_probe_url": "https://escholarship.org/robots.txt",
+    "alt_expect": "siteMapIndex.xml",
+    "status_page": null,
+    "why": "University of California open-access repository",
+    "observed": {
+      "at": "2026-12-28T02:04:46Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://escholarship.org/",
+      "note": "Empty 202 with x-amzn-waf-action: challenge; OAI returned 403; robots.txt answers"
+    }
+  },
+  {
+    "slug": "deep-blue",
+    "name": "Deep Blue",
+    "org": "University of Michigan Library",
+    "category": "institutional-repository",
+    "homepage": "https://deepblue.lib.umich.edu/",
+    "probe_url": "https://deepblue.lib.umich.edu/",
+    "expect": null,
+    "alt_probe_url": "https://deepblue.lib.umich.edu/robots.txt",
+    "alt_expect": "content signals",
+    "status_page": null,
+    "why": "Michigan institutional repository",
+    "observed": {
+      "at": "2026-12-28T02:04:46Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://deepblue.lib.umich.edu/",
+      "note": "Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge); OAI also challenged; robots.txt answers"
+    }
+  }
+]

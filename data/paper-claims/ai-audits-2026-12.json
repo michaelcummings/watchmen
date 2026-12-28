@@ -1,0 +1,1562 @@
+[
+  {
+    "slug": "blacklight-science-2026-500-papers-rng",
+    "title": "500 papers: source data said to match random-number generator output (Blacklight Science)",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 500,
+    "papers_list_url": "https://blacklight.science/posts/papers-report-rng-data/",
+    "institutions": [],
+    "field": "many fields",
+    "claim": "In 500 published papers, numbers presented as measured data match the output of random-number generators, and no statement was found that they were simulated.",
+    "claim_quote": "In 500 published scientific papers, numbers presented as measured data match the outputs of random number generators.",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "A list of the 500 papers with a description of the matching values in each, a downloadable table and, from 18 December, code that regenerates the values.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "mixed",
+    "response": "Springer Nature’s director of research integrity told STAT the concerns are taken seriously and that substantiated ones will lead to editorial action. A later report says PLOS, Springer Nature, Frontiers and Taylor & Francis told Nature they were starting to look into the flagged papers.",
+    "response_quote": "Automated findings require careful human assessment but can help us identify papers for further scrutiny. Where concerns are substantiated, we will take appropriate editorial action.",
+    "response_source": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+    "summary": "Blacklight Science published a list of 500 papers on 10 December 2026. It says values in each match the output of a random-number generator. It says it does not know how the numbers got there and makes no claims about intent. It began adding author responses on 16 December, and corrected entries that day and the next. Two of its entries now say a first statement was wrong and that Blacklight regrets the error. A computational social scientist, Joe Bak-Coleman, has published a critique arguing that several flagged cases are harmless.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight published the list of 500 papers.",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-16",
+        "event": "Blacklight began adding author responses to entries.",
+        "source": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "Blacklight updated entries after later checks and marked corrected ones.",
+        "source": "https://web.archive.org/web/20261220144226/https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-20",
+        "event": "Joe Bak-Coleman published a critique of several entries.",
+        "source": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list."
+      },
+      {
+        "url": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "2026-12-16: Added author responses (italics)",
+        "relevance": "Shows when author responses first appeared."
+      },
+      {
+        "url": "https://web.archive.org/web/20261220144226/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2026-12-28",
+        "quote": "2026-12-17: Updated entries with later checks, corrected entries (italics)",
+        "relevance": "Shows when entries were corrected."
+      },
+      {
+        "url": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+        "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data",
+        "publisher": "Smithsonian Magazine",
+        "kind": "news",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "Where concerns are substantiated, we will take appropriate editorial action.",
+        "relevance": "Quotes Springer Nature’s statement to STAT, whose full article is behind a paywall."
+      },
+      {
+        "url": "https://news.sulat.com/2026/12/27/ai-science-paper-audits",
+        "title": "AI audits of science papers",
+        "publisher": "Sulat",
+        "kind": "news",
+        "published_at": "2026-12-27",
+        "retrieved_at": "2026-12-28",
+        "quote": "PLOS, Springer Nature, Frontiers and Taylor & Francis told Nature they’re starting to look into the flagged papers.",
+        "relevance": "Second-hand report of a Nature news story that is offline."
+      },
+      {
+        "url": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+        "title": "What Blacklights Reveal",
+        "publisher": "Joe Bak-Coleman",
+        "kind": "claim",
+        "published_at": "2026-12-20",
+        "retrieved_at": "2026-12-28",
+        "quote": "The examples above highlight various types of gunk that shines in the Blacklight but would scarcely be worth the time it takes to issue a correction.",
+        "relevance": "A named critic’s view of the list."
+      }
+    ],
+    "open_questions": [
+      "No formal body has ruled on the set as a whole.",
+      "The Nature news story on the publishers’ response could not be opened; nature.com is offline.",
+      "How many of the 500 papers a person has checked is not stated on the page.",
+      "The state of every listed paper was not checked for this record. Blacklight said none had a notice on Crossref when it published."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "metascience-observatory-2026-rng-screen",
+    "title": "Papers whose data are said to match random-number output (Metascience Observatory): 380 at release, 513 listed on 28 December",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 513,
+    "papers_list_url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+    "institutions": [],
+    "field": "many fields",
+    "claim": "Hundreds of open-access papers present values as data that match random-number generator output, without clearly disclosing that the values were generated.",
+    "claim_quote": "Now I am following by releasing information about 380 papers where I’ve found problematic unreported RNG usage.",
+    "claimed_by": "Dan Elton, Metascience Observatory",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "method": "The group’s own code matches tables, supplementary files and PDF figures against random-number sequences. An AI model then screens out uses that have an innocent explanation.",
+    "ai_assisted": true,
+    "evidence_offered": "A public list with a page per paper, the detection code, and code that reproduces many of the matches.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "mixed",
+    "response": "Ars Technica reported that around twenty authors had replied to Elton saying the data was included as an innocent mistake. One listed paper has been retracted.",
+    "response_quote": "So far, around twenty authors have responded to Elton saying the data was included as an innocent mistake.",
+    "response_source": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+    "summary": "Dan Elton of the Metascience Observatory released 380 papers on 10 December 2026, 147 of them also on Blacklight’s list. He said about 30 had been reviewed in detail by a person at that point. On 28 December the project page listed 513 papers. The group’s overview page gave a total of 563 published findings, 46 of them reviewed. It says the AI screening is estimated to be over 95% accurate and that mistakes are possible. Each finding page says nothing shown is intended as an accusation of misconduct. The overview page counts one retraction.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Elton released information about 380 papers.",
+        "source": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+      },
+      {
+        "at": "2026-12-28",
+        "event": "The project page listed 513 papers and the overview page 563 findings.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "title": "Detecting unreported random number generator usage in scientific papers and datasets",
+        "publisher": "Dan Elton / Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "only ~30 have been reviewed in detail so far by me",
+        "relevance": "The release, with its own limits."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+        "title": "Screening PubMed Central articles for RNG-generated data",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "Papers with findings (513 papers)",
+        "relevance": "The list as it stood on 28 December."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "title": "Screening projects and findings",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "We estimate that the accuracy of our AI screening is over 95%, but mistakes are possible, so please keep that in mind.",
+        "relevance": "The group’s own caveat, and its counts of findings, reviews and retractions."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities.",
+        "relevance": "The standing caveat printed on finding pages, here on one of them."
+      },
+      {
+        "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+        "title": "Researchers find many papers have randomly generated data",
+        "publisher": "Ars Technica",
+        "kind": "news",
+        "published_at": "2026-12-23",
+        "retrieved_at": "2026-12-28",
+        "quote": "So far, around twenty authors have responded to Elton saying the data was included as an innocent mistake.",
+        "relevance": "Second-hand count of author replies."
+      }
+    ],
+    "open_questions": [
+      "No formal body has ruled on the set as a whole.",
+      "The group’s two pages give different totals (513 papers and 563 findings) and do not explain the gap. The count here is the number on the list itself.",
+      "Most listed findings had not been reviewed by a person."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "handmer-2026-alzheimers-image-reuse",
+    "title": "Alzheimer’s papers: about a hundred re-used images, then more cases in later screens (Casey Handmer)",
+    "scope": "set",
+    "paper": null,
+    "papers_count": null,
+    "papers_list_url": "https://science.caseyhandmer.com/alzheimers/",
+    "institutions": [],
+    "field": "Alzheimer’s disease research",
+    "claim": "Specific figures in Alzheimer’s papers contain substantially similar image data that is labelled as different experiments, specimens, treatments or patients.",
+    "claim_quote": "After burning less than $100 of tokens, I found pretty obvious image recycling in 17 of the top 200 most-cited research groups.",
+    "claimed_by": "Casey Handmer",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://science.caseyhandmer.com/alzheimers/",
+    "method": "Software compared figure images across and within papers. AI models read the matches; the 28 December cases were found by a keypoint search and checked by eye.",
+    "ai_assisted": true,
+    "evidence_offered": "Side-by-side panels with correlation scores, named papers and figure numbers.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "mixed",
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "summary": "Casey Handmer published this analysis on 10 December 2026 and has extended it since. A wider December screen added 77 cases of matching images and 35 of matching table numbers. An update on 28 December added 59 more papers. Handmer says the post makes statements about published documents, not about why an image was repeated or who did it. The post says a repeated image can come from mistakes, mislabelled files or an undisclosed shared control as well as from misconduct.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Handmer published the first cases.",
+        "source": "https://science.caseyhandmer.com/alzheimers/"
+      },
+      {
+        "at": "2026-12-28",
+        "event": "Handmer added 59 more papers.",
+        "source": "https://science.caseyhandmer.com/alzheimers/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "title": "I found about a hundred re-used images in Alzheimer’s papers",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We are not saying why it happened, who did it, or that any author intended to deceive anyone.",
+        "relevance": "The author’s own caveat."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "title": "December screen",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-28",
+        "quote": "A wider screen in December, of about 12,000 more open-access papers for about $630 of tokens, found 77 more cases of matching images under different labels and 35 of matching table numbers.",
+        "relevance": "Size of the second round."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "title": "Second update",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-28",
+        "quote": "Second update, 28 December 2026: 59 more papers with re-used images",
+        "relevance": "Size of the third round."
+      }
+    ],
+    "open_questions": [
+      "No formal body has ruled on the set as a whole.",
+      "The page counts cases, groups and papers in different rounds, so no single number of papers is given here.",
+      "No reply from a named author or journal was found on the page or in the coverage read. Individual cases were not searched one by one."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "strange-models-2026-cancer-image-reuse",
+    "title": "866 cancer papers with images said to be re-used under different labels (Strange Models)",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 866,
+    "papers_list_url": "https://strangemodels.com/cancer/",
+    "institutions": [],
+    "field": "cancer research",
+    "claim": "Of 99,013 papers processed, 866 contain concerning re-use of images.",
+    "claim_quote": "Presently, I have processed 99,013 papers, and have found 866 papers with concerning image re-use.",
+    "claimed_by": "Strange Models",
+    "claimed_at": "2026-12-13",
+    "claim_url": "https://strangemodels.com/cancer/",
+    "method": "Computer-vision matching of figure images, with AI models used to review the matches.",
+    "ai_assisted": true,
+    "evidence_offered": "Selected side-by-side examples with paper names and figure numbers.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "mixed",
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "summary": "Strange Models published this post on 13 December 2026, inspired by Casey Handmer’s work. It says an image shown under conflicting labels is likely to be fraudulent or erroneous in at least one of the papers. It also says a repeated image could have many explanations besides fraud, including a wrong upload, a shared control or a mistake by the reviewer. The author says they are not an expert in detecting scientific fraud and could not contact every researcher and journal.",
+    "timeline": [
+      {
+        "at": "2026-12-13",
+        "event": "The post was published.",
+        "source": "https://strangemodels.com/cancer/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://strangemodels.com/cancer/",
+        "title": "I found re-used images in cancer papers",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "It is important to note that any particular repeated image could have any number of explanations besides outright fraud.",
+        "relevance": "The author’s own caveat."
+      },
+      {
+        "url": "https://strangemodels.com/cancer/",
+        "title": "Contact with researchers",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "I was not able to contact each researcher and journal.",
+        "relevance": "Limits on outreach."
+      }
+    ],
+    "open_questions": [
+      "No formal body has ruled on the set as a whole.",
+      "The date is that of the post. The 866 count may have been updated later.",
+      "No reply from an author or journal was found."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "wang-2026-nature-protein-cages",
+    "title": "Protein cage paper in Nature: particle sizes in Figure 2d match random numbers",
+    "scope": "paper",
+    "paper": {
+      "title": "De novo design of quasisymmetric two-component protein cages",
+      "authors": [
+        "Shunzhi Wang",
+        "Ying Xie",
+        "David Chmielewski",
+        "David Baker (senior author)"
+      ],
+      "journal": "Nature",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-10464-0",
+      "url": "https://doi.org/10.1038/s41586-026-10464-0"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of Washington",
+      "New York University",
+      "Pohang University of Science and Technology"
+    ],
+    "field": "protein design",
+    "claim": "In Figure 2d, 441 of 450 particle sizes in three groups match NumPy random numbers rounded to whole nanometres.",
+    "claim_quote": "In Fig. 2d, 441 of 450 sizes in three groups match NumPy random numbers rounded to whole nanometers.",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13412984/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "The formula, seed and spreadsheet cells, with code to regenerate the values.",
+    "status": "acknowledged",
+    "status_basis": "David Baker, the senior author, acknowledged abnormal data in the paper and later wrote of “NumPy-generated values” in it. How they got there is still being investigated.",
+    "status_basis_quote": "We are continuing to investigate how the NumPy-generated values were introduced into the publication.",
+    "status_basis_source": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "status_changed_at": "2026-12-12",
+    "paper_status": "corrected",
+    "response": "Baker apologised to readers and the journal, thanked Blacklight and took full responsibility as senior author. The team remeasured the Figure 2d sizes by hand and promised a full report. The statement does not say anyone fabricated data.",
+    "response_quote": "I apologize to the readers of our article and to the journal, and thank Blacklight for identifying these problems.",
+    "response_source": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "summary": "Blacklight listed this paper on 10 December 2026. Baker acknowledged data abnormalities on 12 December, in the particle sizes and in fluorescence data. An update on 14 December gave sizes remeasured from 67 micrographs. The Metascience Observatory ran its own code and published a match for 450 values. A separate investigation of the fluorescence data is under way in a collaborator’s lab. The paper had an author correction on 9 June 2026, before these claims. The institute’s own AI review of over 200 papers also named potential concerns in three other papers.",
+    "timeline": [
+      {
+        "at": "2026-06-09",
+        "event": "Nature published an author correction, before the claim was made.",
+        "source": "https://api.crossref.org/works/10.1038/s41586-026-10763-6"
+      },
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13412984/"
+      },
+      {
+        "at": "2026-12-12",
+        "event": "Baker acknowledged data abnormalities and apologised.",
+        "source": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
+      },
+      {
+        "at": "2026-12-14",
+        "event": "The institute posted remeasured sizes.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41586-026-10464-0"
+      },
+      {
+        "at": "2026-12-15",
+        "event": "The Metascience Observatory published its own analysis.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41586-026-10464-0"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13412984/",
+        "title": "Random numbers reported as the sizes of protein cages",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "In Fig. 2d, 441 of 450 sizes in three groups match NumPy random numbers rounded to whole nanometers.",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list."
+      },
+      {
+        "url": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "title": "Statement on Blacklight findings",
+        "publisher": "Institute for Protein Design, University of Washington",
+        "kind": "archive",
+        "published_at": "2026-12-12",
+        "retrieved_at": "2026-12-28",
+        "quote": "We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose when this assessment is complete.",
+        "relevance": "The senior author’s statement and updates, read in the Internet Archive copy of 23 December because the live page timed out."
+      },
+      {
+        "url": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "title": "Statement on Blacklight findings: internal review",
+        "publisher": "Institute for Protein Design, University of Washington",
+        "kind": "archive",
+        "published_at": "2026-12-12",
+        "retrieved_at": "2026-12-28",
+        "quote": "Based on the review, we have identified potential concerns about reported results in the following papers:",
+        "relevance": "Source for the institute’s wider review."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41586-026-10464-0",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "They provided an additional update on December 14 on the same page presenting the corrected data for Figure 2D.",
+        "relevance": "A second, named group’s analysis and the date of the update."
+      },
+      {
+        "url": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "The authors acknowledge that Figure 2d contains randomly generated data, and are investigating the issue.",
+        "relevance": "Blacklight’s record of the authors’ response."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1038/s41586-026-10763-6",
+        "title": "Author Correction: De novo design of quasisymmetric two-component protein cages",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-06-09",
+        "retrieved_at": "2026-12-28",
+        "quote": "Author Correction: De novo design of quasisymmetric two-component protein cages",
+        "relevance": "Record of the June correction. nature.com is offline."
+      }
+    ],
+    "open_questions": [
+      "How did the generated values enter the paper? The full report had not been found.",
+      "No notice from Nature about these claims was found; nature.com is offline.",
+      "What the June correction changed could not be read.",
+      "The status is not “proven”: no body has ruled, and the statement does not admit fabrication."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "lin-2026-frontnuclmed-tare-meta-analysis",
+    "title": "Liver-cancer meta-analysis in Frontiers in Nuclear Medicine: study table matches random numbers; paper retracted",
+    "scope": "paper",
+    "paper": {
+      "title": "Meta-analysis of efficacy and safety of Yttrium-90 radioembolization (TARE) in the treatment of advanced hepatocellular carcinoma",
+      "authors": [
+        "Hongyin Lin",
+        "Quanhui Tan"
+      ],
+      "journal": "Frontiers in Nuclear Medicine",
+      "publisher": "Frontiers",
+      "year": 2026,
+      "doi": "10.3389/fnume.2026.1784215",
+      "url": "https://doi.org/10.3389/fnume.2026.1784215"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Shanghai Sixth People’s Hospital",
+      "Shanghai Jiao Tong University"
+    ],
+    "field": "nuclear medicine",
+    "claim": "In Table 1, which describes 40 studies, 200 values in five columns match NumPy random draws with seed 42.",
+    "claim_quote": "Table 1: 200 values in five columns (Year, Country/Region, Sample Size(TARE), Mean Age(years), Male(%)) reproduce NumPy np.random.seed(42) draws.",
+    "claimed_by": "Dan Elton, Metascience Observatory",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnume.2026.1784215",
+    "method": "The group’s random-number matching code, followed by AI screening and review by Elton.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates the five columns. Elton also noted that the 40 studies are not in the reference list.",
+    "status": "likely",
+    "status_basis": "The publisher retracted the paper because the authors did not provide raw data or a satisfactory explanation. The notice does not rule on intent or use the word fabrication.",
+    "status_basis_quote": "The authors failed to provide the raw data or a satisfactory explanation during the investigation, which was conducted in accordance with Frontiers’ policies.",
+    "status_basis_source": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full",
+    "status_changed_at": "2026-12-11",
+    "paper_status": "retracted",
+    "response": "Frontiers said its editors no longer have confidence in the findings. The notice says the authors had a chance to respond. No public reply from the authors was found.",
+    "response_quote": "Given the concerns, and the lack of raw data, the editors no longer have confidence in the findings presented in the article.",
+    "response_source": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full",
+    "summary": "Elton wrote to the authors and the journal on 21 November 2026 and put the finding online on 10 December. Elton says the journal told him on 24 November it would retract. Frontiers published the retraction notice on 11 December. The notice says concerns were raised about the validity of the data and that the authors did not supply raw data or a satisfactory explanation. It does not mention random numbers and does not say the data were fabricated. Elton says the paper already had a PubPeer comment about incorrect DOIs in its references.",
+    "timeline": [
+      {
+        "at": "2026-11-21",
+        "event": "Elton emailed the authors and the journal.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnume.2026.1784215"
+      },
+      {
+        "at": "2026-11-24",
+        "event": "The journal replied that it had decided to retract, by Elton’s account.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnume.2026.1784215"
+      },
+      {
+        "at": "2026-12-10",
+        "event": "The finding was published online.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnume.2026.1784215"
+      },
+      {
+        "at": "2026-12-11",
+        "event": "Frontiers published the retraction notice.",
+        "source": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnume.2026.1784215",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "After an internal investigation, the journal decided to retract the article.",
+        "relevance": "The claim and its dates."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnume.2026.1784215",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities.",
+        "relevance": "The group’s own caveat."
+      },
+      {
+        "url": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full",
+        "title": "Retraction: Meta-analysis of efficacy and safety of Yttrium-90 radioembolization (TARE)",
+        "publisher": "Frontiers in Nuclear Medicine",
+        "kind": "official",
+        "published_at": "2026-12-11",
+        "retrieved_at": "2026-12-28",
+        "quote": "Following publication, concerns were raised regarding the validity of the data in the article.",
+        "relevance": "The retraction notice."
+      },
+      {
+        "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "title": "Detecting unreported random number generator usage in scientific papers and datasets",
+        "publisher": "Dan Elton / Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "The comment points out that many of the DOIs in the references are incorrect.",
+        "relevance": "Background on an earlier PubPeer comment."
+      }
+    ],
+    "open_questions": [
+      "The notice does not say which concerns led to the retraction, or whether they included the random-number match.",
+      "No public statement from the authors was found."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "bairakdar-2025-natcommun-cancer-origins",
+    "title": "Cancer cell-of-origin paper in Nature Communications: a supplementary panel drawn from simulated data",
+    "scope": "paper",
+    "paper": {
+      "title": "Learning the cellular origins across cancers using single-cell chromatin landscapes",
+      "authors": [
+        "Mohamad D. Bairakdar",
+        "Wooseung Lee",
+        "Bruno Giotti",
+        "Alexander M. Tsankov (senior author)"
+      ],
+      "journal": "Nature Communications",
+      "publisher": "Springer Nature",
+      "year": 2025,
+      "doi": "10.1038/s41467-025-63957-3",
+      "url": "https://doi.org/10.1038/s41467-025-63957-3"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Icahn School of Medicine at Mount Sinai",
+      "University of Zagreb"
+    ],
+    "field": "cancer genomics",
+    "claim": "The points in Supplementary Figure 11a are random numbers from R, and the paper’s text does not say so.",
+    "claim_quote": "The 1,000 points of Supp. Fig. 11a come from R's rnorm()",
+    "claimed_by": "Blacklight Science; also listed by the Metascience Observatory",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC12443996/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates the values in the panel’s source data.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "published",
+    "response": "Alexander Tsankov told STAT the graph was only illustrative and was made with simulated data to help readers interpret the real data beneath it. The authors also pointed to a comment in their public code. Tsankov asked Blacklight to remove the paper.",
+    "response_quote": "And the graph was merely illustrative. It was made with simulated data, he said, to help readers interpret real data beneath.",
+    "response_source": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+    "summary": "Both audit groups listed this paper. The authors agree the panel uses simulated data and say it was an illustration. The Metascience Observatory took its page down on 12 December 2026 and put it back on 16 December as a “very minor issue”. It says the panel does not affect any conclusion and that no journal correction is needed. Blacklight kept its entry and added the authors’ response. It says no statistic in the paper is computed on this panel, and that the paper’s text does not disclose the simulation.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Both groups listed the paper.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3"
+      },
+      {
+        "at": "2026-12-12",
+        "event": "The Metascience Observatory took its page down after the author replied.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3"
+      },
+      {
+        "at": "2026-12-16",
+        "event": "It put the page back as a very minor issue. Blacklight added the authors’ response.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "STAT published Tsankov’s account.",
+        "source": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC12443996/",
+        "title": "The 1,000 points of Supp. Fig. 11a come from R’s rnorm()",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "No statistic in the paper is computed on this panel.",
+        "relevance": "The claim, and Blacklight’s own limit on it."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list."
+      },
+      {
+        "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+        "title": "Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
+        "publisher": "STAT",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-28",
+        "quote": "And the graph was merely illustrative. It was made with simulated data, he said, to help readers interpret real data beneath.",
+        "relevance": "The senior author’s account. Only the opening of the article is free to read."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "Initially we took the card down on 12-12-2026.",
+        "relevance": "The second group’s removal, restoration and reasoning."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "I want to emphasize again this is a very minor issue.",
+        "relevance": "The second group’s view of its weight."
+      }
+    ],
+    "open_questions": [
+      "The status stays at “claimed”. The authors rebut the suggestion that these were passed off as real data, but neither group has withdrawn its listing and no journal has ruled. It is not “likely” because what the authors confirm is an illustration, not a data problem."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "li-2018-scirep-regret-risk",
+    "title": "Regret and risk study in Scientific Reports: flagged ratings were the task’s random starting positions",
+    "scope": "paper",
+    "paper": {
+      "title": "Parsing cultural impacts on regret and risk in Iran, China and the United Kingdom",
+      "authors": [
+        "Li Li",
+        "Shiro Kumano",
+        "Anita Keshmirian",
+        "Bahador Bahrami",
+        "Jian Li",
+        "Nicholas D. Wright"
+      ],
+      "journal": "Scientific Reports",
+      "publisher": "Springer Nature",
+      "year": 2018,
+      "doi": "10.1038/s41598-018-30680-7",
+      "url": "https://doi.org/10.1038/s41598-018-30680-7"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Peking University",
+      "University College London",
+      "NTT Corporation",
+      "University of Tehran",
+      "Institute for Cognitive Science Studies",
+      "Ludwig Maximilian University of Munich",
+      "Georgetown University"
+    ],
+    "field": "psychology",
+    "claim": "In three supplementary files, 151 of 8,974 participant ratings are reproduced exactly by MATLAB’s random-number function.",
+    "claim_quote": "In three of the supplementary data files, 151 of the 8,974 participant ratings (on the -50 to +50 scale) are reproduced exactly by MATLAB's rand(), and they contribute to the plotted group means.",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "The matching values and file rows.",
+    "status": "disproven",
+    "status_basis": "Blacklight corrected its own entry: the values are the task’s randomly placed starting positions, recorded when a participant confirmed without moving the cursor.",
+    "status_basis_quote": "These values are not generated data, contrary to our initial statement. Blacklight regrets the error.",
+    "status_basis_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC6138714/",
+    "status_changed_at": "2026-12-17",
+    "paper_status": "published",
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "summary": "Blacklight listed this 2018 paper on 10 December 2026. Ratings in the study were given with a cursor that started at a random place on the scale. Some participants confirmed without moving it, so the starting position became the rating. Blacklight now says the values are not generated data and that it regrets the error. The paper is still on its list with the corrected text.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "Blacklight corrected entries. This correction is in the copy archived on 20 December and not in the one from early on 17 December.",
+        "source": "https://web.archive.org/web/20261220144226/https://blacklight.science/posts/papers-report-rng-data/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "they contribute to the plotted group means",
+        "relevance": "The first version of the claim."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC6138714/",
+        "title": "Unmoved ratings equal the task’s random cursor starts",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2026-12-28",
+        "quote": "The ratings corresponding to MATLAB's random number generator are the task's own randomly placed starting positions of the rating cursor, which become the rating when a participant confirms without moving the cursor.",
+        "relevance": "The correction."
+      },
+      {
+        "url": "https://web.archive.org/web/20261220144226/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2026-12-28",
+        "quote": "2026-12-17: Updated entries with later checks, corrected entries (italics)",
+        "relevance": "Dates the correction."
+      },
+      {
+        "url": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+        "title": "What Blacklights Reveal",
+        "publisher": "Joe Bak-Coleman",
+        "kind": "claim",
+        "published_at": "2026-12-20",
+        "retrieved_at": "2026-12-28",
+        "quote": "Their method correctly identified random numbers but failed to identify them as a design choice.",
+        "relevance": "A critic’s account of the same error."
+      }
+    ],
+    "open_questions": [
+      "Blacklight’s correction does not say whether the authors contacted it. No public statement from the authors was found.",
+      "The exact day of the correction is taken from Blacklight’s change log, which does not name the paper."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "kim-2026-natcommun-optical-puf",
+    "title": "Optical security device paper in Nature Communications: 20 placeholder values that were not used in the figure",
+    "scope": "paper",
+    "paper": {
+      "title": "Solvent-triggered reconfiguration of optical physical unclonable functions",
+      "authors": [
+        "Ji Hoon Kim",
+        "Jihee Kim",
+        "Jung Gun Bae",
+        "Junsik Choi"
+      ],
+      "journal": "Nature Communications",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-74463-5",
+      "url": "https://doi.org/10.1038/s41467-026-74463-5"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Seoul National University",
+      "Seoul National University of Science and Technology",
+      "University of Pennsylvania"
+    ],
+    "field": "materials science",
+    "claim": "The 300-second point and its error bar in Figure 2e are the mean and spread of 20 random numbers.",
+    "claim_quote": "The 300-second point and its error bar in Figure 2e are the mean and SD of these 20 values.",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "A match between 20 cells of the source data file and NumPy random numbers.",
+    "status": "disproven",
+    "status_basis": "Blacklight corrected its own entry: the 20 random values are in the data file but were not plotted or analysed in the paper.",
+    "status_basis_quote": "However, these values were not plotted or analyzed in the paper, contrary to our initial statement. Blacklight regrets the error.",
+    "status_basis_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13438844/",
+    "status_changed_at": "2026-12-16",
+    "paper_status": "published",
+    "response": "By Blacklight’s account, the authors say placeholder values were left in the source data file by mistake.",
+    "response_quote": "The authors acknowledge that randomly generated placeholder values were mistakenly left in the Source Data file.",
+    "response_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13438844/",
+    "summary": "Blacklight first said that a point in Figure 2e was calculated from 20 random numbers. It later corrected this. The random numbers are in the source data file, and the authors acknowledge that they were placeholders left there by mistake. Blacklight now says the published figure does not plot them. It says it regrets the error. The paper is still on its list with the corrected text.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-16",
+        "event": "Blacklight added the authors’ response and its correction. They are in the copy archived early on 17 December.",
+        "source": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "The 300-second point and its error bar in Figure 2e are the mean and SD of these 20 values.",
+        "relevance": "The first version of the claim."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13438844/",
+        "title": "Twenty microcube sizes at 300 s in Fig. 2e come from NumPy’s normal draws",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2026-12-28",
+        "quote": "These values are not what Figure 2e plots",
+        "relevance": "The corrected entry."
+      },
+      {
+        "url": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "Blacklight regrets the error.",
+        "relevance": "Dates the correction."
+      },
+      {
+        "url": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+        "title": "What Blacklights Reveal",
+        "publisher": "Joe Bak-Coleman",
+        "kind": "claim",
+        "published_at": "2026-12-20",
+        "retrieved_at": "2026-12-28",
+        "quote": "Troublingly, this was removed, obscuring the record of Blacklight’s claims.",
+        "relevance": "A critic’s account of the change."
+      }
+    ],
+    "open_questions": [
+      "What was withdrawn is the claim about the figure. The random placeholder values were in the data file, and the authors acknowledge that.",
+      "No statement by the authors in their own words was found, and no correction of the data file."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "guan-2025-commsbiol-embsam",
+    "title": "Embryo imaging paper in Communications Biology: 639 random numbers in a supplementary file",
+    "scope": "paper",
+    "paper": {
+      "title": "EmbSAM: cell boundary localization and Segment Anything Model for fast images of developing embryos",
+      "authors": [
+        "Guoye Guan",
+        "Cunmin Zhao",
+        "Zelin Li",
+        "Pei Zhang"
+      ],
+      "journal": "Communications Biology",
+      "publisher": "Springer Nature",
+      "year": 2025,
+      "doi": "10.1038/s42003-025-09220-3",
+      "url": "https://doi.org/10.1038/s42003-025-09220-3"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Harvard Medical School",
+      "Dana-Farber Cancer Institute",
+      "Hong Kong Baptist University",
+      "City University of Hong Kong",
+      "Beijing Normal University",
+      "Peking University",
+      "Western University",
+      "Chinese University of Hong Kong",
+      "Westlake University"
+    ],
+    "field": "developmental biology",
+    "claim": "639 of the 679 signal-to-noise values behind Supplementary Figure 35B come from Python’s random-number function.",
+    "claim_quote": "639 of 679 SNR values in Supp. Fig. 35B come from Python's random()",
+    "claimed_by": "Blacklight Science; also listed by the Metascience Observatory",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC12764838/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates all 639 values.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "published",
+    "response": "By Blacklight’s account, the authors found the numbers had been added inadvertently, found the code responsible and are preparing a correction. They say the comparison’s conclusion does not change.",
+    "response_quote": "The authors found that 639 randomly generated numbers were inadvertently added to the file. They have found the code responsible and are preparing a correction.",
+    "response_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC12764838/",
+    "summary": "Blacklight listed this paper on 10 December 2026. The Metascience Observatory reproduced the match with its own code and published it on 16 December. Dan Elton says one author told him the numbers should not have been in the file. The authors say they were added inadvertently and that they are preparing a correction. Both groups say the result shown in the figure does not change. The Metascience Observatory calls it a very minor issue. “Likely” here means the generated numbers are acknowledged, not that anyone meant to deceive.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s42003-025-09220-3"
+      },
+      {
+        "at": "2026-12-16",
+        "event": "The authors replied to the Metascience Observatory, which published its finding.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s42003-025-09220-3"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC12764838/",
+        "title": "639 of 679 SNR values in Supp. Fig. 35B come from Python’s random()",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "The conclusions of the SNR comparison remain unchanged.",
+        "relevance": "The claim and the authors’ response."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s42003-025-09220-3",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "This is marked a minor issue because the random numbers do not change the box plot at all",
+        "relevance": "A second group’s analysis and its talk with an author."
+      }
+    ],
+    "open_questions": [
+      "Both accounts of the authors’ reply come from the audit groups. No statement in the authors’ own words was found.",
+      "No correction had been registered with Crossref on 28 December.",
+      "The authors' acknowledgement is known only from the account of Blacklight Science and the Metascience Observatory, who made the claim. No statement in the authors' own words, journal notice or independent report was found, so the status stays at claimed."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "sendra-2025-devcell-heart-tube",
+    "title": "Early heart development paper in Developmental Cell: cell coordinates match random numbers",
+    "scope": "paper",
+    "paper": {
+      "title": "Myocardium and endocardium of the early mammalian heart tube arise from independent multipotent lineages specified at the primitive streak",
+      "authors": [
+        "Miquel Sendra",
+        "Katie McDole",
+        "Juan de Dios Hourcade",
+        "Susana Temiño"
+      ],
+      "journal": "Developmental Cell",
+      "publisher": "Elsevier",
+      "year": 2025,
+      "doi": "10.1016/j.devcel.2025.05.002",
+      "url": "https://doi.org/10.1016/j.devcel.2025.05.002"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Centro Nacional de Investigaciones Cardiovasculares",
+      "MRC Laboratory of Molecular Biology",
+      "Aix-Marseille University",
+      "Howard Hughes Medical Institute",
+      "University of Jaén"
+    ],
+    "field": "developmental biology",
+    "claim": "The cell coordinates behind Supplementary Figure 6E to 6G match NumPy random numbers: 1,495 of 1,518 values.",
+    "claim_quote": "Cell coordinates behind Supplementary Fig. 6E-G come from NumPy's random normals",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC7618247/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates most of the coordinates. Blacklight marks the match as partly fitted.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "published",
+    "response": "By Blacklight’s account, the authors acknowledge placeholder data and have proposed a correction.",
+    "response_quote": "The authors acknowledge that the paper contains placeholder generated data, and have proposed a correction.",
+    "response_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC7618247/",
+    "summary": "Blacklight listed this paper on 10 December 2026. It says nearly all the cell coordinates in one supplementary data sheet are random numbers. It says a comparison reported in the main text, of how far two kinds of cell spread, is computed from them. By 16 December it had added that the authors acknowledge placeholder data and have proposed a correction. “Likely” here means the generated data are acknowledged, not that anyone meant to deceive.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-16",
+        "event": "Blacklight added the authors’ response.",
+        "source": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC7618247/",
+        "title": "Cell coordinates behind Supplementary Fig. 6E-G come from NumPy’s random normals",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "1,495 of the 1,518 coordinates follow the stream once X is clipped at 600, Y at 400 and Z to 50-200",
+        "relevance": "The claim and its limits."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list."
+      },
+      {
+        "url": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "The authors acknowledge that the paper contains placeholder generated data, and have proposed a correction.",
+        "relevance": "Dates the authors’ response."
+      }
+    ],
+    "open_questions": [
+      "The authors’ acknowledgement is known only from Blacklight. No statement in their own words was found.",
+      "No correction had been registered with Crossref on 28 December.",
+      "The authors' acknowledgement is known only from the account of Blacklight Science, who made the claim. No statement in the authors' own words, journal notice or independent report was found, so the status stays at claimed."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "li-2022-natcommun-mrna-lnp",
+    "title": "mRNA nanoparticle paper in Nature Communications: random values used as plotting positions",
+    "scope": "paper",
+    "paper": {
+      "title": "Payload distribution and capacity of mRNA lipid nanoparticles",
+      "authors": [
+        "Sixuan Li",
+        "Yizong Hu",
+        "Andrew Li",
+        "Jinghan Lin"
+      ],
+      "journal": "Nature Communications",
+      "publisher": "Springer Nature",
+      "year": 2022,
+      "doi": "10.1038/s41467-022-33157-4",
+      "url": "https://doi.org/10.1038/s41467-022-33157-4"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Johns Hopkins University"
+    ],
+    "field": "drug delivery",
+    "claim": "About 29,000 background values plotted in Figure 2c to 2e come from MATLAB’s random-number function.",
+    "claim_quote": "About 29,000 background values in Fig. 2c-e come from MATLAB's randn()",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC9508184/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates all 28,972 values.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "published",
+    "response": "By Blacklight’s account, the authors say the values are plotting positions for particles with no detected signal in one channel, needed to show them on logarithmic axes. They are preparing a technical note.",
+    "response_quote": "The authors state that the randomly generated values are plotting positions for events with no detected signal in one fluorescence channel, used to display them on logarithmic axes.",
+    "response_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC9508184/",
+    "summary": "Blacklight listed this paper on 10 December 2026. By 16 December it had added the authors’ explanation. Blacklight says it confirmed that the values sit only where no signal was detected, so particle counts and classification are unaffected. It also says the procedure was not described in the paper. The paper is still on the list.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-16",
+        "event": "Blacklight added the authors’ explanation and its own check.",
+        "source": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC9508184/",
+        "title": "About 29,000 background values in Fig. 2c-e come from MATLAB’s randn()",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "so particle counts and classification are unaffected, though the procedure was not described in the paper",
+        "relevance": "The claim, and Blacklight’s check of the explanation."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list."
+      },
+      {
+        "url": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "The authors are preparing a technical note.",
+        "relevance": "Dates the authors’ response."
+      },
+      {
+        "url": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+        "title": "What Blacklights Reveal",
+        "publisher": "Joe Bak-Coleman",
+        "kind": "claim",
+        "published_at": "2026-12-20",
+        "retrieved_at": "2026-12-28",
+        "quote": "It’s a visualization choice that didn’t factor into the analysis or claims.",
+        "relevance": "A critic’s view of the same case."
+      }
+    ],
+    "open_questions": [
+      "The status stays at “claimed”. Blacklight accepts that the counts are unaffected but has not withdrawn the entry or called it an error, so “disproven” would go further than the record.",
+      "No statement in the authors’ own words was found."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "allodi-2021-natcommun-als-locomotor",
+    "title": "ALS mouse study in Nature Communications: joint-angle data match random numbers",
+    "scope": "paper",
+    "paper": {
+      "title": "Locomotor deficits in a mouse model of ALS are paralleled by loss of V1-interneuron connections onto fast motor neurons",
+      "authors": [
+        "Ilary Allodi",
+        "Roser Montañana-Rosell",
+        "Raghavendra Selvan",
+        "Peter Löw",
+        "Ole Kiehn"
+      ],
+      "journal": "Nature Communications",
+      "publisher": "Springer Nature",
+      "year": 2021,
+      "doi": "10.1038/s41467-021-23224-7",
+      "url": "https://doi.org/10.1038/s41467-021-23224-7"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of Copenhagen",
+      "Karolinska Institutet"
+    ],
+    "field": "neuroscience",
+    "claim": "All 108 joint-angle values behind eight panels of Figure 8 match NumPy random numbers.",
+    "claim_quote": "Joint angles in eight Fig. 8 panels come from NumPy's random normals",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC8166981/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates all 108 values. Blacklight marks the match as partly fitted.",
+    "status": "acknowledged",
+    "status_basis": "Ole Kiehn, an author, told The New York Times that a scientist had used a random-number generator to make the flagged figure and had later overwritten the real data with the placeholder numbers. Kiehn called it a mistake.",
+    "status_basis_quote": "Kiehn said that a scientist had used a random number generator to create the figure flagged in the paper and later had overwritten the real data with this placeholder numbers.",
+    "status_basis_source": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
+    "status_changed_at": "2026-12-15",
+    "paper_status": "published",
+    "response": "Kiehn said the group is getting the right data and will send the journal an erratum. Kiehn thanked Blacklight for finding the mistake.",
+    "response_quote": "“We are in the process of getting the right data for the figure — when this is done, we will contact the Journal and provide an erratum with the right data,” Kiehn said in an email. “We are grateful to Blacklight Science for discovering our mistake.”",
+    "response_source": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
+    "summary": "Blacklight listed this paper on 10 December 2026. The New York Times reported Kiehn’s explanation on 15 December. The report does not name the scientist who used the generator. Kiehn described the event as a mistake and said an erratum would follow. “Likely” here means the generated numbers are acknowledged, not that anyone meant to deceive.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-15",
+        "event": "The New York Times published Kiehn’s explanation.",
+        "source": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC8166981/",
+        "title": "Joint angles in eight Fig. 8 panels come from NumPy’s random normals",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "Every plotted dot in these panels matches the source data.",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list."
+      },
+      {
+        "url": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
+        "title": "AI discovers possible errors or fraud in hundreds of science papers",
+        "publisher": "The New York Times, republished by The Philadelphia Inquirer",
+        "kind": "news",
+        "published_at": "2026-12-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "Ole Kiehn, a neuroscientist at the University of Copenhagen in Denmark, said he was not aware that Blacklight had flagged his Nature Communications paper examining how brain changes in a mouse model of ALS decreased the mouse’s ability to move.",
+        "relevance": "Kiehn’s reply. The nytimes.com page could not be opened."
+      }
+    ],
+    "open_questions": [
+      "The news report does not give the paper’s title. It is matched here by author, journal and subject to an ALS mouse paper on Blacklight’s list.",
+      "No erratum was found."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "lu-2026-frontnutr-mediterranean-diet",
+    "title": "Mediterranean diet training trial in Frontiers in Nutrition: plotted points match random numbers",
+    "scope": "paper",
+    "paper": {
+      "title": "Mediterranean diet enhances endurance training adaptation through gut microbiota-derived short-chain fatty acids",
+      "authors": [
+        "Cheng Lu",
+        "Chuan Liu",
+        "Gang Qin",
+        "Guangqing Song"
+      ],
+      "journal": "Frontiers in Nutrition",
+      "publisher": "Frontiers",
+      "year": 2026,
+      "doi": "10.3389/fnut.2026.1795528",
+      "url": "https://doi.org/10.3389/fnut.2026.1795528"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Liaoning Normal University",
+      "Hanyang University"
+    ],
+    "field": "nutrition",
+    "claim": "The points plotted in Figures 2B, 4A and 4B match MATLAB random numbers.",
+    "claim_quote": "The plotted dots of two vector figures match numbers generated by MATLAB's randn",
+    "claimed_by": "Dan Elton, Metascience Observatory",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnut.2026.1795528",
+    "method": "The group’s random-number matching code, applied to points in the PDF figures, with review by Elton.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates the points, and a note in the authors’ deposited data file.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "published",
+    "response": "Elton says one of the authors wrote to say the authors had agreed the article should be retracted. This is known only from Elton’s account.",
+    "response_quote": "A day later one of the authors emailed me saying the authors had agreed the article should be retracted.",
+    "response_source": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "summary": "Elton reviewed this paper and wrote to the authors and the journal on 8 December 2026. The data file the authors deposited on Zenodo carries a note on its last sheet. The note calls it a synthetic practice data set and “not real participant data”. The article says the study’s data are in that deposit. Elton says an innocent explanation is possible, such as real summary figures with simulated raw data. Elton also says an author reported that the authors agreed to a retraction. The article carried no notice on 28 December.",
+    "timeline": [
+      {
+        "at": "2026-12-08",
+        "event": "Elton emailed the authors and the journal.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnut.2026.1795528"
+      },
+      {
+        "at": "2026-12-09",
+        "event": "An author replied, by the group’s account.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnut.2026.1795528"
+      },
+      {
+        "at": "2026-12-10",
+        "event": "The finding was published.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnut.2026.1795528"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3389--fnut.2026.1795528",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "All 440 of 440 dot coordinates agree within 0.003 pt.",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "title": "Detecting unreported random number generator usage in scientific papers and datasets",
+        "publisher": "Dan Elton / Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "There is a more innocent explanation, however.",
+        "relevance": "Elton’s own caveat and account of the reply."
+      },
+      {
+        "url": "https://zenodo.org/records/18846564",
+        "title": "Mediterranean Diet Intervention Dataset, README sheet of the deposited spreadsheet",
+        "publisher": "Zenodo",
+        "kind": "official",
+        "published_at": "2026-03-03",
+        "retrieved_at": "2026-12-28",
+        "quote": "Synthetic practice dataset designed to match the manuscript's reported statistics; not real participant data.",
+        "relevance": "The authors’ deposited file, downloaded and read for this record."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.3389/fnut.2026.1795528",
+        "title": "Crossref record for the article",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-03-25",
+        "retrieved_at": "2026-12-28",
+        "quote": "Mediterranean diet enhances endurance training adaptation through gut microbiota-derived short-chain fatty acids",
+        "relevance": "Shows no retraction or other notice registered on 28 December."
+      }
+    ],
+    "open_questions": [
+      "The status could be read as “likely”, because the deposited file calls itself synthetic. It is kept at “claimed”: the authors’ reply is known only from the person who made the claim, and the note is about the data file, not the figures.",
+      "Has the journal decided anything? No notice was found on the article page or in Crossref."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  },
+  {
+    "slug": "tran-dinh-2026-plosdighealth-lung-transplant",
+    "title": "Lung transplant study in PLOS Digital Health: supplementary tables match random numbers",
+    "scope": "paper",
+    "paper": {
+      "title": "Early identification of high-risk individuals for mortality after lung transplantation: A retrospective cohort study with topological feature engineering",
+      "authors": [
+        "Alexy Tran-Dinh",
+        "Enora Atchade",
+        "Sébastien Tanaka",
+        "Ian Morilla"
+      ],
+      "journal": "PLOS Digital Health",
+      "publisher": "PLOS",
+      "year": 2026,
+      "doi": "10.1371/journal.pdig.0001050",
+      "url": "https://doi.org/10.1371/journal.pdig.0001050"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Université Paris Cité",
+      "Assistance Publique–Hôpitaux de Paris",
+      "Université de la Réunion",
+      "Université Sorbonne Paris Nord",
+      "University of Málaga"
+    ],
+    "field": "transplant medicine",
+    "claim": "All 105 missing-data percentages in S3 Table match NumPy random numbers with seed 42. An earlier version of the claim led with patient values in S1 Table.",
+    "claim_quote": "All 105 missing-data percentages in S3 Table, which the Results cite for the cohort's missingness, match numbers generated by NumPy's RandomState after seeding with 42",
+    "claimed_by": "Metascience Observatory",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050",
+    "method": "The group’s random-number matching code and AI screening, with review by Dan Elton on 21 December.",
+    "ai_assisted": true,
+    "evidence_offered": "Code that regenerates both tables, and a comparison with the authors’ public files.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "published",
+    "response": "The authors say the study and all its results rest on real clinical data. They say the supplementary tables are synthetic, made to avoid sharing patient data, and that this is documented in the peer review history and their public archives. They asked for the page to be removed.",
+    "response_quote": "the study and all results reported in the manuscript are strictly based on real clinical data collected over a 5-6 year period",
+    "response_source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050",
+    "summary": "The Metascience Observatory published this finding on 10 December 2026. The authors replied on 21 December. The group then said it regretted leading with S1 Table, because the authors had disclosed that it was synthetic in the peer review file and on GitHub. It now treats that part as a “borderline disclosure issue”. It kept the page up and leads with S3 Table, which it says is not an imputed version of S1 and is cited in the Results as the cohort’s missing data.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "The finding was published.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "The group emailed the authors.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050"
+      },
+      {
+        "at": "2026-12-21",
+        "event": "The authors replied and the group rewrote its page.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-28",
+        "quote": "We regret that we led with the first observation (of the synthetic data in the file), since technically it is disclosed in the peer review file and on GitHub.",
+        "relevance": "The group’s correction of its first version."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-28",
+        "quote": "S3 Table is identical to Analysis/missingness/Table_S3_Missingness_Analysis.csv",
+        "relevance": "What the group still says about S3 Table."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1371--journal.pdig.0001050",
+        "title": "Potential issue(s) found: finding page",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities.",
+        "relevance": "The group’s own caveat."
+      }
+    ],
+    "open_questions": [
+      "The first part of the claim, about S1 Table, was scaled back. The part about S3 Table stands and is disputed, so the status is “claimed” for the record as a whole.",
+      "The authors’ reply is quoted by the group. It was not found published by the authors.",
+      "No statement from PLOS about this paper was found."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z"
+  }
+]

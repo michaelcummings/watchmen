@@ -1,0 +1,1353 @@
+[
+  {
+    "slug": "jin-2024-nature-hdac6-valine",
+    "title": "Nature paper on HDAC6 and valine sensing (Tongji University): numbers in the source data said to be faked",
+    "scope": "paper",
+    "paper": {
+      "title": "Human HDAC6 senses valine abundancy to regulate DNA damage",
+      "authors": [
+        "Jiali Jin",
+        "Tong Meng",
+        "Yuanyuan Yu",
+        "Shuheng Wu",
+        "Ping Wang"
+      ],
+      "journal": "Nature",
+      "publisher": "Springer Nature",
+      "year": 2024,
+      "doi": "10.1038/s41586-024-08248-5",
+      "url": "https://doi.org/10.1038/s41586-024-08248-5"
+    },
+    "institutions": [
+      "Tongji University"
+    ],
+    "field": "cancer cell biology",
+    "claim": "A science blogger posting as 耿同学讲故事 said in April 2026 that several data tables in the paper's source data follow unnatural numerical patterns. PubPeer comments had raised repeated images in 2025.",
+    "claim_quote": "我看了里边的数据，觉得非常离谱。",
+    "claimed_by": "耿同学讲故事 (science blogger)",
+    "claimed_at": "2026-04",
+    "claim_url": "https://m.thepaper.cn/newsDetail_forward_33034627",
+    "method": "Manual check of the paper's supplementary source data for numerical patterns",
+    "evidence_offered": "Videos and a description of fixed numerical relationships between columns, for example in Figure 4c.",
+    "status": "likely",
+    "status_basis": "Nature retracted the paper after a Tongji University investigation; the note questions the authenticity of the data but does not use the word fabrication.",
+    "status_basis_quote": "the concerns regarding the authenticity of these data are extensive and persistent",
+    "status_basis_source": "https://web.archive.org/web/20260802155230/https://www.nature.com/articles/s41586-026-10942-5",
+    "status_changed_at": "2026-07-29",
+    "paper_status": "retracted",
+    "response": "Tongji University found academic misconduct in how cell counts were obtained, attributed the data to first author Jin, and found that corresponding author Wang failed to supervise. Wang agreed to the retraction; Jin and four other authors disagreed.",
+    "response_quote": "Jiali Jin, Tong Meng, Ya-Xu Li, Cong Jiang, and Cizhong Jiang disagree with this retraction.",
+    "response_source": "https://web.archive.org/web/20260802155230/https://www.nature.com/articles/s41586-026-10942-5",
+    "summary": "Nature published the paper in November 2024 and an author correction in July 2025. After public questions about the numbers in April 2026, Tongji University reported on 6 May 2026 that the cells in 10 figure panels had not been counted objectively, which it called academic misconduct, and that three panels reused images. It removed Wang as dean and ended Jin's employment. Nature retracted the paper on 29 July 2026. The university notice, as read here in a reprint, does not use the Chinese words for fabrication or falsification.",
+    "timeline": [
+      {
+        "at": "2024-11-20",
+        "event": "Paper published online in Nature.",
+        "source": "https://web.archive.org/web/20260802155230/https://www.nature.com/articles/s41586-026-10942-5"
+      },
+      {
+        "at": "2025-07-25",
+        "event": "Author correction for image problems.",
+        "source": "https://m.thepaper.cn/newsDetail_forward_33034627"
+      },
+      {
+        "at": "2026-04-16",
+        "event": "Tongji University opens an investigation.",
+        "source": "https://www.sohu.com/a/1019614768_453160"
+      },
+      {
+        "at": "2026-05-06",
+        "event": "University reports academic misconduct and penalties.",
+        "source": "https://www.sohu.com/a/1019614768_453160"
+      },
+      {
+        "at": "2026-07-29",
+        "event": "Nature retracts the paper.",
+        "source": "https://web.archive.org/web/20260802155230/https://www.nature.com/articles/s41586-026-10942-5"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_33034627",
+        "title": "同济大学教授团队被质疑顶刊论文造假，《自然》回应",
+        "publisher": "澎湃新闻 The Paper",
+        "kind": "news",
+        "published_at": "2026-04",
+        "retrieved_at": "2026-12-28",
+        "quote": "教育科普博主“耿同学讲故事”公开质疑同济大学特聘教授",
+        "relevance": "Who made the claim, and the Nature response."
+      },
+      {
+        "url": "https://www.sohu.com/a/1019614768_453160",
+        "title": "同济大学发布《情况通报》 (reprint of the university notice)",
+        "publisher": "Sohu (reprint)",
+        "kind": "news",
+        "published_at": "2026-05-06",
+        "retrieved_at": "2026-12-28",
+        "quote": "未对免疫荧光染色样本的总细胞数和γH2AX阳性细胞数进行客观计数，存在学术不端行为",
+        "relevance": "The university finding, read in a reprint, not on the university site."
+      },
+      {
+        "url": "https://web.archive.org/web/20260802155230/https://www.nature.com/articles/s41586-026-10942-5",
+        "title": "Retraction Note: Human HDAC6 senses valine abundancy to regulate DNA damage (Internet Archive copy)",
+        "publisher": "Springer Nature",
+        "kind": "archive",
+        "published_at": "2026-07-29",
+        "retrieved_at": "2026-12-28",
+        "quote": "After publication, concerns were raised regarding the authenticity of the numerical source data",
+        "relevance": "The journal retraction note."
+      },
+      {
+        "url": "https://www.caixinglobal.com/2026-05-11/elite-chinese-university-fires-researchers-over-faked-nature-study-102442882.html",
+        "title": "Elite Chinese University Fires Researchers Over Faked Nature Study",
+        "publisher": "Caixin Global",
+        "kind": "news",
+        "published_at": "2026-05-11",
+        "retrieved_at": "2026-12-28",
+        "quote": "after an investigation confirmed intentional data fabrication",
+        "relevance": "A news report describes the finding as fabrication."
+      }
+    ],
+    "open_questions": [
+      "The university's own web page for the 6 May notice was not opened. Caixin calls the finding intentional data fabrication; the notice as reprinted says academic misconduct, so the status is held at likely.",
+      "The exact date of the blogger's first video was not sourced."
+    ],
+    "papers_count": null,
+    "papers_list_url": null,
+    "publishers": [],
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "lu-2026-indiana-breast-cancer-images",
+    "title": "Three cancer papers from the Xiongbin Lu group (Indiana University): falsified figures",
+    "scope": "set",
+    "papers_count": 3,
+    "papers_list_url": "https://retractionwatch.com/2026/04/15/game-changer-breast-cancer-study-retracted-as-indiana-researcher-out-of-his-post/",
+    "institutions": [
+      "Indiana University",
+      "The Ohio State University",
+      "University of Maryland, College Park"
+    ],
+    "publishers": [
+      "AAAS",
+      "American Society for Clinical Investigation"
+    ],
+    "field": "cancer immunology",
+    "claim": "Sleuth Kevin Patrick posted concerns on PubPeer in April 2021 about overlapping and repeated figures in the group's papers, including two later retracted by the Journal of Clinical Investigation.",
+    "claim_quote": null,
+    "claimed_by": "Kevin Patrick (PubPeer pseudonyms Cheshire and Actinopolyspora biskrensis)",
+    "claimed_at": "2021-04",
+    "claim_url": "https://retractionwatch.com/2026/04/15/game-changer-breast-cancer-study-retracted-as-indiana-researcher-out-of-his-post/",
+    "method": "Image comparison",
+    "evidence_offered": "Overlapping and repeated figure panels posted on PubPeer.",
+    "status": "proven",
+    "status_basis": "A joint investigation by Indiana, Ohio State and Maryland found data falsification, reported in the journals' retraction notices.",
+    "status_basis_quote": "Indiana University, The Ohio State University, and the University of Maryland, College Park jointly notified the JCI of data falsification in Figures 2B and 6D and misconduct findings against Xiongbin Lu and Hanchen Xu.",
+    "status_basis_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807460/",
+    "status_changed_at": "2026-01",
+    "paper_status": "retracted",
+    "response": "Lu and several co-authors dissented from the JCI retractions. In 2021 Lu had written on PubPeer that a duplicated image in the Science Translational Medicine paper was a mistake.",
+    "response_quote": "Hanchen Xu, Zhuolong Zhou, Xiaoming He, Xinna Zhang, and Xiongbin Lu dissent from the Journal’s decision to retract.",
+    "response_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807460/",
+    "summary": "Two Journal of Clinical Investigation papers and one Science Translational Medicine paper were retracted in 2026 after a three-university investigation. The JCI notices name misconduct findings against Xiongbin Lu with Hanchen Xu on one paper and Lu with Yunhua Liu on the other. The Science Translational Medicine notice, as reported, says falsification occurred in one figure; the report read here does not say it names a person. Other co-authors are not named as responsible. The most cited of the three by Crossref count is the JCI paper on atractylenolide I and checkpoint blockade (doi 10.1172/JCI146832).",
+    "timeline": [
+      {
+        "at": "2021-04",
+        "event": "Patrick raises concerns on PubPeer.",
+        "source": "https://retractionwatch.com/2026/04/15/game-changer-breast-cancer-study-retracted-as-indiana-researcher-out-of-his-post/"
+      },
+      {
+        "at": "2026-01",
+        "event": "JCI retracts two papers.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807461/"
+      },
+      {
+        "at": "2026-04-15",
+        "event": "Science Translational Medicine retracts a 2021 paper.",
+        "source": "https://retractionwatch.com/2026/04/15/game-changer-breast-cancer-study-retracted-as-indiana-researcher-out-of-his-post/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807461/",
+        "title": "Retraction for Somatic mutation of the cohesin complex subunit confers therapeutic vulnerabilities in cancer",
+        "publisher": "Journal of Clinical Investigation",
+        "kind": "official",
+        "published_at": "2026-01",
+        "retrieved_at": "2026-12-28",
+        "quote": "jointly notified the JCI of data falsification in Supplemental Figure 8A and Supplemental Figure 9E and misconduct findings against Xiongbin Lu and Yunhua Liu.",
+        "relevance": "Retraction notice stating the finding."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807460/",
+        "title": "Retraction for Atractylenolide I enhances responsiveness to immune checkpoint blockade therapy",
+        "publisher": "Journal of Clinical Investigation",
+        "kind": "official",
+        "published_at": "2026-01",
+        "retrieved_at": "2026-12-28",
+        "quote": "misconduct findings against Xiongbin Lu and Hanchen Xu",
+        "relevance": "Retraction notice stating the finding."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/04/15/game-changer-breast-cancer-study-retracted-as-indiana-researcher-out-of-his-post/",
+        "title": "“Game-changer” breast cancer study retracted as Indiana researcher out of his post",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-04-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "determined “falsification occurred during creation of figure S9C.”",
+        "relevance": "Science Translational Medicine notice, the original claim and Lu's reply."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/04/15/game-changer-breast-cancer-study-retracted-as-indiana-researcher-out-of-his-post/",
+        "title": "“Game-changer” breast cancer study retracted as Indiana researcher out of his post",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-04-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "Patrick shared his concerns about the JCI articles on PubPeer in April 2021.",
+        "relevance": "Who raised the claim."
+      }
+    ],
+    "open_questions": [
+      "The universities have not published their report as far as was found.",
+      "The Science Translational Medicine notice was not opened directly; its wording comes from Retraction Watch.",
+      "A JCI notice says an investigation by Longhua Hospital, Shanghai, is ongoing."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "fernandez-2026-ori-rice-kinase",
+    "title": "Twelve papers by Ariel Fernandez (Rice University): fabricated compounds, blots and assays",
+    "scope": "set",
+    "papers_count": 12,
+    "papers_list_url": "https://ori.hhs.gov/content/case-summary-fernandez-ariel",
+    "institutions": [
+      "Rice University"
+    ],
+    "publishers": [
+      "American Association for Cancer Research",
+      "American Chemical Society",
+      "Elsevier",
+      "National Academy of Sciences"
+    ],
+    "field": "computational drug design",
+    "claim": "A Rice graduate student, Abhinav Tiwari, found that figures in a manuscript had been pasted from other work and told university leaders, according to the administrative law judge's summary as reported by Retraction Watch.",
+    "claim_quote": null,
+    "claimed_by": "Abhinav Tiwari, then a Rice graduate student",
+    "claimed_at": "2009-05",
+    "claim_url": "https://retractionwatch.com/2026/03/26/ariel-fernandez-chemist-rice-ori-hhs-alj-debarment/",
+    "method": "Inspection of manuscript figure files and comparison with published articles",
+    "evidence_offered": "An image pasted over another in a figure file, and images traced to unrelated published articles, as summarised.",
+    "status": "proven",
+    "status_basis": "The US Office of Research Integrity found fabrication and/or falsification; an administrative law judge upheld it on summary judgment.",
+    "status_basis_quote": "ORI found by a preponderance of the evidence that Respondent intentionally, knowingly, or recklessly fabricated and/or falsified the synthesis of six (6) novel chemical compounds",
+    "status_basis_source": "https://ori.hhs.gov/content/case-summary-fernandez-ariel",
+    "status_changed_at": "2026-05-05",
+    "paper_status": "mixed",
+    "response": "Fernandez disputes the finding and told Retraction Watch in March 2026 of a request to nullify the debarment proceedings, saying the judge granted summary judgment without a hearing.",
+    "response_quote": "“The said ALJ granted summary judgment (no hearing) to the Office of Research Integrity, dismissing a colossal amount of exculpatory evidence",
+    "response_source": "https://retractionwatch.com/2026/03/26/ariel-fernandez-chemist-rice-ori-hhs-alj-debarment/",
+    "summary": "ORI found that Ariel Fernandez, a former chaired professor at Rice, fabricated and/or falsified material in 12 papers, four unpublished manuscripts, a presentation and three grant applications. HHS debarred Fernandez for 15 years from 25 March 2026. The finding names Fernandez only. Among the 12 papers, the most cited by Crossref count is a 2007 Cancer Research paper on redesigning imatinib (doi 10.1158/0008-5472.CAN-07-0345). Fernandez disputes the finding.",
+    "timeline": [
+      {
+        "at": "2009-05",
+        "event": "Concerns reach Rice leaders.",
+        "source": "https://retractionwatch.com/2026/03/26/ariel-fernandez-chemist-rice-ori-hhs-alj-debarment/"
+      },
+      {
+        "at": "2025-05-22",
+        "event": "Administrative law judge grants summary judgment for HHS.",
+        "source": "https://ori.hhs.gov/content/case-summary-fernandez-ariel"
+      },
+      {
+        "at": "2026-03-25",
+        "event": "15-year debarment takes effect.",
+        "source": "https://ori.hhs.gov/content/case-summary-fernandez-ariel"
+      },
+      {
+        "at": "2026-05-05",
+        "event": "Findings published in the Federal Register.",
+        "source": "https://www.federalregister.gov/documents/2026/05/05/2026-08675/findings-of-research-misconduct"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-fernandez-ariel",
+        "title": "Case Summary: Fernandez, Ariel",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2026-05-05",
+        "retrieved_at": "2026-12-28",
+        "quote": "On May 22, 2025, the ALJ issued a recommended decision",
+        "relevance": "Finding, paper list and appeal outcome."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/05/05/2026-08675/findings-of-research-misconduct",
+        "title": "Findings of Research Misconduct (2026-08675)",
+        "publisher": "Federal Register",
+        "kind": "filing",
+        "published_at": "2026-05-05",
+        "retrieved_at": "2026-12-28",
+        "quote": "Findings of research misconduct have been made against Ariel",
+        "relevance": "Formal publication of the finding."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/03/26/ariel-fernandez-chemist-rice-ori-hhs-alj-debarment/",
+        "title": "Judge upholds 15-year debarment against scientist who once threatened to sue Retraction Watch",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-03-26",
+        "retrieved_at": "2026-12-28",
+        "quote": "Tiwari allegedly became suspicious and re-examined other figures in the manuscript",
+        "relevance": "Origin of the claim and the response."
+      }
+    ],
+    "open_questions": [
+      "Which of the 12 papers remain uncorrected was not checked paper by paper.",
+      "Tiwari did not return messages from Retraction Watch."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "gino-2023-harvard-behavioral-data",
+    "title": "Four behavioural science papers co-authored by Francesca Gino (Harvard): altered data",
+    "scope": "set",
+    "papers_count": 4,
+    "papers_list_url": "https://datacolada.org/109",
+    "institutions": [
+      "Harvard University"
+    ],
+    "publishers": [
+      "American Psychological Association",
+      "SAGE",
+      "National Academy of Sciences"
+    ],
+    "field": "behavioural science",
+    "claim": "Data Colada reported evidence of fraud in data from four papers co-authored by Francesca Gino, first to Harvard Business School in 2021 and then publicly in June 2023.",
+    "claim_quote": "We discovered evidence of fraud in papers spanning over a decade",
+    "claimed_by": "Data Colada (research blog) with anonymous researchers",
+    "claimed_at": "2021",
+    "claim_url": "https://datacolada.org/109",
+    "method": "Forensic analysis of posted datasets",
+    "evidence_offered": "A report on four studies sent to Harvard, later a four-part public series.",
+    "status": "proven",
+    "status_basis": "A Harvard Business School investigation committee found that Gino committed research misconduct on all five allegations (one determination was not unanimous).",
+    "status_basis_quote": "committed research misconduct intentionally, knowingly, or recklessly, with regard to all five allegations examined",
+    "status_basis_source": "https://datacolada.org/wp-content/uploads/Harvard-Report-on-Gino.pdf",
+    "status_changed_at": "2023-03-07",
+    "paper_status": "retracted",
+    "response": "Gino denies any academic misconduct. Gino sued Harvard and Data Colada; a federal judge ruled for Harvard in November 2026 and said the ruling did not decide whether Gino committed misconduct.",
+    "response_quote": "“From the start, I have said that I did not commit any academic misconduct and I want to reconfirm that statement,”",
+    "response_source": "https://poetsandquants.com/2025/05/29/after-losing-tenure-francesco-gino-maintains-her-innocence/",
+    "summary": "Harvard Business School's committee reported in March 2023 that Gino falsified and/or fabricated data connected with four papers. Harvard revoked Gino's tenure in May 2025. All four papers are retracted. The finding names Gino, not the co-authors. The most cited is the 2012 PNAS paper on signing at the top of forms (doi 10.1073/pnas.1209746109), which had already been retracted in 2021 over fabricated data in a different study in that paper.",
+    "timeline": [
+      {
+        "at": "2021",
+        "event": "Data Colada sends its concerns to Harvard Business School.",
+        "source": "https://datacolada.org/109"
+      },
+      {
+        "at": "2023-03-07",
+        "event": "Investigation committee issues its final report.",
+        "source": "https://datacolada.org/wp-content/uploads/Harvard-Report-on-Gino.pdf"
+      },
+      {
+        "at": "2023-06",
+        "event": "Data Colada publishes its series.",
+        "source": "https://datacolada.org/109"
+      },
+      {
+        "at": "2025-05",
+        "event": "Harvard revokes Gino's tenure.",
+        "source": "https://poetsandquants.com/2025/05/29/after-losing-tenure-francesco-gino-maintains-her-innocence/"
+      },
+      {
+        "at": "2026-11",
+        "event": "Federal court dismisses Gino's remaining claims against Harvard.",
+        "source": "https://www.thecrimson.com/article/2026/11/5/gino-case-summary-judgment/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://datacolada.org/109",
+        "title": "[109] Data Falsificada (Part 1): “Clusterfake”",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2023-06",
+        "retrieved_at": "2026-12-28",
+        "quote": "In the Fall of 2021, we shared our concerns with Harvard Business School (HBS).",
+        "relevance": "The original claim."
+      },
+      {
+        "url": "https://datacolada.org/wp-content/uploads/Harvard-Report-on-Gino.pdf",
+        "title": "Final Report of Investigation Committee, Case RI21-001 (court exhibit)",
+        "publisher": "Harvard Business School, filed in US District Court",
+        "kind": "filing",
+        "published_at": "2023-03-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "the Investigation Committee has determined, by a preponderance of the evidence, that Professor Gino",
+        "relevance": "The finding."
+      },
+      {
+        "url": "https://www.thecrimson.com/article/2026/11/5/gino-case-summary-judgment/",
+        "title": "Federal Judge Dismisses Former HBS Professor Francesca Gino’s Claims, Averting Trial",
+        "publisher": "The Harvard Crimson",
+        "kind": "news",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-12-28",
+        "quote": "did not determine whether Gino committed research misconduct",
+        "relevance": "Limits of the court ruling."
+      },
+      {
+        "url": "https://poetsandquants.com/2025/05/29/after-losing-tenure-francesco-gino-maintains-her-innocence/",
+        "title": "After Losing Tenure, Francesca Gino Maintains Her Innocence",
+        "publisher": "Poets&Quants",
+        "kind": "news",
+        "published_at": "2025-05-29",
+        "retrieved_at": "2026-12-28",
+        "quote": "After being stripped of tenure last week by Harvard University, Francesca Gino is maintaining her innocence",
+        "relevance": "Tenure revocation and response."
+      }
+    ],
+    "open_questions": [
+      "Harvard's defamation counterclaim and sanctions motions were still pending in November 2026.",
+      "The exact date in 2021 of the first report to Harvard was not sourced."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "dias-2024-rochester-superconductivity",
+    "title": "Ranga Dias's high-pressure physics papers, including two retracted Nature superconductivity papers (University of Rochester): faked data",
+    "scope": "set",
+    "papers_count": 4,
+    "papers_list_url": "https://web.archive.org/web/20260215000003/https://www.nature.com/articles/d41586-024-00976-y",
+    "institutions": [
+      "University of Rochester"
+    ],
+    "publishers": [
+      "Springer Nature",
+      "American Physical Society",
+      "Royal Society of Chemistry"
+    ],
+    "field": "condensed matter physics",
+    "claim": "Physicist J. E. Hirsch argued in October 2021 that the magnetic susceptibility data in the 2020 Nature paper on room-temperature superconductivity were probably fraudulent.",
+    "claim_quote": "Here I present several arguments indicating that the susceptibility data published in that paper were probably fraudulent.",
+    "claimed_by": "J. E. Hirsch (University of California, San Diego)",
+    "claimed_at": "2021-10-15",
+    "claim_url": "https://arxiv.org/abs/2110.12854v1",
+    "method": "Analysis of published and raw susceptibility data",
+    "evidence_offered": "A preprint with arguments from the published curves and an account of requests for raw data.",
+    "status": "proven",
+    "status_basis": "An investigation commissioned by the University of Rochester found fabrication, falsification and plagiarism, as Nature reported from the report filed in court.",
+    "status_basis_quote": "Ranga Dias, the physicist at the centre of the room-temperature superconductivity scandal, committed data fabrication, falsification and plagiarism, according to an investigation commissioned by his university.",
+    "status_basis_source": "https://web.archive.org/web/20260215000003/https://www.nature.com/articles/d41586-024-00976-y",
+    "status_changed_at": "2024",
+    "paper_status": "retracted",
+    "response": "The university's statement said its committee concluded that Dias engaged in research misconduct. Dias disputed it and accused the university of predetermining the outcome.",
+    "response_quote": "\"It is disheartening to see that my students have become victims of a premeditated and predetermined outcome by the University of Rochester,\"",
+    "response_source": "https://www.yahoo.com/news/superconductivity-physicist-engaged-research-misconduct-070113544.html",
+    "summary": "An outside physicist publicly questioned the 2020 data in 2021. Nature reported in 2024 that an investigation for the University of Rochester found Dias committed data fabrication, falsification and plagiarism. Papers in Nature, Physical Review Letters and Chemical Communications have been retracted. Earlier university reviews had cleared Dias. The most cited is the 2020 Nature paper on a carbonaceous sulfur hydride (doi 10.1038/s41586-020-2801-z). The finding as reported names Dias.",
+    "timeline": [
+      {
+        "at": "2020-10-14",
+        "event": "Nature publishes the carbonaceous sulfur hydride paper.",
+        "source": "https://arxiv.org/abs/2110.12854v1"
+      },
+      {
+        "at": "2021-10-15",
+        "event": "Hirsch posts the preprint.",
+        "source": "https://arxiv.org/abs/2110.12854v1"
+      },
+      {
+        "at": "2024-03-27",
+        "event": "News report of the university statement.",
+        "source": "https://www.yahoo.com/news/superconductivity-physicist-engaged-research-misconduct-070113544.html"
+      },
+      {
+        "at": "2024",
+        "event": "Nature reports the contents of the investigation report.",
+        "source": "https://web.archive.org/web/20260215000003/https://www.nature.com/articles/d41586-024-00976-y"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2110.12854v1",
+        "title": "On the ac magnetic susceptibility of a room temperature superconductor: anatomy of a probable scientific fraud",
+        "publisher": "arXiv",
+        "kind": "claim",
+        "published_at": "2021-10-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "anatomy of a probable scientific fraud",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://web.archive.org/web/20260215000003/https://www.nature.com/articles/d41586-024-00976-y",
+        "title": "Exclusive: official investigation reveals how superconductivity physicist faked blockbuster results (Internet Archive copy)",
+        "publisher": "Nature news",
+        "kind": "news",
+        "published_at": "2024",
+        "retrieved_at": "2026-12-28",
+        "quote": "Nature’s news team discovered the bombshell investigation report in court documents.",
+        "relevance": "The finding, second-hand from the court filing."
+      },
+      {
+        "url": "https://www.yahoo.com/news/superconductivity-physicist-engaged-research-misconduct-070113544.html",
+        "title": "Ranga Dias 'engaged in research misconduct,' UR says",
+        "publisher": "Democrat and Chronicle, via Yahoo News",
+        "kind": "news",
+        "published_at": "2024-03-27",
+        "retrieved_at": "2026-12-28",
+        "quote": "\"The committee concluded, in accordance with University policy and federal regulations, that Dias engaged in research misconduct.\"",
+        "relevance": "The university statement and Dias's reply."
+      }
+    ],
+    "open_questions": [
+      "The investigation report itself could not be opened; the fabrication wording comes from Nature news.",
+      "The university's public statement says research misconduct and does not use the word fabrication.",
+      "The number of papers the report covers was not confirmed; four retracted papers are counted here."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "masliah-2024-nih-neuroscience-figures",
+    "title": "Two publications by Eliezer Masliah (National Institutes of Health): reused and relabelled figure panels",
+    "scope": "set",
+    "papers_count": 2,
+    "papers_list_url": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings",
+    "institutions": [
+      "National Institutes of Health"
+    ],
+    "field": "neuroscience",
+    "claim": "Allegations that figure panels had been reused and relabelled reached NIH from the Office of Research Integrity in May 2023. Separately, a group of sleuths compiled a dossier of suspect images in over 100 papers, reported by Science in 2024.",
+    "claim_quote": null,
+    "claimed_by": "Allegations sent to NIH by the HHS Office of Research Integrity (original complainant not named)",
+    "claimed_at": "2023-05",
+    "claim_url": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings",
+    "method": "Not stated for the NIH allegations; image analysis for the outside dossier",
+    "evidence_offered": "none given",
+    "status": "proven",
+    "status_basis": "NIH made findings of research misconduct for falsification and/or fabrication in two publications.",
+    "status_basis_quote": "the National Institutes of Health (NIH) has made findings of research misconduct against Eliezer Masliah, M.D., due to falsification and/or fabrication involving re-use and relabel of figure panels representing different experimental results in two publications.",
+    "status_basis_source": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings",
+    "status_changed_at": "2024-09-26",
+    "paper_status": null,
+    "summary": "NIH announced on 26 September 2024 that Eliezer Masliah, then director of neuroscience at the National Institute on Aging, was responsible for falsification and/or fabrication in two publications. The statement does not name the two publications, so no most cited paper can be given. The finding names Masliah only. Retraction Watch reported 32 retractions of papers co-authored by Masliah by November 2026; those are journal actions and are not all covered by the finding.",
+    "timeline": [
+      {
+        "at": "2023-05",
+        "event": "NIH receives the allegations.",
+        "source": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings"
+      },
+      {
+        "at": "2024-09-15",
+        "event": "NIH concludes its investigation.",
+        "source": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings"
+      },
+      {
+        "at": "2024-09-26",
+        "event": "NIH announces the findings.",
+        "source": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings"
+      },
+      {
+        "at": "2026-11-17",
+        "event": "Retraction Watch reports 32 retractions.",
+        "source": "https://retractionwatch.com/2026/11/17/eliezer-masliah-nih-aging-institute-image-manipulation-retractions/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings",
+        "title": "Statement by NIH on Research Misconduct Findings",
+        "publisher": "National Institutes of Health",
+        "kind": "official",
+        "published_at": "2024-09-26",
+        "retrieved_at": "2026-12-28",
+        "quote": "NIH initiated its research misconduct review process in May 2023 after it received allegations from the HHS Office of Research Integrity (ORI) that same month.",
+        "relevance": "The finding and its origin."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/11/17/eliezer-masliah-nih-aging-institute-image-manipulation-retractions/",
+        "title": "Former NIH neuroscientist passes 30 retractions",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-12-28",
+        "quote": "one of the four sleuths who compiled the dossier of possible issues in over 100 of Masliah’s papers",
+        "relevance": "Outside dossier."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/11/17/eliezer-masliah-nih-aging-institute-image-manipulation-retractions/",
+        "title": "Former NIH neuroscientist passes 30 retractions",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-12-28",
+        "quote": "Masliah declined our request for comment on concerns raised about his research and the subsequent retractions.",
+        "relevance": "No substantive reply."
+      }
+    ],
+    "open_questions": [
+      "Which two publications the finding covers.",
+      "No response from Masliah to the NIH finding itself was found.",
+      "The 2024 Science article was not opened."
+    ],
+    "paper": null,
+    "publishers": [],
+    "ai_assisted": false,
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "eckert-2024-maryland-skin-cancer-blots",
+    "title": "Thirteen skin biology and cancer papers by Richard L. Eckert (University of Maryland, Baltimore): falsified blots and images",
+    "scope": "set",
+    "papers_count": 13,
+    "papers_list_url": "https://ori.hhs.gov/content/case-summary-eckert-richard-l",
+    "institutions": [
+      "University of Maryland, Baltimore"
+    ],
+    "publishers": [
+      "Elsevier",
+      "Oxford University Press",
+      "Springer Nature",
+      "PLOS",
+      "American Society for Biochemistry and Molecular Biology"
+    ],
+    "field": "skin biology and cancer",
+    "claim": "An anonymous report to a University of Maryland hotline led the university to open an investigation of Eckert's work in January 2019.",
+    "claim_quote": null,
+    "claimed_by": "Anonymous (university reporting hotline)",
+    "claimed_at": "2019-01",
+    "claim_url": "https://retractionwatch.com/2024/09/17/a-universitys-three-year-battle-to-retract-papers-with-fake-data/",
+    "method": "Not stated",
+    "evidence_offered": "none given",
+    "status": "proven",
+    "status_basis": "The US Office of Research Integrity found falsification and/or fabrication in 13 published papers and two grant applications.",
+    "status_basis_quote": "ORI found that Respondent engaged in research misconduct by intentionally, knowingly, or recklessly falsifying and/or fabricating data in the following thirteen (13) published papers and two (2) PHS grant applications:",
+    "status_basis_source": "https://ori.hhs.gov/content/case-summary-eckert-richard-l",
+    "status_changed_at": "2024-08-15",
+    "paper_status": "mixed",
+    "summary": "ORI found that Richard Eckert, then a department chair and deputy cancer center director at the University of Maryland, Baltimore, falsified and/or fabricated data in 13 papers. Eckert agreed to an eight-year exclusion from federal funding and to request corrections or retractions. The finding names Eckert only. The most cited of the 13 by Crossref count is a 2010 Carcinogenesis paper on Bmi-1 and skin cancer cell survival (doi 10.1093/carcin/bgp314). Retraction Watch reported that journals had been slow to act on the university's 2021 requests.",
+    "timeline": [
+      {
+        "at": "2019-01",
+        "event": "University begins its investigation after a hotline report.",
+        "source": "https://retractionwatch.com/2024/09/17/a-universitys-three-year-battle-to-retract-papers-with-fake-data/"
+      },
+      {
+        "at": "2020-01-07",
+        "event": "Date of the university report.",
+        "source": "https://retractionwatch.com/2024/09/17/a-universitys-three-year-battle-to-retract-papers-with-fake-data/"
+      },
+      {
+        "at": "2024-08-15",
+        "event": "ORI finding published.",
+        "source": "https://www.federalregister.gov/documents/2024/08/15/2024-18289/findings-of-research-misconduct"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-eckert-richard-l",
+        "title": "Case Summary: Eckert, Richard L",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2024-08-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "Respondent entered into a Voluntary Exclusion Agreement (Agreement)",
+        "relevance": "Finding and paper list."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2024/08/15/2024-18289/findings-of-research-misconduct",
+        "title": "Findings of Research Misconduct (2024-18289)",
+        "publisher": "Federal Register",
+        "kind": "filing",
+        "published_at": "2024-08-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "Findings of research misconduct have been made against Richard L. Eckert, Ph.D.",
+        "relevance": "Formal publication."
+      },
+      {
+        "url": "https://retractionwatch.com/2024/09/17/a-universitys-three-year-battle-to-retract-papers-with-fake-data/",
+        "title": "Exclusive: One university’s three-year battle to retract papers with fake data",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2024-09-17",
+        "retrieved_at": "2026-12-28",
+        "quote": "After receiving an anonymous allegation through a reporting hotline, Maryland began the process of investigating Eckert’s work in January 2019.",
+        "relevance": "Origin of the claim."
+      },
+      {
+        "url": "https://retractionwatch.com/2024/08/13/former-maryland-dept-chair-with-19-million-in-grants-faked-data-in-13-papers-feds-say/",
+        "title": "Former Maryland dept. chair with $19 million in grants faked data in 13 papers, feds say",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2024-08-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "Eckert has not responded to our request for comment",
+        "relevance": "No response found."
+      }
+    ],
+    "open_questions": [
+      "No public response from Eckert was found.",
+      "Current correction status of each of the 13 papers was not checked."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "dannenberg-subbaramaiah-2023-weill-cornell",
+    "title": "Twelve cancer papers by Andrew Dannenberg and Kotha Subbaramaiah (Weill Cornell): falsified or fabricated blot data",
+    "scope": "set",
+    "papers_count": 12,
+    "papers_list_url": "https://ori.hhs.gov/content/case-summary-dannenberg-andrew",
+    "institutions": [
+      "Weill Cornell Medical College"
+    ],
+    "publishers": [
+      "American Association for Cancer Research",
+      "American Society for Biochemistry and Molecular Biology"
+    ],
+    "field": "cancer biology",
+    "claim": "The pseudonymous critic Claire Francis alerted journals and Weill Cornell in 2018 to similarities between images in the group's papers.",
+    "claim_quote": null,
+    "claimed_by": "Claire Francis (pseudonym)",
+    "claimed_at": "2018",
+    "claim_url": "https://retractionwatch.com/2022/06/03/former-weill-cornell-cancer-researcher-up-to-20-retractions-investigations-findings-are-with-feds/",
+    "method": "Image comparison",
+    "evidence_offered": "Similarities between images, also posted on PubPeer.",
+    "status": "proven",
+    "status_basis": "The US Office of Research Integrity found that both researchers committed research misconduct over the same 12 papers.",
+    "status_basis_quote": "ORI found that Respondent engaged in research misconduct by intentionally, knowingly, or recklessly falsifying and/or fabricating data included in the following twelve (12) published papers:",
+    "status_basis_source": "https://ori.hhs.gov/content/case-summary-subbaramaiah-kotha",
+    "status_changed_at": "2023-09-13",
+    "paper_status": "retracted",
+    "response": "Dannenberg's lawyer said in 2022 that Dannenberg did not produce the problematic data. ORI found that Dannenberg recklessly reported falsified and/or fabricated data.",
+    "response_quote": "Dr. Dannenberg did not generate the problematic data nor prepare the figures necessitating retraction of any of the nine articles you reference; those data were prepared by another investigator",
+    "response_source": "https://retractionwatch.com/2022/06/03/former-weill-cornell-cancer-researcher-up-to-20-retractions-investigations-findings-are-with-feds/",
+    "summary": "ORI made two separate findings about the same 12 papers. It found that Kotha Subbaramaiah falsified and/or fabricated data, and that Andrew J. Dannenberg recklessly reported falsified and/or fabricated data. All 12 are listed by ORI as retracted. Subbaramaiah agreed to a seven-year exclusion and Dannenberg to seven years of supervision, as reported. The most cited by Crossref count is a 2011 Cancer Prevention Research paper on obesity and mammary gland inflammation (doi 10.1158/1940-6207.CAPR-10-0381). Other co-authors are not named in the findings.",
+    "timeline": [
+      {
+        "at": "2018",
+        "event": "Claire Francis raises concerns.",
+        "source": "https://retractionwatch.com/2022/06/03/former-weill-cornell-cancer-researcher-up-to-20-retractions-investigations-findings-are-with-feds/"
+      },
+      {
+        "at": "2022-06-03",
+        "event": "Retraction Watch reports a university report sent to ORI.",
+        "source": "https://retractionwatch.com/2022/06/03/former-weill-cornell-cancer-researcher-up-to-20-retractions-investigations-findings-are-with-feds/"
+      },
+      {
+        "at": "2023-09-13",
+        "event": "ORI findings published.",
+        "source": "https://ori.hhs.gov/content/case-summary-dannenberg-andrew"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-dannenberg-andrew",
+        "title": "Case Summary: Dannenberg, Andrew J.",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2023-09-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "ORI found that Respondent engaged in research misconduct by recklessly reporting falsified and/or fabricated data in the following twelve (12) published papers:",
+        "relevance": "Finding on Dannenberg."
+      },
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-subbaramaiah-kotha",
+        "title": "Case Summary: Subbaramaiah, Kotha",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2023-09-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "Kotha Subbaramaiah, Ph.D., Weill Cornell Medical College",
+        "relevance": "Finding on Subbaramaiah."
+      },
+      {
+        "url": "https://retractionwatch.com/2022/06/03/former-weill-cornell-cancer-researcher-up-to-20-retractions-investigations-findings-are-with-feds/",
+        "title": "Former Weill Cornell cancer researcher up to 20 retractions; investigation’s findings are with Feds",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2022-06-03",
+        "retrieved_at": "2026-12-28",
+        "quote": "the year that the pseudonymous critic Claire Francis first alerted journals and Weill Cornell to the potential issues",
+        "relevance": "Origin of the claim."
+      },
+      {
+        "url": "https://retractionwatch.com/2023/09/07/weill-cornell-cancer-researchers-committed-research-misconduct-feds-say/",
+        "title": "Weill Cornell cancer researchers committed research misconduct, feds say",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2023-09-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "Subbaramaiah agreed to “exclude himself” from federal contracting or receiving other government funding for the same length of time.",
+        "relevance": "Sanctions."
+      }
+    ],
+    "open_questions": [
+      "Subbaramaiah's own response was not found.",
+      "Dannenberg's lawyer's statement predates the ORI finding."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "brigidi-2019-cell-npas4",
+    "title": "Cell paper on NPAS4 and neuronal depolarization (UC San Diego): fabricated data sets and manipulated images",
+    "scope": "paper",
+    "paper": {
+      "title": "Genomic Decoding of Neuronal Depolarization by Stimulus-Specific NPAS4 Heterodimers",
+      "authors": [
+        "G. Stefano Brigidi",
+        "Michael G. B. Hayes",
+        "Nathaniel P. Delos Santos",
+        "Brenda L. Bloodgood"
+      ],
+      "journal": "Cell",
+      "publisher": "Elsevier",
+      "year": 2019,
+      "doi": "10.1016/j.cell.2019.09.004",
+      "url": "https://doi.org/10.1016/j.cell.2019.09.004"
+    },
+    "institutions": [
+      "University of California, San Diego",
+      "University of Utah"
+    ],
+    "field": "neuroscience",
+    "claim": "Universities examined allegations that first author Gian-Stefano Brigidi added fabricated data sets and manipulated images. No public claimant was found.",
+    "claim_quote": null,
+    "claimed_by": "University of Utah (assessment) and University of California, San Diego (inquiry)",
+    "claimed_at": "2024-04-10",
+    "claim_url": "https://www.federalregister.gov/documents/2024/04/10/2024-07575/findings-of-research-misconduct",
+    "method": "Institutional review; not otherwise stated",
+    "evidence_offered": "none given",
+    "status": "proven",
+    "status_basis": "The US Office of Research Integrity found falsification and/or fabrication, relying in part on Brigidi's admission.",
+    "status_basis_quote": "ORI found that Respondent engaged in research misconduct by knowingly or intentionally falsifying and/or fabricating data and results by manipulating primary data values to falsely increase the n-value",
+    "status_basis_source": "https://ori.hhs.gov/content/case-summary-brigidi-gian-stefano",
+    "status_changed_at": "2024-04-10",
+    "paper_status": "retracted",
+    "response": "ORI cites Brigidi's admission and a voluntary settlement. After publication of the finding, Brigidi told The Transmitter that no misconduct occurred during Brigidi's time at the University of Utah.",
+    "response_quote": "said that no misconduct occurred during his tenure at the University of Utah",
+    "response_source": "https://www.thetransmitter.org/ethics/star-neuroscientist-faked-data-in-paper-and-grant-applications-u-s-government-finds/",
+    "summary": "ORI found that Gian-Stefano Brigidi, a postdoctoral fellow at UC San Diego and later an assistant professor at Utah, falsified and/or fabricated data in a 2019 Cell paper and in grant applications. Cell retracted the paper in June 2024. The Transmitter reported that the misconduct took place during the postdoctoral period. The finding names Brigidi only, not the other authors or the laboratory head.",
+    "timeline": [
+      {
+        "at": "2019-10-03",
+        "event": "Paper published in Cell.",
+        "source": "https://doi.org/10.1016/j.cell.2019.09.004"
+      },
+      {
+        "at": "2024-04-10",
+        "event": "ORI finding published.",
+        "source": "https://www.federalregister.gov/documents/2024/04/10/2024-07575/findings-of-research-misconduct"
+      },
+      {
+        "at": "2024-06-12",
+        "event": "Cell retraction.",
+        "source": "https://api.crossref.org/works/10.1016/j.cell.2019.09.004"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-brigidi-gian-stefano",
+        "title": "Case Summary: Brigidi, Gian-Stefano",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2024-04-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "the Respondent’s admission, and additional analysis conducted by the Office of Research Integrity (ORI)",
+        "relevance": "Finding and admission."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2024/04/10/2024-07575/findings-of-research-misconduct",
+        "title": "Findings of Research Misconduct (2024-07575)",
+        "publisher": "Federal Register",
+        "kind": "filing",
+        "published_at": "2024-04-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "Findings of research misconduct have been made against Gian-",
+        "relevance": "Formal publication."
+      },
+      {
+        "url": "https://www.thetransmitter.org/ethics/star-neuroscientist-faked-data-in-paper-and-grant-applications-u-s-government-finds/",
+        "title": "Star neuroscientist faked data in paper and grant applications, U.S. government finds",
+        "publisher": "The Transmitter",
+        "kind": "news",
+        "published_at": "2024-04-05",
+        "retrieved_at": "2026-12-28",
+        "quote": "The misconduct took place while the researcher, Gian-Stefano Brigidi, was a postdoctoral fellow",
+        "relevance": "Context and response."
+      }
+    ],
+    "open_questions": [
+      "Who first raised the concern, and when, is not public.",
+      "Retraction status comes from the Crossref record; the Cell notice was not opened."
+    ],
+    "papers_count": null,
+    "papers_list_url": null,
+    "publishers": [],
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "rutherford-2024-nyspi-depression-trials",
+    "title": "Five late-life depression papers by Bret Rutherford (New York State Psychiatric Institute): participant eligibility falsely reported",
+    "scope": "set",
+    "papers_count": 5,
+    "papers_list_url": "https://ori.hhs.gov/content/case-summary-rutherford-bret",
+    "institutions": [
+      "New York State Psychiatric Institute",
+      "Columbia University"
+    ],
+    "publishers": [
+      "Elsevier",
+      "Springer Nature"
+    ],
+    "field": "psychiatry",
+    "claim": "The New York State Psychiatric Institute investigated whether papers falsely reported that all participants met the study entry criteria. No public claimant was found.",
+    "claim_quote": null,
+    "claimed_by": "New York State Psychiatric Institute",
+    "claimed_at": "2024-10-15",
+    "claim_url": "https://ori.hhs.gov/content/case-summary-rutherford-bret",
+    "method": "Institutional investigation",
+    "evidence_offered": "none given",
+    "status": "proven",
+    "status_basis": "The US Office of Research Integrity found research misconduct: recklessly false reporting of participant eligibility in five papers.",
+    "status_basis_quote": "ORI found that Respondent engaged in research misconduct by recklessly falsely reporting that all human research subjects met the inclusion/exclusion criteria for late-life depression studies",
+    "status_basis_source": "https://ori.hhs.gov/content/case-summary-rutherford-bret",
+    "status_changed_at": "2024-10-15",
+    "paper_status": "mixed",
+    "summary": "ORI found that Bret Rutherford recklessly and falsely reported that all research subjects met eligibility criteria in five published papers. The Transmitter reported that 45 participants were taking medicines that should have excluded them. Rutherford agreed to a three-year exclusion from federal funding. ORI lists three papers as retracted and two with errata. The most cited by Crossref count is a 2019 Biological Psychiatry paper on L-DOPA (doi 10.1016/j.biopsych.2019.04.007). The finding names Rutherford only.",
+    "timeline": [
+      {
+        "at": "2023-02-15",
+        "event": "Biological Psychiatry retraction.",
+        "source": "https://ori.hhs.gov/content/case-summary-rutherford-bret"
+      },
+      {
+        "at": "2024-09-27",
+        "event": "Exclusion period begins.",
+        "source": "https://ori.hhs.gov/content/case-summary-rutherford-bret"
+      },
+      {
+        "at": "2024-10-15",
+        "event": "ORI finding published.",
+        "source": "https://www.federalregister.gov/documents/2024/10/15/2024-23689/findings-of-research-misconduct"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-rutherford-bret",
+        "title": "Case Summary: Rutherford, Bret",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2024-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "Respondent entered into a Voluntary Exclusion Agreement (Agreement)",
+        "relevance": "Finding and paper list."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2024/10/15/2024-23689/findings-of-research-misconduct",
+        "title": "Findings of Research Misconduct (2024-23689)",
+        "publisher": "Federal Register",
+        "kind": "filing",
+        "published_at": "2024-10-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "Findings of research misconduct have been made against Bret Rutherford, M.D.",
+        "relevance": "Formal publication."
+      },
+      {
+        "url": "https://www.thetransmitter.org/ethics/former-columbia-university-psychiatrist-committed-research-misconduct-says-federal-watchdog/",
+        "title": "Former Columbia University psychiatrist committed research misconduct, says federal watchdog",
+        "publisher": "The Transmitter",
+        "kind": "news",
+        "published_at": "2024-10-08",
+        "retrieved_at": "2026-12-28",
+        "quote": "Rutherford did not respond to The Transmitter’s request for comment.",
+        "relevance": "Context and no response."
+      }
+    ],
+    "open_questions": [
+      "The finding concerns false reporting of who was eligible; the case summary does not use the word fabrication.",
+      "Who first raised the concern is not public."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "armstead-2023-penn-brain-injury-piglets",
+    "title": "Five piglet brain injury papers by William Armstead (University of Pennsylvania): falsified figures and data",
+    "scope": "set",
+    "papers_count": 5,
+    "papers_list_url": "https://ori.hhs.gov/content/case-summary-armstead-william-m",
+    "institutions": [
+      "University of Pennsylvania"
+    ],
+    "publishers": [
+      "SAGE",
+      "Wolters Kluwer",
+      "Elsevier",
+      "Springer Nature"
+    ],
+    "field": "anesthesiology and brain injury",
+    "claim": "Questions about the data led journals to retract papers in 2022, and the group Stop Animal Exploitation Now asked the Office of Research Integrity to investigate.",
+    "claim_quote": null,
+    "claimed_by": "Journals that retracted the papers, and Stop Animal Exploitation Now",
+    "claimed_at": "2022",
+    "claim_url": "https://www.thedp.com/article/2023/07/penn-federal-investigation-armstead-research-misconduct",
+    "method": "Not stated",
+    "evidence_offered": "none given in the sources read",
+    "status": "proven",
+    "status_basis": "The US Office of Research Integrity found knowing and intentional falsification and/or fabrication.",
+    "status_basis_quote": "ORI found that Respondent engaged in research misconduct by knowingly and intentionally falsifying and/or fabricating fifty-one (51) figures",
+    "status_basis_source": "https://ori.hhs.gov/content/case-summary-armstead-william-m",
+    "status_changed_at": "2023-07-07",
+    "paper_status": "retracted",
+    "summary": "ORI found that William Armstead, then a research associate professor at Penn, falsified and/or fabricated 51 figures and related data in five published papers, a manuscript, a review article, posters and grant documents. The five research papers are retracted. Armstead agreed to a seven-year exclusion from federal funding. The most cited by Crossref count include a 2016 Journal of Neurotrauma paper on norepinephrine (doi 10.1089/neu.2015.4290). The finding names Armstead only.",
+    "timeline": [
+      {
+        "at": "2022",
+        "event": "Journals retract the papers; the investigation begins that summer.",
+        "source": "https://www.thedp.com/article/2023/07/penn-federal-investigation-armstead-research-misconduct"
+      },
+      {
+        "at": "2023-06-19",
+        "event": "Exclusion period begins.",
+        "source": "https://ori.hhs.gov/content/case-summary-armstead-william-m"
+      },
+      {
+        "at": "2023-07-07",
+        "event": "ORI finding published.",
+        "source": "https://www.federalregister.gov/documents/2023/07/07/2023-14426/findings-of-research-misconduct"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-armstead-william-m",
+        "title": "Case Summary: Armstead, William M.",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2023-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "Respondent entered into a Voluntary Exclusion Agreement (Agreement)",
+        "relevance": "Finding and paper list."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2023/07/07/2023-14426/findings-of-research-misconduct",
+        "title": "Findings of Research Misconduct (2023-14426)",
+        "publisher": "Federal Register",
+        "kind": "filing",
+        "published_at": "2023-07-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "Findings of research misconduct have been made against William M. Armstead, Ph.D.",
+        "relevance": "Formal publication."
+      },
+      {
+        "url": "https://www.thedp.com/article/2023/07/penn-federal-investigation-armstead-research-misconduct",
+        "title": "Federal investigation finds that former Penn professor engaged in research misconduct",
+        "publisher": "The Daily Pennsylvanian",
+        "kind": "news",
+        "published_at": "2023-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "The advocacy group Stop Animal Exploitation NOW! demanded an investigation",
+        "relevance": "Origin and no response."
+      }
+    ],
+    "open_questions": [
+      "No response from Armstead was found.",
+      "Which journal first raised the data questions, and when, was not confirmed."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "pruitt-2023-mcmaster-spider-behaviour",
+    "title": "Eight spider behaviour papers by Jonathan Pruitt and co-authors (McMaster University finding): duplicated and fabricated data",
+    "scope": "set",
+    "papers_count": 8,
+    "papers_list_url": "https://secretariat.mcmaster.ca/app/uploads/RI-Pruitt-summary-of-findings.pdf",
+    "institutions": [
+      "McMaster University"
+    ],
+    "publishers": [
+      "The Royal Society",
+      "Elsevier",
+      "Springer Nature",
+      "Oxford University Press",
+      "University of Chicago Press"
+    ],
+    "field": "behavioural ecology",
+    "claim": "Co-author Kate Laskowski wrote in January 2020 that data Pruitt had supplied contained duplicated values that could not be explained, and retracted the affected papers.",
+    "claim_quote": "I could no longer trust the data that I had reported in some of my papers",
+    "claimed_by": "Kate Laskowski (co-author), after a colleague noticed duplicated values",
+    "claimed_at": "2020-01-29",
+    "claim_url": "https://laskowskilab.faculty.ucdavis.edu/2020/01/29/retractions/",
+    "method": "Search for duplicated values in spreadsheets",
+    "evidence_offered": "A public account with examples of duplicated measurements in the data files.",
+    "status": "proven",
+    "status_basis": "McMaster University's hearings committee found fabrication and falsification.",
+    "status_basis_quote": "the Committee found that Dr. Pruitt engaged in fabrication and falsification",
+    "status_basis_source": "https://secretariat.mcmaster.ca/app/uploads/RI-Pruitt-summary-of-findings.pdf",
+    "status_changed_at": "2023-05-11",
+    "paper_status": "mixed",
+    "summary": "McMaster published key findings in May 2023 covering eight papers. The committee found on the balance of probabilities that Jonathan Pruitt engaged in fabrication and falsification, and that additional results in a 2014 Nature paper were simply fabricated. McMaster said the conduct occurred before Pruitt joined McMaster. The findings are about Pruitt, not the co-authors. The most cited of the eight by Crossref count is the 2014 Nature paper on group selection (doi 10.1038/nature13811).",
+    "timeline": [
+      {
+        "at": "2020-01-29",
+        "event": "Laskowski publishes an account and retractions.",
+        "source": "https://laskowskilab.faculty.ucdavis.edu/2020/01/29/retractions/"
+      },
+      {
+        "at": "2022",
+        "event": "Pruitt resigns from McMaster after a settlement, as reported.",
+        "source": "https://retractionwatch.com/2023/05/10/spider-researcher-jonathan-pruitt-faked-data-in-multiple-papers-university-finds/"
+      },
+      {
+        "at": "2023-03-06",
+        "event": "Nature paper retracted.",
+        "source": "https://api.crossref.org/works/10.1038/nature13811"
+      },
+      {
+        "at": "2023-05-11",
+        "event": "McMaster releases the findings.",
+        "source": "https://newsarchive.mcmaster.ca/worthmentioning/update-on-research-misconduct-case/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://laskowskilab.faculty.ucdavis.edu/2020/01/29/retractions/",
+        "title": "What to do when you don’t trust your data anymore",
+        "publisher": "Laskowski Lab, UC Davis",
+        "kind": "claim",
+        "published_at": "2020-01-29",
+        "retrieved_at": "2026-12-28",
+        "quote": "The colleague noticed that there were duplicate values in these boldness measures.",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://secretariat.mcmaster.ca/app/uploads/RI-Pruitt-summary-of-findings.pdf",
+        "title": "Summary of findings of research misconduct (appendices A to E)",
+        "publisher": "McMaster University",
+        "kind": "official",
+        "published_at": "2023-05",
+        "retrieved_at": "2026-12-28",
+        "quote": "Thus, the Committee accepts the conclusion of the University Officer that the additional",
+        "relevance": "The finding."
+      },
+      {
+        "url": "https://newsarchive.mcmaster.ca/worthmentioning/update-on-research-misconduct-case/",
+        "title": "Update on research misconduct case",
+        "publisher": "McMaster University",
+        "kind": "official",
+        "published_at": "2023-05-11",
+        "retrieved_at": "2026-12-28",
+        "quote": "The hearings committee found that Pruitt engaged in data falsification and fabrication in several papers, all of which occurred prior to joining McMaster",
+        "relevance": "University statement."
+      },
+      {
+        "url": "https://retractionwatch.com/2023/05/10/spider-researcher-jonathan-pruitt-faked-data-in-multiple-papers-university-finds/",
+        "title": "Spider researcher Jonathan Pruitt faked data in multiple papers, university finds",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2023-05-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "Pruitt resigned from a prestigious Canada 150 Research Chair position at McMaster last summer after reaching a settlement with the university",
+        "relevance": "Context."
+      }
+    ],
+    "open_questions": [
+      "No response from Pruitt to the findings was found.",
+      "Which of the eight papers remain unretracted was not checked for all of them."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "spirli-2023-yale-liver-blots",
+    "title": "Four liver disease papers in Hepatology by Carlo Spirli (Yale University): reused and relabelled blots",
+    "scope": "set",
+    "papers_count": 4,
+    "papers_list_url": "https://ori.hhs.gov/content/case-summary-spirli-carlo",
+    "institutions": [
+      "Yale University"
+    ],
+    "publishers": [
+      "Wiley"
+    ],
+    "field": "liver disease",
+    "claim": "Yale investigated whether Western blot images had been reused and relabelled as different experiments. No public claimant was found.",
+    "claim_quote": null,
+    "claimed_by": "Yale University (investigation)",
+    "claimed_at": "2023-04-10",
+    "claim_url": "https://retractionwatch.com/2023/04/10/former-yale-prof-faked-data-says-federal-watchdog/",
+    "method": "Institutional investigation",
+    "evidence_offered": "none given",
+    "status": "proven",
+    "status_basis": "The US Office of Research Integrity found falsification and/or fabrication in four published papers.",
+    "status_basis_quote": "ORI found that Respondent engaged in research misconduct by knowingly, intentionally, or recklessly falsifying and/or fabricating data included in the following four (4) published papers, two (2) presentations, and three (3) grant applications",
+    "status_basis_source": "https://ori.hhs.gov/content/case-summary-spirli-carlo",
+    "status_changed_at": "2023-04-13",
+    "paper_status": "retracted",
+    "summary": "ORI found that Carlo Spirli, formerly an assistant professor at Yale, falsified and/or fabricated Western blot data in 21 figures across four Hepatology papers, two presentations and three grant applications. Spirli agreed to a four-year exclusion from federal funding. Crossref records retractions for all four papers, three of them in July 2023. The most cited by Crossref count is a 2012 paper on calcium entry in polycystin-2-defective bile duct cells (doi 10.1002/hep.24723). The finding names Spirli only.",
+    "timeline": [
+      {
+        "at": "2023-03-28",
+        "event": "Exclusion period begins.",
+        "source": "https://ori.hhs.gov/content/case-summary-spirli-carlo"
+      },
+      {
+        "at": "2023-04-13",
+        "event": "ORI finding published.",
+        "source": "https://www.federalregister.gov/documents/2023/04/13/2023-07850/findings-of-research-misconduct"
+      },
+      {
+        "at": "2023-07-21",
+        "event": "Crossref records retractions of three papers.",
+        "source": "https://api.crossref.org/works/10.1002/hep.24723"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ori.hhs.gov/content/case-summary-spirli-carlo",
+        "title": "Case Summary: Spirli, Carlo",
+        "publisher": "Office of Research Integrity",
+        "kind": "official",
+        "published_at": "2023-04",
+        "retrieved_at": "2026-12-28",
+        "quote": "Spirli entered into a Voluntary Exclusion Agreement (Agreement)",
+        "relevance": "Finding and paper list."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2023/04/13/2023-07850/findings-of-research-misconduct",
+        "title": "Findings of Research Misconduct (2023-07850)",
+        "publisher": "Federal Register",
+        "kind": "filing",
+        "published_at": "2023-04-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "Findings of research misconduct have been made against Carlo Spirli, Ph.D.",
+        "relevance": "Formal publication."
+      },
+      {
+        "url": "https://retractionwatch.com/2023/04/10/former-yale-prof-faked-data-says-federal-watchdog/",
+        "title": "Former Yale prof faked data, says Federal watchdog",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2023-04-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "immediately responded to a request for comment from Retraction Watch",
+        "relevance": "No response at the time."
+      }
+    ],
+    "open_questions": [
+      "No response from Spirli was found.",
+      "Who first raised the concern is not public.",
+      "The July 2023 retraction notices were not opened."
+    ],
+    "paper": null,
+    "ai_assisted": false,
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "david-2024-dana-farber-images",
+    "title": "Fourteen Dana-Farber Cancer Institute publications with misrepresented or duplicated images",
+    "scope": "set",
+    "papers_count": 14,
+    "papers_list_url": "https://www.justice.gov/opa/pr/dana-farber-cancer-institute-agrees-pay-15m-settle-fraud-allegations-related-scientific",
+    "institutions": [
+      "Dana-Farber Cancer Institute"
+    ],
+    "field": "cancer research",
+    "claim": "Sholto David published examples in January 2024 of manipulated and duplicated images in papers by Dana-Farber researchers, and later brought a whistleblower suit.",
+    "claim_quote": "the level of data forgery is pathetically amateurish and excessive",
+    "claimed_by": "Sholto David",
+    "claimed_at": "2024-01-02",
+    "claim_url": "https://forbetterscience.com/2024/01/02/dana-farberications-at-harvard-university/",
+    "method": "Image comparison",
+    "evidence_offered": "Annotated figure panels in a blog post, with PubPeer references.",
+    "status": "likely",
+    "status_basis": "Dana-Farber admitted in a False Claims Act settlement that 14 publications contained misrepresented and/or duplicated images and data; there was no ruling of fabrication.",
+    "status_basis_quote": "Dana-Farber admitted that its researchers used funds from six NIH grants to conduct research that resulted in 14 publications in scientific journals containing misrepresented and/or duplicated images and data.",
+    "status_basis_source": "https://www.justice.gov/opa/pr/dana-farber-cancer-institute-agrees-pay-15m-settle-fraud-allegations-related-scientific",
+    "status_changed_at": "2025-12-16",
+    "paper_status": null,
+    "response": "Dana-Farber made the admissions, paid $15 million and, according to the Justice Department, accepted responsibility for its conduct. The Department's release says the settled claims are allegations only.",
+    "response_quote": "accepted responsibility for its conduct, and implemented remedial measures.",
+    "response_source": "https://www.justice.gov/opa/pr/dana-farber-cancer-institute-agrees-pay-15m-settle-fraud-allegations-related-scientific",
+    "summary": "Dana-Farber agreed in December 2025 to pay $15 million to settle allegations under the False Claims Act. It admitted that 14 publications funded by six NIH grants contained misrepresented and/or duplicated images and data, and that a supervising researcher failed to exercise enough oversight. Sholto David received $2,625,000 as whistleblower. The release says there has been no determination of liability, and it makes no finding of fabrication against any named person. The release, as read, does not list the publications, so no most cited paper can be given.",
+    "timeline": [
+      {
+        "at": "2024-01-02",
+        "event": "David publishes the blog post.",
+        "source": "https://forbetterscience.com/2024/01/02/dana-farberications-at-harvard-university/"
+      },
+      {
+        "at": "2025-12-16",
+        "event": "Justice Department announces the settlement.",
+        "source": "https://www.justice.gov/opa/pr/dana-farber-cancer-institute-agrees-pay-15m-settle-fraud-allegations-related-scientific"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://forbetterscience.com/2024/01/02/dana-farberications-at-harvard-university/",
+        "title": "Dana-Farberications at Harvard University",
+        "publisher": "For Better Science",
+        "kind": "claim",
+        "published_at": "2024-01-02",
+        "retrieved_at": "2026-12-28",
+        "quote": "Sholto David will show you why.",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://www.justice.gov/opa/pr/dana-farber-cancer-institute-agrees-pay-15m-settle-fraud-allegations-related-scientific",
+        "title": "Dana-Farber Cancer Institute Agrees to Pay $15M to Settle Fraud Allegations Related to Scientific Research Grants",
+        "publisher": "US Department of Justice",
+        "kind": "official",
+        "published_at": "2025-12-16",
+        "retrieved_at": "2026-12-28",
+        "quote": "The claims resolved by the settlement are allegations only and there has been no determination of liability.",
+        "relevance": "Admissions and their limits."
+      }
+    ],
+    "open_questions": [
+      "Which 14 publications the admission covers, and their current status, was not established; the settlement agreement itself was not opened.",
+      "The claim covers more papers than the 14 admitted."
+    ],
+    "paper": null,
+    "publishers": [],
+    "ai_assisted": false,
+    "reviewed_at": "2026-12-28T15:08:26Z"
+  }
+]

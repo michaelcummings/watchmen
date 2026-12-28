@@ -1,0 +1,39 @@
+name: Correction or reply
+description: Something on a page is wrong or out of date, or you are named in a record and want your reply on it.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please do not post private information here.
+        Watchmen records what was observed and what people have said, each with its source. It does not decide who is right. A record is changed when a source supports the change, so a link helps most.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: The address of the page on watchmen-research.michaelcummings.co.
+      placeholder: https://watchmen-research.michaelcummings.co/claim/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, or what should be added?
+      description: Quote the line if you can, and say what it should say instead.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link that supports the change, such as a journal notice, an institution's statement, or your own published reply.
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your connection to the record
+      options:
+        - I am named in it or I am an author of the paper
+        - I work for the journal, publisher, institution or site
+        - I made the claim it records
+        - None, I am a reader

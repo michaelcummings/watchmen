@@ -1,0 +1,21 @@
+name: Comment or suggestion
+description: A site that should be watched, a claim that is missing, or anything else about Watchmen.
+title: "Comment: "
+labels: ["comment"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please do not post private information here.
+        A fabrication claim is added only when someone has said in public that data or images in a paper are not genuine, so a link to where the claim was made is needed.
+  - type: textarea
+    id: what
+    attributes:
+      label: Your comment
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Where the site lives, or where the claim, notice or ruling was published.

@@ -1,0 +1,1662 @@
+[
+  {
+    "slug": "harvard-dataverse",
+    "name": "Harvard Dataverse",
+    "org": "Harvard University (IQSS)",
+    "category": "data-repository",
+    "homepage": "https://dataverse.harvard.edu/",
+    "probe_url": "https://dataverse.harvard.edu/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest Dataverse installation; general-purpose research data across all fields",
+    "observed": {
+      "at": "2026-12-28T02:05:02Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://dataverse.harvard.edu/",
+      "note": "/, /dataverse/harvard, /robots.txt: empty 202 x-amzn-waf-action: challenge. /api/info/version, /api/search, /oai: 301 to https://support.dataverse.harvard.edu:443/status, which answers 403 'Access Denied' (Akamai). Other installations do not redirect this API path. Same with plain curl UA for / and the API."
+    }
+  },
+  {
+    "slug": "dataversenl",
+    "name": "DataverseNL",
+    "org": "DANS and Dutch institutions",
+    "category": "data-repository",
+    "homepage": "https://dataverse.nl/",
+    "probe_url": "https://dataverse.nl/",
+    "expect": "Institutional Dataverses",
+    "alt_probe_url": "https://dataverse.nl/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "National Dataverse for Dutch universities",
+    "observed": {
+      "at": "2026-12-28T02:05:02Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://dataverse.nl/",
+      "note": "Anubis bot check \"Making sure you're not a bot!\" to the browser UA; plain curl UA got the real page (200). API /api/info/version returned status OK to the browser UA."
+    }
+  },
+  {
+    "slug": "borealis",
+    "name": "Borealis",
+    "org": "Scholars Portal (OCUL)",
+    "category": "data-repository",
+    "homepage": "https://borealisdata.ca/",
+    "probe_url": "https://borealisdata.ca/",
+    "expect": "Canadian Dataverse Repository",
+    "alt_probe_url": "https://borealisdata.ca/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Canadian national Dataverse, used by dozens of institutions",
+    "observed": {
+      "at": "2026-12-28T02:05:02Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://borealisdata.ca/",
+      "note": "200 but a 242-byte page showing only 'Welcome' and 'Request: <client ip:port>' to the browser UA (also on /api/info/version, /oai, /robots.txt); plain curl UA got the real homepage and API JSON."
+    }
+  },
+  {
+    "slug": "unc-dataverse",
+    "name": "UNC Dataverse",
+    "org": "UNC Odum Institute",
+    "category": "data-repository",
+    "homepage": "https://dataverse.unc.edu/",
+    "probe_url": "https://dataverse.unc.edu/",
+    "expect": "UNC Dataverse Support",
+    "alt_probe_url": "https://dataverse.unc.edu/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Long-running social science data archive",
+    "observed": {
+      "at": "2026-12-28T02:05:02Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://dataverse.unc.edu/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "jhu-dataverse",
+    "name": "Johns Hopkins Research Data Repository",
+    "org": "Johns Hopkins University",
+    "category": "data-repository",
+    "homepage": "https://archive.data.jhu.edu/",
+    "probe_url": "https://archive.data.jhu.edu/",
+    "expect": null,
+    "alt_probe_url": "https://archive.data.jhu.edu/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Institutional data repository of a top research-spending US university",
+    "observed": {
+      "at": "2026-12-28T02:05:02Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://archive.data.jhu.edu/",
+      "note": "403 Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge). Same on /oai and /api/info/version; /robots.txt returned 200 (still carrying cf-mitigated header)."
+    }
+  },
+  {
+    "slug": "dans-data-stations",
+    "name": "DANS Data Stations",
+    "org": "DANS (KNAW/NWO)",
+    "category": "data-repository",
+    "homepage": "https://dans.knaw.nl/en/data-stations/",
+    "probe_url": "https://dans.knaw.nl/en/data-stations/",
+    "expect": "Physical and Technical Sciences",
+    "alt_probe_url": "https://ssh.datastations.nl/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Dutch national research data archive (SSH, archaeology, life and physical sciences)",
+    "observed": {
+      "at": "2026-12-28T02:05:02Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://dans.knaw.nl/en/data-stations/",
+      "note": "Anubis bot check \"Making sure you're not a bot!\" to the browser UA; plain curl UA got the real page (200). Alt is the SSH Data Station's Dataverse API."
+    }
+  },
+  {
+    "slug": "texas-data-repository",
+    "name": "Texas Data Repository",
+    "org": "Texas Digital Library",
+    "category": "data-repository",
+    "homepage": "https://dataverse.tdl.org/",
+    "probe_url": "https://dataverse.tdl.org/",
+    "expect": null,
+    "alt_probe_url": "https://dataverse.tdl.org/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Consortial Dataverse for Texas universities",
+    "observed": {
+      "at": "2026-12-28T02:05:02Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://dataverse.tdl.org/",
+      "note": "Empty HTTP 202 with x-amzn-waf-action: challenge (AWS WAF). API answered status OK."
+    }
+  },
+  {
+    "slug": "aussda",
+    "name": "AUSSDA",
+    "org": "Austrian Social Science Data Archive",
+    "category": "data-repository",
+    "homepage": "https://data.aussda.at/",
+    "probe_url": "https://data.aussda.at/",
+    "expect": "We make social scien",
+    "alt_probe_url": "https://data.aussda.at/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Austria's CESSDA social science archive",
+    "observed": {
+      "at": "2026-12-28T02:05:03Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://data.aussda.at/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "cirad-dataverse",
+    "name": "CIRAD Dataverse",
+    "org": "CIRAD",
+    "category": "data-repository",
+    "homepage": "https://dataverse.cirad.fr/",
+    "probe_url": "https://dataverse.cirad.fr/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Tropical agriculture research data",
+    "observed": {
+      "at": "2026-12-28T02:05:27Z",
+      "state": "down",
+      "http": 0,
+      "final_url": "https://dataverse.cirad.fr/",
+      "note": "Connection timed out after 25 s (also /api/info/version and plain curl UA); one retry got 'Connection reset by peer'."
+    }
+  },
+  {
+    "slug": "recherche-data-gouv",
+    "name": "Recherche Data Gouv",
+    "org": "French Ministry of Higher Education and Research (INRAE operated)",
+    "category": "data-repository",
+    "homepage": "https://entrepot.recherche.data.gouv.fr/",
+    "probe_url": "https://entrepot.recherche.data.gouv.fr/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "French national research data repository",
+    "observed": {
+      "at": "2026-12-28T02:05:03Z",
+      "state": "degraded",
+      "http": 503,
+      "final_url": "https://entrepot.recherche.data.gouv.fr/",
+      "note": "503 'Maintenance en cours / Maintenance in progress': 'Maintenance de fin d'année en cours ... indisponible', back from '4 janvier 2027'. API path also 503."
+    }
+  },
+  {
+    "slug": "dataverse-no",
+    "name": "DataverseNO",
+    "org": "UiT The Arctic University of Norway",
+    "category": "data-repository",
+    "homepage": "https://dataverse.no/",
+    "probe_url": "https://dataverse.no/",
+    "expect": "long-term preservation",
+    "alt_probe_url": "https://dataverse.no/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Norwegian national Dataverse",
+    "observed": {
+      "at": "2026-12-28T02:05:03Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://dataverse.no/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "rodbuk",
+    "name": "RODBUK",
+    "org": "Consortium of Krakow universities",
+    "category": "data-repository",
+    "homepage": "https://rodbuk.pl/",
+    "probe_url": "https://rodbuk.pl/",
+    "expect": "RODBUK Open Research Data Repository",
+    "alt_probe_url": "https://rodbuk.pl/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Polish multi-university Dataverse",
+    "observed": {
+      "at": "2026-12-28T02:05:04Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://home.rodbuk.pl/en",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "pucp-datos",
+    "name": "PUCP Open Data",
+    "org": "Pontificia Universidad Catolica del Peru",
+    "category": "data-repository",
+    "homepage": "https://datos.pucp.edu.pe/",
+    "probe_url": "https://datos.pucp.edu.pe/",
+    "expect": "Portal de Datos Abiertos",
+    "alt_probe_url": "https://datos.pucp.edu.pe/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Large Latin American Dataverse",
+    "observed": {
+      "at": "2026-12-28T02:05:03Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://datos.pucp.edu.pe/",
+      "note": "Anubis bot check \"Making sure you're not a bot!\" to the browser UA; plain curl UA got the real page (200). API answered status OK."
+    }
+  },
+  {
+    "slug": "goettingen-research-online",
+    "name": "GRO.data (Goettingen Research Online)",
+    "org": "Goettingen eResearch Alliance",
+    "category": "data-repository",
+    "homepage": "https://data.goettingen-research-online.de/",
+    "probe_url": "https://data.goettingen-research-online.de/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Major German institutional Dataverse",
+    "observed": {
+      "at": "2026-12-28T02:05:04Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://data.goettingen-research-online.de/_ray?/",
+      "note": "403 'Site Protection: Verifying your Request' on / and /oai; /api/info/version and /robots.txt returned 503 'Site Maintenance ... We'll be back soon!'."
+    }
+  },
+  {
+    "slug": "heidata",
+    "name": "heiDATA",
+    "org": "Heidelberg University",
+    "category": "data-repository",
+    "homepage": "https://heidata.uni-heidelberg.de/",
+    "probe_url": "https://heidata.uni-heidelberg.de/",
+    "expect": "Heidelberg Un",
+    "alt_probe_url": "https://heidata.uni-heidelberg.de/robots.txt",
+    "alt_expect": "User-agent",
+    "status_page": null,
+    "why": "Major German institutional Dataverse",
+    "observed": {
+      "at": "2026-12-28T02:05:04Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://heidata.uni-heidelberg.de/",
+      "note": "Anubis bot check \"Making sure you're not a bot!\" to the browser UA; plain curl UA got the real page (200). /api/info/version also Anubis to browser UA; plain curl got status OK."
+    }
+  },
+  {
+    "slug": "icrisat-dataverse",
+    "name": "ICRISAT Dataverse",
+    "org": "ICRISAT",
+    "category": "data-repository",
+    "homepage": "https://dataverse.icrisat.org/",
+    "probe_url": "https://dataverse.icrisat.org/",
+    "expect": "ICRISAT Dataverse Support",
+    "alt_probe_url": "https://dataverse.icrisat.org/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "International dryland agriculture research data",
+    "observed": {
+      "at": "2026-12-28T02:05:05Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://dataverse.icrisat.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "cimmyt-data",
+    "name": "CIMMYT Research Data",
+    "org": "CIMMYT",
+    "category": "data-repository",
+    "homepage": "https://data.cimmyt.org/",
+    "probe_url": "https://data.cimmyt.org/",
+    "expect": "Software Repository Network",
+    "alt_probe_url": "https://data.cimmyt.org/api/info/version",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": null,
+    "why": "Maize and wheat breeding research data",
+    "observed": {
+      "at": "2026-12-28T02:05:04Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://data.cimmyt.org/",
+      "note": "Anubis bot check \"Making sure you're not a bot!\" to the browser UA; plain curl UA got the real page (200). API answered status OK."
+    }
+  },
+  {
+    "slug": "zenodo",
+    "name": "Zenodo",
+    "org": "CERN",
+    "category": "data-repository",
+    "homepage": "https://zenodo.org/",
+    "probe_url": "https://zenodo.org/",
+    "expect": "Featured communities",
+    "alt_probe_url": "https://zenodo.org/api/records?size=1",
+    "alt_expect": "\"hits\"",
+    "status_page": "https://status.zenodo.org/",
+    "why": "Default open repository for EU and global research outputs",
+    "observed": {
+      "at": "2026-12-28T02:05:04Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://zenodo.org/.within.website/?redir=%2F",
+      "note": "403 Anubis \"Making sure you're not a bot!\" to browser UA; plain curl UA got 200."
+    }
+  },
+  {
+    "slug": "figshare",
+    "name": "Figshare",
+    "org": "Digital Science",
+    "category": "data-repository",
+    "homepage": "https://figshare.com/",
+    "probe_url": "https://figshare.com/",
+    "expect": null,
+    "alt_probe_url": "https://api.figshare.com/v2/articles?page_size=1",
+    "alt_expect": "\"doi\"",
+    "status_page": "https://status.figshare.com/",
+    "why": "Major general repository used by publishers and universities",
+    "observed": {
+      "at": "2026-12-28T02:05:04Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://figshare.com/",
+      "note": "Empty HTTP 202 with x-amzn-waf-action: challenge (AWS WAF). Same with plain curl UA."
+    }
+  },
+  {
+    "slug": "dryad",
+    "name": "Dryad",
+    "org": "Dryad",
+    "category": "data-repository",
+    "homepage": "https://datadryad.org/",
+    "probe_url": "https://datadryad.org/",
+    "expect": "Publish and preserve your data",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Curated repository for data behind publications",
+    "observed": {
+      "at": "2026-12-28T02:05:05Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://datadryad.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "osf",
+    "name": "OSF",
+    "org": "Center for Open Science",
+    "category": "data-repository",
+    "homepage": "https://osf.io/",
+    "probe_url": "https://osf.io/",
+    "expect": "<title>OSF</title>",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Widely used project, data and preregistration platform",
+    "observed": {
+      "at": "2026-12-28T02:05:04Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://osf.io/",
+      "note": "200 JavaScript app shell (title 'OSF')."
+    }
+  },
+  {
+    "slug": "mendeley-data",
+    "name": "Mendeley Data",
+    "org": "Elsevier",
+    "category": "data-repository",
+    "homepage": "https://data.mendeley.com/",
+    "probe_url": "https://data.mendeley.com/",
+    "expect": "Share your research data",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "General repository tied to Elsevier journals",
+    "observed": {
+      "at": "2026-12-28T02:05:05Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://data.mendeley.com/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "sciencedb",
+    "name": "Science Data Bank",
+    "org": "CNIC, Chinese Academy of Sciences",
+    "category": "data-repository",
+    "homepage": "https://www.scidb.cn/en",
+    "probe_url": "https://www.scidb.cn/en",
+    "expect": "数据出版流程",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "China's principal general research data repository",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.scidb.cn/",
+      "note": "Homepage loaded in Chinese; /en URL ended at /."
+    }
+  },
+  {
+    "slug": "ieee-dataport",
+    "name": "IEEE DataPort",
+    "org": "IEEE",
+    "category": "data-repository",
+    "homepage": "https://ieee-dataport.org/",
+    "probe_url": "https://ieee-dataport.org/",
+    "expect": "Submit a Dataset",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Engineering and computing datasets",
+    "observed": {
+      "at": "2026-12-28T02:05:05Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ieee-dataport.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "kaggle-datasets",
+    "name": "Kaggle Datasets",
+    "org": "Google",
+    "category": "data-repository",
+    "homepage": "https://www.kaggle.com/datasets",
+    "probe_url": "https://www.kaggle.com/datasets",
+    "expect": "Find Open Datasets",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://www.kaggle.com/status",
+    "why": "Very large ML dataset host",
+    "observed": {
+      "at": "2026-12-28T02:05:05Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.kaggle.com/datasets",
+      "note": "200 JavaScript shell with expected title."
+    }
+  },
+  {
+    "slug": "huggingface-datasets",
+    "name": "Hugging Face Datasets",
+    "org": "Hugging Face",
+    "category": "data-repository",
+    "homepage": "https://huggingface.co/datasets",
+    "probe_url": "https://huggingface.co/datasets",
+    "expect": "Search models, datasets, users",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.huggingface.co/",
+    "why": "Main host of ML training and benchmark datasets",
+    "observed": {
+      "at": "2026-12-28T02:05:05Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://huggingface.co/datasets",
+      "note": "Dataset listing loaded normally."
+    }
+  },
+  {
+    "slug": "code-ocean",
+    "name": "Code Ocean",
+    "org": "Code Ocean",
+    "category": "data-repository",
+    "homepage": "https://codeocean.com/explore",
+    "probe_url": "https://codeocean.com/explore",
+    "expect": "This web app requires javascript",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Reproducible code capsules linked from journals",
+    "observed": {
+      "at": "2026-12-28T02:05:05Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://codeocean.com/explore",
+      "note": "200 JavaScript app shell; content not visible without a browser."
+    }
+  },
+  {
+    "slug": "software-heritage",
+    "name": "Software Heritage",
+    "org": "Software Heritage / Inria / UNESCO",
+    "category": "data-repository",
+    "homepage": "https://www.softwareheritage.org/",
+    "probe_url": "https://www.softwareheritage.org/",
+    "expect": "Save Research Software",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.softwareheritage.org/",
+    "why": "Universal archive of source code",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.softwareheritage.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "software-heritage-archive",
+    "name": "Software Heritage Archive",
+    "org": "Software Heritage",
+    "category": "data-repository",
+    "homepage": "https://archive.softwareheritage.org/",
+    "probe_url": "https://archive.softwareheritage.org/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.softwareheritage.org/",
+    "why": "The archive itself, where cited code is retrieved",
+    "observed": {
+      "at": "2026-12-28T02:05:06Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://archive.softwareheritage.org/",
+      "note": "Anubis \"Making sure you're not a bot!\" to browser UA (also /api/1/ping/); plain curl UA got 403 'please respect ... users-ethical-charter' (also on /robots.txt)."
+    }
+  },
+  {
+    "slug": "icpsr",
+    "name": "ICPSR",
+    "org": "University of Michigan",
+    "category": "data-repository",
+    "homepage": "https://www.icpsr.umich.edu/",
+    "probe_url": "https://www.icpsr.umich.edu/",
+    "expect": "Preparing for Deposit",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest social science data archive",
+    "observed": {
+      "at": "2026-12-28T02:05:06Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.icpsr.umich.edu/sites/icpsr/home",
+      "note": "Loaded; alerts note deposits limited to 10 GB per file and limited holiday staffing Dec 19-Jan 3."
+    }
+  },
+  {
+    "slug": "roper-center",
+    "name": "Roper Center",
+    "org": "Cornell University",
+    "category": "data-repository",
+    "homepage": "https://ropercenter.cornell.edu/",
+    "probe_url": "https://ropercenter.cornell.edu/",
+    "expect": "List of Data Providers",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Public opinion survey archive",
+    "observed": {
+      "at": "2026-12-28T02:05:06Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ropercenter.cornell.edu/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "uk-data-service",
+    "name": "UK Data Service",
+    "org": "University of Essex and partners",
+    "category": "data-repository",
+    "homepage": "https://ukdataservice.ac.uk/",
+    "probe_url": "https://ukdataservice.ac.uk/",
+    "expect": "Learning Hub",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "UK national social and economic data",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ukdataservice.ac.uk/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "gesis",
+    "name": "GESIS",
+    "org": "Leibniz Institute for the Social Sciences",
+    "category": "data-repository",
+    "homepage": "https://www.gesis.org/en/home",
+    "probe_url": "https://www.gesis.org/en/home",
+    "expect": null,
+    "alt_probe_url": "https://dbkapps.gesis.org/dbkoai/?verb=Identify",
+    "alt_expect": "GESIS Data Catalogue",
+    "status_page": null,
+    "why": "German social science data archive",
+    "observed": {
+      "at": "2026-12-28T02:05:06Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.gesis.org/en/home",
+      "note": "403 Cloudflare 'Attention Required!' block page (also search.gesis.org)."
+    }
+  },
+  {
+    "slug": "cessda-data-catalogue",
+    "name": "CESSDA Data Catalogue",
+    "org": "CESSDA ERIC",
+    "category": "data-repository",
+    "homepage": "https://datacatalogue.cessda.eu/",
+    "probe_url": "https://datacatalogue.cessda.eu/",
+    "expect": "CESSDA Data Catalogue",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Cross-European social science data discovery",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://datacatalogue.cessda.eu/",
+      "note": "200 JavaScript app shell."
+    }
+  },
+  {
+    "slug": "ipums",
+    "name": "IPUMS",
+    "org": "University of Minnesota",
+    "category": "data-repository",
+    "homepage": "https://www.ipums.org/",
+    "probe_url": "https://www.ipums.org/",
+    "expect": "Data Training Exercises",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Census and survey microdata used across social science",
+    "observed": {
+      "at": "2026-12-28T02:05:06Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ipums.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "pew-datasets",
+    "name": "Pew Research Center Datasets",
+    "org": "Pew Research Center",
+    "category": "data-repository",
+    "homepage": "https://www.pewresearch.org/datasets/",
+    "probe_url": "https://www.pewresearch.org/datasets/",
+    "expect": "Numbers, Facts and Trends",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Widely reused US and global survey data",
+    "observed": {
+      "at": "2026-12-28T02:05:08Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.pewresearch.org/datasets/",
+      "note": "Datasets page loaded normally."
+    }
+  },
+  {
+    "slug": "world-bank-data",
+    "name": "World Bank Open Data",
+    "org": "World Bank",
+    "category": "data-repository",
+    "homepage": "https://data.worldbank.org/",
+    "probe_url": "https://data.worldbank.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.worldbank.org/v2/country/US?format=json",
+    "alt_expect": "\"iso2Code\":\"US\"",
+    "status_page": null,
+    "why": "Core global development indicators",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://data.worldbank.org/",
+      "note": "403 Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge)."
+    }
+  },
+  {
+    "slug": "imf-data",
+    "name": "IMF Data",
+    "org": "International Monetary Fund",
+    "category": "data-repository",
+    "homepage": "https://data.imf.org/",
+    "probe_url": "https://data.imf.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.imf.org/external/sdmx/2.1/dataflow",
+    "alt_expect": "mes:Structure",
+    "status_page": null,
+    "why": "Global macroeconomic and financial statistics",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://data.imf.org/",
+      "note": "403 Akamai 'Access Denied'."
+    }
+  },
+  {
+    "slug": "oecd-data",
+    "name": "OECD Data Explorer",
+    "org": "OECD",
+    "category": "data-repository",
+    "homepage": "https://data-explorer.oecd.org/",
+    "probe_url": "https://data-explorer.oecd.org/",
+    "expect": "oecd/data-explorer",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Cross-country economic and social statistics",
+    "observed": {
+      "at": "2026-12-28T02:05:08Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://data-explorer.oecd.org/",
+      "note": "200 JavaScript app shell, no title in static HTML."
+    }
+  },
+  {
+    "slug": "our-world-in-data",
+    "name": "Our World in Data",
+    "org": "Global Change Data Lab",
+    "category": "data-repository",
+    "homepage": "https://ourworldindata.org/",
+    "probe_url": "https://ourworldindata.org/",
+    "expect": "Browse by topic",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Heavily cited curated global datasets",
+    "observed": {
+      "at": "2026-12-28T02:05:07Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://ourworldindata.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "who-gho",
+    "name": "WHO Global Health Observatory",
+    "org": "World Health Organization",
+    "category": "data-repository",
+    "homepage": "https://www.who.int/data/gho",
+    "probe_url": "https://www.who.int/data/gho",
+    "expect": "Global Health Observatory",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Global health statistics",
+    "observed": {
+      "at": "2026-12-28T02:05:08Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.who.int/data/gho",
+      "note": "Page loaded normally."
+    }
+  },
+  {
+    "slug": "cdc-wonder",
+    "name": "CDC WONDER",
+    "org": "US CDC",
+    "category": "data-repository",
+    "homepage": "https://wonder.cdc.gov/",
+    "probe_url": "https://wonder.cdc.gov/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "US mortality, natality and surveillance query system",
+    "observed": {
+      "at": "2026-12-28T02:05:08Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://wonder.cdc.gov/",
+      "note": "403 Akamai 'Access Denied' (also /robots.txt)."
+    }
+  },
+  {
+    "slug": "data-cdc-gov",
+    "name": "data.cdc.gov",
+    "org": "US CDC",
+    "category": "data-repository",
+    "homepage": "https://data.cdc.gov/",
+    "probe_url": "https://data.cdc.gov/",
+    "expect": "Official websites use .gov",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "CDC open data portal",
+    "observed": {
+      "at": "2026-12-28T02:05:09Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://data.cdc.gov/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "data-census-gov",
+    "name": "data.census.gov",
+    "org": "US Census Bureau",
+    "category": "data-repository",
+    "homepage": "https://data.census.gov/",
+    "probe_url": "https://data.census.gov/",
+    "expect": null,
+    "alt_probe_url": "https://api.census.gov/data/2020.html",
+    "alt_expect": "Census Data API",
+    "status_page": null,
+    "why": "Primary access to US census and ACS data",
+    "observed": {
+      "at": "2026-12-28T02:05:08Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://data.census.gov/",
+      "note": "403 Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge)."
+    }
+  },
+  {
+    "slug": "bls-data",
+    "name": "BLS Data",
+    "org": "US Bureau of Labor Statistics",
+    "category": "data-repository",
+    "homepage": "https://www.bls.gov/data/",
+    "probe_url": "https://www.bls.gov/data/",
+    "expect": null,
+    "alt_probe_url": "https://api.bls.gov/publicAPI/v2/surveys",
+    "alt_expect": "REQUEST_SUCCEEDED",
+    "status_page": null,
+    "why": "US labor, price and productivity statistics",
+    "observed": {
+      "at": "2026-12-28T02:05:08Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.bls.gov/data/",
+      "note": "403 Akamai 'Access Denied'."
+    }
+  },
+  {
+    "slug": "fred",
+    "name": "FRED",
+    "org": "Federal Reserve Bank of St. Louis",
+    "category": "data-repository",
+    "homepage": "https://fred.stlouisfed.org/",
+    "probe_url": "https://fred.stlouisfed.org/",
+    "expect": "Tools and resources to find",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Most used economic time-series database",
+    "observed": {
+      "at": "2026-12-28T02:07:34Z",
+      "state": "gated",
+      "http": 0,
+      "final_url": "https://fred.stlouisfed.org/",
+      "note": "Browser UA: 'curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR)' repeatedly, HTTP/1.1 timed out; plain curl UA got 200 and the real page."
+    }
+  },
+  {
+    "slug": "data-gov",
+    "name": "Data.gov",
+    "org": "US General Services Administration",
+    "category": "data-repository",
+    "homepage": "https://data.gov/",
+    "probe_url": "https://data.gov/",
+    "expect": "drive innovation",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "US federal open data catalog",
+    "observed": {
+      "at": "2026-12-28T02:05:09Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://data.gov/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "eurostat",
+    "name": "Eurostat",
+    "org": "European Commission",
+    "category": "data-repository",
+    "homepage": "https://ec.europa.eu/eurostat",
+    "probe_url": "https://ec.europa.eu/eurostat",
+    "expect": "high-quality statistics and data",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Official EU statistics",
+    "observed": {
+      "at": "2026-12-28T02:05:10Z",
+      "state": "degraded",
+      "http": 200,
+      "final_url": "https://ec.europa.eu/eurostat",
+      "note": "Homepage banner: 'Statistics Explained and Census Hub are temporarily unavailable from 23 December (end of business) until 4 January'."
+    }
+  },
+  {
+    "slug": "healthdata-gov",
+    "name": "HealthData.gov",
+    "org": "US HHS",
+    "category": "data-repository",
+    "homepage": "https://healthdata.gov/",
+    "probe_url": "https://healthdata.gov/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Former HHS health data catalog",
+    "observed": {
+      "at": "2026-12-28T02:05:09Z",
+      "state": "degraded",
+      "http": 200,
+      "final_url": "https://healthdata.gov/",
+      "note": "Page says 'HHS Is Retiring HealthData.gov' and 'HealthData.gov will be shut down on December 10, 2026'; datasets pointed to Data.gov."
+    }
+  },
+  {
+    "slug": "clinicaltrials-gov",
+    "name": "ClinicalTrials.gov",
+    "org": "US National Library of Medicine",
+    "category": "data-repository",
+    "homepage": "https://clinicaltrials.gov/",
+    "probe_url": "https://clinicaltrials.gov/",
+    "expect": "Study record managers",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "World's largest clinical study registry and results database",
+    "observed": {
+      "at": "2026-12-28T02:05:09Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://clinicaltrials.gov/",
+      "note": "200; static body is a JavaScript app with glossary text."
+    }
+  },
+  {
+    "slug": "vivli",
+    "name": "Vivli",
+    "org": "Vivli",
+    "category": "data-repository",
+    "homepage": "https://vivli.org/",
+    "probe_url": "https://vivli.org/",
+    "expect": "Why Share your Clinical Research Data",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Clinical trial participant-level data sharing",
+    "observed": {
+      "at": "2026-12-28T02:05:09Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://vivli.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "dbgap",
+    "name": "dbGaP",
+    "org": "NCBI",
+    "category": "data-repository",
+    "homepage": "https://dbgap.ncbi.nlm.nih.gov/home/",
+    "probe_url": "https://dbgap.ncbi.nlm.nih.gov/home/",
+    "expect": "genotype and phenotype",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Controlled-access human genotype-phenotype data",
+    "observed": {
+      "at": "2026-12-28T02:05:09Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://dbgap.ncbi.nlm.nih.gov/home/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "uk-biobank",
+    "name": "UK Biobank",
+    "org": "UK Biobank",
+    "category": "data-repository",
+    "homepage": "https://www.ukbiobank.ac.uk/",
+    "probe_url": "https://www.ukbiobank.ac.uk/",
+    "expect": null,
+    "alt_probe_url": "https://biobank.ndph.ox.ac.uk/showcase/",
+    "alt_expect": "Showcase Homepage",
+    "status_page": null,
+    "why": "500,000-participant biomedical cohort data",
+    "observed": {
+      "at": "2026-12-28T02:05:09Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.ukbiobank.ac.uk/",
+      "note": "403 Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge). Same on /feed/. Data Showcase answers."
+    }
+  },
+  {
+    "slug": "genbank",
+    "name": "GenBank",
+    "org": "NCBI",
+    "category": "data-repository",
+    "homepage": "https://www.ncbi.nlm.nih.gov/genbank/",
+    "probe_url": "https://www.ncbi.nlm.nih.gov/genbank/",
+    "expect": "GenBank Overview",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "The reference public DNA sequence database",
+    "observed": {
+      "at": "2026-12-28T02:05:10Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ncbi.nlm.nih.gov/genbank/",
+      "note": "Page loaded normally."
+    }
+  },
+  {
+    "slug": "ncbi-geo",
+    "name": "Gene Expression Omnibus (GEO)",
+    "org": "NCBI",
+    "category": "data-repository",
+    "homepage": "https://www.ncbi.nlm.nih.gov/geo/",
+    "probe_url": "https://www.ncbi.nlm.nih.gov/geo/",
+    "expect": null,
+    "alt_probe_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/einfo.fcgi?db=gds&retmode=json",
+    "alt_expect": "GEO DataSets",
+    "status_page": null,
+    "why": "Primary functional genomics data archive",
+    "observed": {
+      "at": "2026-12-28T02:05:10Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "note": "200 'Checking your browser - reCAPTCHA' interstitial."
+    }
+  },
+  {
+    "slug": "ncbi-sra",
+    "name": "Sequence Read Archive (SRA)",
+    "org": "NCBI",
+    "category": "data-repository",
+    "homepage": "https://www.ncbi.nlm.nih.gov/sra",
+    "probe_url": "https://www.ncbi.nlm.nih.gov/sra",
+    "expect": "Home - SRA - NCBI",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest archive of raw sequencing data",
+    "observed": {
+      "at": "2026-12-28T02:05:10Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ncbi.nlm.nih.gov/sra",
+      "note": "Page loaded normally."
+    }
+  },
+  {
+    "slug": "ena",
+    "name": "European Nucleotide Archive",
+    "org": "EMBL-EBI",
+    "category": "data-repository",
+    "homepage": "https://www.ebi.ac.uk/ena/browser/home",
+    "probe_url": "https://www.ebi.ac.uk/ena/browser/home",
+    "expect": "ENA Browser",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "European sequence archive (INSDC)",
+    "observed": {
+      "at": "2026-12-28T02:05:10Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ebi.ac.uk/ena/browser/home",
+      "note": "200 JavaScript app shell with cookie/privacy text."
+    }
+  },
+  {
+    "slug": "arrayexpress",
+    "name": "ArrayExpress",
+    "org": "EMBL-EBI (BioStudies)",
+    "category": "data-repository",
+    "homepage": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+    "probe_url": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+    "expect": "Browse ArrayExpress",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Functional genomics data archive",
+    "observed": {
+      "at": "2026-12-28T02:05:10Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+      "note": "Page loaded normally."
+    }
+  },
+  {
+    "slug": "pride",
+    "name": "PRIDE",
+    "org": "EMBL-EBI",
+    "category": "data-repository",
+    "homepage": "https://www.ebi.ac.uk/pride/",
+    "probe_url": "https://www.ebi.ac.uk/pride/",
+    "expect": "PRoteomics IDEntifications",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Main proteomics data repository",
+    "observed": {
+      "at": "2026-12-28T02:05:10Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ebi.ac.uk/pride/",
+      "note": "200 JavaScript app shell."
+    }
+  },
+  {
+    "slug": "ddbj",
+    "name": "DDBJ",
+    "org": "National Institute of Genetics, Japan",
+    "category": "data-repository",
+    "homepage": "https://www.ddbj.nig.ac.jp/index-e.html",
+    "probe_url": "https://www.ddbj.nig.ac.jp/index-e.html",
+    "expect": "Statistics of DDBJ Center services",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Japan's INSDC sequence database",
+    "observed": {
+      "at": "2026-12-28T02:05:11Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ddbj.nig.ac.jp/index-e.html",
+      "note": "Loaded; news lists a 24 Dec maintenance suspension and 'Suspension of DDBJ Center activity during the New Year Holidays'."
+    }
+  },
+  {
+    "slug": "rcsb-pdb",
+    "name": "RCSB Protein Data Bank",
+    "org": "RCSB",
+    "category": "data-repository",
+    "homepage": "https://www.rcsb.org/",
+    "probe_url": "https://www.rcsb.org/",
+    "expect": "Unreleased Entries",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.rcsb.org/",
+    "why": "Global archive of macromolecular structures",
+    "observed": {
+      "at": "2026-12-28T02:05:11Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.rcsb.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "uniprot",
+    "name": "UniProt",
+    "org": "UniProt Consortium",
+    "category": "data-repository",
+    "homepage": "https://www.uniprot.org/",
+    "probe_url": "https://www.uniprot.org/",
+    "expect": "UniProt website fallback message",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Reference protein sequence and function database",
+    "observed": {
+      "at": "2026-12-28T02:05:11Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.uniprot.org/",
+      "note": "200 JavaScript app shell."
+    }
+  },
+  {
+    "slug": "ensembl",
+    "name": "Ensembl",
+    "org": "EMBL-EBI",
+    "category": "data-repository",
+    "homepage": "https://www.ensembl.org/index.html",
+    "probe_url": "https://www.ensembl.org/index.html",
+    "expect": "view the Ensembl app",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Reference genome browser and annotation",
+    "observed": {
+      "at": "2026-12-28T02:05:11Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ensembl.org/",
+      "note": "200 JavaScript app shell. status.ensembl.org returned a 'Service unavailable' page, so no status page recorded."
+    }
+  },
+  {
+    "slug": "gbif",
+    "name": "GBIF",
+    "org": "GBIF Secretariat",
+    "category": "data-repository",
+    "homepage": "https://www.gbif.org/",
+    "probe_url": "https://www.gbif.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.gbif.org/v1/node?limit=1",
+    "alt_expect": "\"results\"",
+    "status_page": "https://status.gbif.org/",
+    "why": "Global biodiversity occurrence data",
+    "observed": {
+      "at": "2026-12-28T02:05:11Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.gbif.org/",
+      "note": "403 Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge)."
+    }
+  },
+  {
+    "slug": "openneuro",
+    "name": "OpenNeuro",
+    "org": "Stanford University",
+    "category": "data-repository",
+    "homepage": "https://openneuro.org/",
+    "probe_url": "https://openneuro.org/",
+    "expect": "<title>OpenNeuro</title>",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Open neuroimaging datasets",
+    "observed": {
+      "at": "2026-12-28T02:05:11Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://openneuro.org/",
+      "note": "200 JavaScript app shell."
+    }
+  },
+  {
+    "slug": "physionet",
+    "name": "PhysioNet",
+    "org": "MIT Laboratory for Computational Physiology",
+    "category": "data-repository",
+    "homepage": "https://physionet.org/",
+    "probe_url": "https://physionet.org/",
+    "expect": "MIT Laboratory for Computational",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Physiological and clinical datasets incl. MIMIC",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://physionet.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "tcia",
+    "name": "The Cancer Imaging Archive",
+    "org": "US NCI / Frederick National Laboratory",
+    "category": "data-repository",
+    "homepage": "https://www.cancerimagingarchive.net/",
+    "probe_url": "https://www.cancerimagingarchive.net/",
+    "expect": "Submit Your Data",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Public cancer imaging collections",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.cancerimagingarchive.net/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "gdc",
+    "name": "Genomic Data Commons",
+    "org": "US NCI",
+    "category": "data-repository",
+    "homepage": "https://portal.gdc.cancer.gov/",
+    "probe_url": "https://portal.gdc.cancer.gov/",
+    "expect": "mantine-color-scheme",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Cancer genomics data incl. TCGA",
+    "observed": {
+      "at": "2026-12-28T02:05:11Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://portal.gdc.cancer.gov/",
+      "note": "200 JavaScript app; little text in static HTML."
+    }
+  },
+  {
+    "slug": "nasa-earthdata",
+    "name": "NASA Earthdata",
+    "org": "NASA",
+    "category": "data-repository",
+    "homepage": "https://www.earthdata.nasa.gov/",
+    "probe_url": "https://www.earthdata.nasa.gov/",
+    "expect": "Gateway to NASA Earth Observation",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.earthdata.nasa.gov/",
+    "why": "NASA Earth observation data gateway",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.earthdata.nasa.gov/",
+      "note": "Loaded; banner 'Terra satellite observations ceased on December 1, 2026' (a data alert, not a site outage)."
+    }
+  },
+  {
+    "slug": "noaa-ncei",
+    "name": "NOAA NCEI",
+    "org": "NOAA",
+    "category": "data-repository",
+    "homepage": "https://www.ncei.noaa.gov/",
+    "probe_url": "https://www.ncei.noaa.gov/",
+    "expect": "Email by topic",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "World's largest climate and environmental data archive",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.ncei.noaa.gov/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "pangaea",
+    "name": "PANGAEA",
+    "org": "AWI and MARUM",
+    "category": "data-repository",
+    "homepage": "https://www.pangaea.de/",
+    "probe_url": "https://www.pangaea.de/",
+    "expect": "Data Publisher for Earth",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Earth and environmental science data publisher",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.pangaea.de/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "usgs-sciencebase",
+    "name": "USGS ScienceBase",
+    "org": "US Geological Survey",
+    "category": "data-repository",
+    "homepage": "https://www.sciencebase.gov/catalog/",
+    "probe_url": "https://www.sciencebase.gov/catalog/",
+    "expect": "ScienceBase Catalog Home",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "USGS research data catalog",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.sciencebase.gov/catalog/",
+      "note": "Loaded; notice 'This system will be retired in June 2027'."
+    }
+  },
+  {
+    "slug": "copernicus-cds",
+    "name": "Copernicus Climate Data Store",
+    "org": "ECMWF",
+    "category": "data-repository",
+    "homepage": "https://cds.climate.copernicus.eu/",
+    "probe_url": "https://cds.climate.copernicus.eu/",
+    "expect": "Dive into this wealth of information",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.ecmwf.int/",
+    "why": "Main source of ERA5 and climate reanalysis data",
+    "observed": {
+      "at": "2026-12-28T02:05:13Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://cds.climate.copernicus.eu/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "esgf",
+    "name": "ESGF (ORNL node)",
+    "org": "Earth System Grid Federation",
+    "category": "data-repository",
+    "homepage": "https://esgf-node.ornl.gov/",
+    "probe_url": "https://esgf-node.ornl.gov/",
+    "expect": "ESGF MetaGrid",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Distributes CMIP climate model output",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://esgf-node.ornl.gov/",
+      "note": "200 JavaScript app shell."
+    }
+  },
+  {
+    "slug": "cern-open-data",
+    "name": "CERN Open Data",
+    "org": "CERN",
+    "category": "data-repository",
+    "homepage": "https://opendata.cern.ch/",
+    "probe_url": "https://opendata.cern.ch/",
+    "expect": "five petabytes",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "LHC and other particle physics open data",
+    "observed": {
+      "at": "2026-12-28T02:05:13Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://opendata.cern.ch/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "hepdata",
+    "name": "HEPData",
+    "org": "Durham University / CERN",
+    "category": "data-repository",
+    "homepage": "https://www.hepdata.net/",
+    "probe_url": "https://www.hepdata.net/",
+    "expect": null,
+    "alt_probe_url": "https://www.hepdata.net/search/?format=json",
+    "alt_expect": "\"facets\"",
+    "status_page": null,
+    "why": "Repository of particle physics measurement data",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.hepdata.net/",
+      "note": "403 Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge). Same on /ping and /robots.txt; plain curl UA got JSON from /search/?format=json (browser UA got the challenge there too)."
+    }
+  },
+  {
+    "slug": "mast",
+    "name": "MAST",
+    "org": "Space Telescope Science Institute",
+    "category": "data-repository",
+    "homepage": "https://archive.stsci.edu/",
+    "probe_url": "https://archive.stsci.edu/",
+    "expect": "MAST Newsletter",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Hubble, JWST and other mission archives",
+    "observed": {
+      "at": "2026-12-28T02:05:13Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://archive.stsci.edu/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "sdss",
+    "name": "Sloan Digital Sky Survey",
+    "org": "SDSS Collaboration",
+    "category": "data-repository",
+    "homepage": "https://www.sdss.org/",
+    "probe_url": "https://www.sdss.org/",
+    "expect": "Value Added Catalogs",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Most used optical sky survey data",
+    "observed": {
+      "at": "2026-12-28T02:05:12Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.sdss.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "materials-project",
+    "name": "Materials Project",
+    "org": "Lawrence Berkeley National Laboratory",
+    "category": "data-repository",
+    "homepage": "https://next-gen.materialsproject.org/",
+    "probe_url": "https://next-gen.materialsproject.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.materialsproject.org/heartbeat",
+    "alt_expect": "\"status\":\"OK\"",
+    "status_page": "https://status.materialsproject.org/",
+    "why": "Core computed materials database",
+    "observed": {
+      "at": "2026-12-28T02:05:13Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://next-gen.materialsproject.org/",
+      "note": "403 Cloudflare challenge \"Just a moment...\" (cf-mitigated: challenge)."
+    }
+  },
+  {
+    "slug": "cambridge-structural-database",
+    "name": "Cambridge Structural Database",
+    "org": "CCDC",
+    "category": "data-repository",
+    "homepage": "https://www.ccdc.cam.ac.uk/structures/",
+    "probe_url": "https://www.ccdc.cam.ac.uk/structures/",
+    "expect": null,
+    "alt_probe_url": "https://www.ccdc.cam.ac.uk/",
+    "alt_expect": "Structural Chemistry Data",
+    "status_page": null,
+    "why": "The reference small-molecule crystal structure database",
+    "observed": {
+      "at": "2026-12-28T02:05:15Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://www.ccdc.cam.ac.uk/structures/",
+      "note": "200 'Validation request' captcha ('confirm you are not a robot') on /structures/; CCDC main site loads."
+    }
+  },
+  {
+    "slug": "nist-data",
+    "name": "NIST Data Repository",
+    "org": "NIST",
+    "category": "data-repository",
+    "homepage": "https://data.nist.gov/sdp/",
+    "probe_url": "https://data.nist.gov/sdp/",
+    "expect": "NIST Data Repository Page",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "US standards and measurement research data",
+    "observed": {
+      "at": "2026-12-28T02:05:13Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://data.nist.gov/sdp/",
+      "note": "200 JavaScript app shell."
+    }
+  },
+  {
+    "slug": "re3data",
+    "name": "re3data",
+    "org": "DataCite and partners",
+    "category": "data-repository",
+    "homepage": "https://www.re3data.org/",
+    "probe_url": "https://www.re3data.org/",
+    "expect": "Registry of Research Data",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Global registry of research data repositories",
+    "observed": {
+      "at": "2026-12-28T02:05:14Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.re3data.org/",
+      "note": "Homepage loaded normally."
+    }
+  },
+  {
+    "slug": "fairsharing",
+    "name": "FAIRsharing",
+    "org": "University of Oxford",
+    "category": "data-repository",
+    "homepage": "https://fairsharing.org/",
+    "probe_url": "https://fairsharing.org/",
+    "expect": "FAIRsharing doesn",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Registry of data standards, databases and policies",
+    "observed": {
+      "at": "2026-12-28T02:05:14Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://fairsharing.org/",
+      "note": "200 JavaScript app shell."
+    }
+  }
+]

@@ -1,0 +1,144 @@
+#!/usr/bin/env node
+// watchmen: check that the places research lives are online, and keep the record.
+import { openDb, ROOT } from '../src/db.mjs';
+import { importTargets, importIncidents, importPaperClaims } from '../src/import.mjs';
+import { runChecks } from '../src/check.mjs';
+import { currentState, lastRun, openOutages, todo } from '../src/queries.mjs';
+
+const [cmd = 'help', ...rest] = process.argv.slice(2);
+const flag = (name) => rest.includes(`--${name}`);
+const opt = (name, dflt = null) => {
+  const i = rest.indexOf(`--${name}`);
+  return i >= 0 && rest[i + 1] && !rest[i + 1].startsWith('--') ? rest[i + 1] : dflt;
+};
+
+const HELP = `watchmen <command>
+
+  import                 load data/seed/*.json (sites), data/incidents/*.json (outage records)
+                         and data/paper-claims/*.json (fabrication claims)
+  check                  probe every site once and store the result
+      --only a,b         only these slugs          --category c   only this category
+      --no-browser       skip the headless-browser pass for challenged pages
+      --scheduled        mark the run as the daily scheduled one
+  status [--json]        what the last check saw
+  todo [--json]          what the daily research pass needs to look at
+  export                 write the whole public site as static files   --out site   --url https://example.org
+                         (refuses to finish if a page contains this machine's name, a home path or a private address)
+  publish                export, then upload ./site to the public host and confirm it is being served
+      --no-export        upload ./site as it is     --dry-run   go through the upload without sending anything
+  serve                  run the live preview   --host 127.0.0.1   --port 8790
+      --static <dir>     serve an exported folder instead, exactly as a static host would
+  render <path>          print one page as HTML (/, /claims, /claim/<slug>, /incident/<slug>, /site/<slug>, /about, /embed ...)
+`;
+
+const ICON = { up: 'ok  ', gated: 'gate', degraded: 'warn', down: 'DOWN' };
+
+async function main() {
+  if (cmd === 'help' || cmd === '--help' || cmd === '-h') return console.log(HELP);
+
+  if (cmd === 'serve') {
+    const { serve, serveStatic } = await import('../src/web.mjs');
+    if (opt('static')) {
+      const { resolve } = await import('node:path');
+      return serveStatic({ dir: resolve(opt('static')), host: opt('host', '127.0.0.1'), port: Number(opt('port', 8791)) });
+    }
+    return serve({ host: opt('host', process.env.WATCHMEN_HOST || '127.0.0.1'), port: Number(opt('port', process.env.WATCHMEN_PORT || 8790)) });
+  }
+
+  const db = openDb();
+
+  if (cmd === 'render') {
+    // Print one dashboard page as static HTML: watchmen render / > status.html
+    const { buildPage } = await import('../src/web.mjs');
+    return process.stdout.write(buildPage(db, rest[0] || '/').body);
+  }
+
+  if (cmd === 'export' || cmd === 'publish') {
+    const { exportSite } = await import('../src/export.mjs');
+    const { resolve } = await import('node:path');
+    // What is published is always ./site, built for the address in data/site.json.
+    const out = cmd === 'publish' ? resolve(ROOT, 'site') : resolve(opt('out', 'site'));
+    if (cmd === 'export' || !flag('no-export')) {
+      const res = exportSite(db, out, { url: cmd === 'publish' ? null : opt('url') });
+      if (!res.ok) {
+        console.error(`export stopped: ${res.problems.length} problem(s). The last good copy in ${res.out} was left as it was; the failed build is in ${res.kept}.${cmd === 'publish' ? ' Nothing was published.' : ''}`);
+        for (const p of res.problems.slice(0, 20)) console.error(`  ${p}`);
+        process.exitCode = 1;
+        return;
+      }
+      console.log(`${res.pages} pages, ${(res.bytes / 1e6).toFixed(1)} MB written to ${res.out} (last check ${res.last_check || 'never'})`);
+      for (const p of res.todo) console.log(`  before going public: ${p}`);
+    }
+    if (cmd === 'export') return;
+    const { publishSite } = await import('../src/publish.mjs');
+    const pub = await publishSite(out, { dryRun: flag('dry-run') });
+    if (!pub.ok) {
+      console.error(`not published: ${pub.note}`);
+      process.exitCode = 1;
+      return;
+    }
+    console.log(pub.confirmed ? `published: ${pub.url} is serving the build of ${pub.built_at}` : `publish: ${pub.note}`);
+    if (!pub.confirmed && !flag('dry-run')) process.exitCode = 2;
+    return;
+  }
+
+  if (cmd === 'import') {
+    const t = importTargets(db);
+    const i = importIncidents(db);
+    const c = importPaperClaims(db);
+    console.log(`${t.targets} sites, ${i.incidents} incident records, ${c.claims} paper claims loaded`);
+    for (const p of [...t.problems, ...i.problems, ...c.problems]) console.log(`  note: ${p}`);
+    return;
+  }
+
+  if (cmd === 'check') {
+    const only = opt('only');
+    const res = await runChecks(db, {
+      kind: flag('scheduled') ? 'scheduled' : 'manual',
+      only: only ? only.split(',') : null,
+      category: opt('category'),
+      browser: !flag('no-browser'),
+      log: (m) => console.error(`[watchmen] ${m}`),
+    });
+    if (flag('json')) return console.log(JSON.stringify(res, null, 2));
+    if (!res.total) return console.log('no sites matched; run `watchmen import` first');
+    for (const r of res.results.filter((x) => x.state !== 'up')) {
+      console.log(`${ICON[r.state]}  ${r.slug.padEnd(30)} ${String(r.http ?? '-').padEnd(4)} ${r.note || ''}`.slice(0, 220));
+    }
+    console.log(`\n${res.total} sites: ${res.up} up, ${res.down} down, ${res.degraded} degraded, ${res.gated} not visible (bot challenge)`);
+    return;
+  }
+
+  if (cmd === 'status') {
+    const rows = currentState(db);
+    const run = lastRun(db);
+    if (flag('json')) return console.log(JSON.stringify({ run, sites: rows, outages: openOutages(db) }, null, 2));
+    const count = (s) => rows.filter((r) => r.state === s).length;
+    console.log(`last check: ${run ? run.finished_at : 'never'}`);
+    console.log(`${rows.length} sites: ${count('up')} up, ${count('down')} down, ${count('degraded')} degraded, ${count('gated')} not visible`);
+    for (const o of openOutages(db)) {
+      const why = o.incidents.length ? `[${o.incidents.map((i) => i.slug).join(', ')}]` : '[no record yet]';
+      console.log(`${ICON[o.worst_state]}  ${o.slug.padEnd(30)} since ${o.opened_at.slice(0, 16)}Z  ${why}  ${o.last_note || ''}`.slice(0, 220));
+    }
+    return;
+  }
+
+  if (cmd === 'todo') {
+    const t = todo(db);
+    if (flag('json')) return console.log(JSON.stringify(t, null, 2));
+    console.log(`unexplained outages: ${t.unexplained.length}`);
+    for (const u of t.unexplained) console.log(`  ${u.target} (${u.org || '?'}) ${u.state} since ${u.since.slice(0, 16)}Z: ${u.page_said || ''}`.slice(0, 220));
+    console.log(`records due a fresh look: ${t.stale.length}`);
+    for (const s of t.stale) console.log(`  ${s.incident} (${s.still_in_trouble}/${s.targets} sites still in trouble), last reviewed ${s.reviewed_at}`);
+    console.log(`records whose sites are all back: ${t.recovered.length}`);
+    for (const r of t.recovered) console.log(`  ${r.incident}`);
+    console.log(`open fabrication claims not looked at for a week: ${t.claims_due.length}`);
+    for (const c of t.claims_due.slice(0, 15)) console.log(`  ${c.claim} (${c.status}), last reviewed ${c.reviewed_at}`);
+    return;
+  }
+
+  console.error(`unknown command: ${cmd}\n\n${HELP}`);
+  process.exitCode = 2;
+}
+
+main().catch((e) => { console.error(e); process.exitCode = 1; });

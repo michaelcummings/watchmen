@@ -1,0 +1,1184 @@
+[
+  {
+    "slug": "aguzzi-1996-2023-prion-papers-misconduct",
+    "title": "36 papers co-authored by Adriano Aguzzi: claim that altered or reused figures amounted to misconduct by Aguzzi",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 36,
+    "papers_list_url": "https://forbetterscience.com/2026/07/10/schneider-shorts-10-07-2026-research-environment-committed-to-rigor-and-honesty/",
+    "institutions": [
+      "University of Zurich"
+    ],
+    "field": "neuropathology (prion disease)",
+    "claim": "Figures in papers co-authored by Adriano Aguzzi were inappropriately altered or reused, which the university examined as possible academic misconduct by Aguzzi.",
+    "claim_quote": null,
+    "claimed_by": "Science journalist Charles Piller, with a dossier that Elisabeth Bik and others contributed to; many of the papers had already been flagged on PubPeer",
+    "claimed_at": null,
+    "claim_url": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/",
+    "method": "image comparison",
+    "ai_assisted": false,
+    "evidence_offered": "A dossier on dozens of papers, given to Aguzzi in February 2024. We have not seen the dossier.",
+    "status": "disproven",
+    "status_basis": "The University of Zurich closed its proceedings on 2 July 2026, clearing Aguzzi of research misconduct and negligence, as The Transmitter reported. This clears the person, not the papers.",
+    "status_basis_quote": "Neuropathologist Adriano Aguzzi has been cleared of research misconduct and negligence in a probe of 36 studies he co-authored over 28 years.",
+    "status_basis_source": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/",
+    "status_changed_at": "2026-07-02",
+    "paper_status": "mixed",
+    "response": "Aguzzi welcomed the chance to correct or retract what is wrong.",
+    "response_quote": "I welcome the opportunity to be able to correct whatever needs to be corrected and also to retract whatever is wrong",
+    "response_source": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/",
+    "summary": "The University of Zurich examined 36 papers co-authored by Adriano Aguzzi, published from 1996 to 2023, over the alteration or reuse of figures. On 2 July 2026 it said it had found no evidence of intent, and that Aguzzi could not be found negligent. The papers were not cleared: the report says seven contain \"scientifically significant\" errors that Aguzzi must retract or correct. As quoted by the blog For Better Science, the report also carries a note on one preprint, saying Aguzzi's own further inquiries indicate that an experiment in a supplementary figure \"has been intentionally fabricated\"; the passage we read does not name who did it. Aguzzi attributes the errors to former students. Elisabeth Bik, who contributed to the dossier, disputes the outcome and says Aguzzi was negligent.",
+    "timeline": [
+      {
+        "at": "2024-02",
+        "event": "Charles Piller gives Aguzzi a dossier on the papers; Aguzzi passes it to the university",
+        "source": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/"
+      },
+      {
+        "at": "2024-03",
+        "event": "The University of Zurich investigation starts",
+        "source": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/"
+      },
+      {
+        "at": "2026-07-02",
+        "event": "The university releases its report and says Aguzzi is cleared",
+        "source": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/",
+        "title": "Neuropathologist not guilty of research misconduct, says university probe",
+        "publisher": "The Transmitter",
+        "kind": "news",
+        "published_at": "2026-07-08",
+        "retrieved_at": "2026-12-28",
+        "quote": "was not found guilty of research misconduct because neither intent nor negligence could be established",
+        "relevance": "Independent report of the finding; also reports the seven papers with errors and the replies"
+      },
+      {
+        "url": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/",
+        "title": "Neuropathologist not guilty of research misconduct, says university probe",
+        "publisher": "The Transmitter",
+        "kind": "news",
+        "published_at": "2026-07-08",
+        "retrieved_at": "2026-12-28",
+        "quote": "he was without doubt negligent",
+        "relevance": "Elisabeth Bik disputes the outcome"
+      },
+      {
+        "url": "https://forbetterscience.com/2026/07/10/schneider-shorts-10-07-2026-research-environment-committed-to-rigor-and-honesty/",
+        "title": "Schneider Shorts 10.07.2026",
+        "publisher": "For Better Science",
+        "kind": "news",
+        "published_at": "2026-07-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "The proceedings, however, found no evidence that Adriano Aguzzi acted intentionally. Based on a reasonable standard of care expected within the relevant scientific community, the proceedings also concluded that Adriano Aguzzi cannot be found to have acted negligently.",
+        "relevance": "Reproduces the text of the university's announcement. The blog is a critic of Aguzzi and rejects the finding"
+      },
+      {
+        "url": "https://forbetterscience.com/2026/07/10/schneider-shorts-10-07-2026-research-environment-committed-to-rigor-and-honesty/",
+        "title": "Schneider Shorts 10.07.2026",
+        "publisher": "For Better Science",
+        "kind": "news",
+        "published_at": "2026-07-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "The investigation examined a total of 36 publications to which Adriano Aguzzi contributed.",
+        "relevance": "Number of papers, in the university's words"
+      },
+      {
+        "url": "https://forbetterscience.com/2026/07/10/schneider-shorts-10-07-2026-research-environment-committed-to-rigor-and-honesty/",
+        "title": "Schneider Shorts 10.07.2026",
+        "publisher": "For Better Science",
+        "kind": "news",
+        "published_at": "2026-07-10",
+        "retrieved_at": "2026-12-28",
+        "quote": "has been intentionally fabricated",
+        "relevance": "Note in the report on Supplementary Fig. 1E of a 2023 preprint, withdrawn in February 2024"
+      },
+      {
+        "url": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/",
+        "title": "Neuropathologist not guilty of research misconduct, says university probe",
+        "publisher": "The Transmitter",
+        "kind": "news",
+        "published_at": "2026-07-08",
+        "retrieved_at": "2026-12-28T15:22:25Z",
+        "quote": "Neuropathologist Adriano Aguzzi has been cleared of research misconduct and negligence in a probe of 36 studies he co-authored over 28 years.",
+        "relevance": "Independent report of the university finding, used as the basis for the status because the university page did not load."
+      }
+    ],
+    "open_questions": [
+      "The university's own page and its report (in German) did not load for us. Its words are taken from a blog that reproduces the announcement; check them against https://www.news.uzh.ch/en/articles/media/2026/VerfahrenAA.html.",
+      "We have not seen the dossier, so there is no quotation of the original claim, and no date on which it was first made public.",
+      "Which of the seven papers have since been corrected or retracted?"
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z",
+    "status_limits": "The papers. The university cleared Aguzzi of intent and negligence, and its report says seven papers contain \"scientifically significant\" errors that must be retracted or corrected. As quoted by one blog, the report also says an experiment in one preprint \"has been intentionally fabricated\", without naming who did it."
+  },
+  {
+    "slug": "bang-2019-emm-sirtuin6-blot",
+    "title": "Sirtuin 6 and fatty liver paper (2019): claim that two western blot lanes were duplicated",
+    "scope": "paper",
+    "paper": {
+      "title": "Deacetylation of XBP1s by sirtuin 6 confers resistance to ER stress-induced hepatic steatosis",
+      "authors": [
+        "In Hyuk Bang",
+        "Oh Kwang Kwon",
+        "Lihua Hao",
+        "Eun Ju Bae",
+        "Byung-Hyun Park"
+      ],
+      "journal": "Experimental & Molecular Medicine",
+      "publisher": "Springer Nature",
+      "year": 2019,
+      "doi": "10.1038/s12276-019-0309-0",
+      "url": "https://doi.org/10.1038/s12276-019-0309-0"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Jeonbuk National University"
+    ],
+    "field": "metabolic disease",
+    "claim": "Two lanes in the p-eIF2α western blot in Fig. 3B are the same image used twice.",
+    "claim_quote": "p-eIF2α images are duplicated.",
+    "claimed_by": "Anonymous PubPeer commenter using the name \"Ecionemia acervus\"",
+    "claimed_at": "2025-05",
+    "claim_url": "https://retractionwatch.com/wp-content/uploads/2026/01/PubPeer-comment-1.jpg",
+    "method": "image comparison",
+    "ai_assisted": false,
+    "evidence_offered": "An enlarged picture of the two lanes, looking identical. An image expert found that one lane had been pasted over the other in the commenter's enlargement.",
+    "status": "disproven",
+    "status_basis": "PubPeer said the commenter's images appeared designed to mislead its moderators, and disabled the comment. Image expert Mike Rossner had found that the lanes in the published figure are different.",
+    "status_basis_quote": "Such misleading comments are, naturally, forbidden on PubPeer and we have disabled them.",
+    "status_basis_source": "https://retractionwatch.com/2026/01/23/fabricated-allegations-of-image-manipulation-baffle-expert/",
+    "status_changed_at": "2026-01-23",
+    "paper_status": "published",
+    "response": "Senior author Byung-Hyun Park said the National Research Foundation of Korea had reviewed the original blots for the papers in question and found no manipulation.",
+    "response_quote": "The National Research Foundation of Korea has reviewed the original uncropped Western blot data for the papers in question and found no evidence of data manipulation",
+    "response_source": "https://retractionwatch.com/2026/01/23/fabricated-allegations-of-image-manipulation-baffle-expert/",
+    "summary": "An anonymous PubPeer comment said two lanes in a western blot in this paper were duplicated. Image expert Mike Rossner compared the comment with the published figure. Rossner reported that the published lanes differ, and that the commenter's enlargement had one lane pasted over the other. PubPeer disabled this comment and two similar ones by the same commenter on other papers by Park. Only these comments were rejected: Rossner said many other allegations by the same person appear legitimate. One of the other two papers, on PAK4 and kidney injury (JASN, 2025), was retracted in May 2026 over other figures, and the notice says a KAIST committee made a determination of falsification.",
+    "timeline": [
+      {
+        "at": "2025-05",
+        "event": "The PubPeer comment is accepted",
+        "source": "https://retractionwatch.com/wp-content/uploads/2026/01/PubPeer-comment-1.jpg"
+      },
+      {
+        "at": "2026-01-23",
+        "event": "Retraction Watch publishes Rossner's analysis; PubPeer says it has disabled the comments",
+        "source": "https://retractionwatch.com/2026/01/23/fabricated-allegations-of-image-manipulation-baffle-expert/"
+      },
+      {
+        "at": "2026-05-18",
+        "event": "A different paper by Park and others (JASN, 2025) is retracted over other figures",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13441088/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://retractionwatch.com/wp-content/uploads/2026/01/PubPeer-comment-1.jpg",
+        "title": "Screenshot of the PubPeer comment",
+        "publisher": "Retraction Watch",
+        "kind": "claim",
+        "published_at": "2026-01-23",
+        "retrieved_at": "2026-12-28",
+        "quote": "p-eIF2α images are duplicated.",
+        "relevance": "The original claim, read in a screenshot"
+      },
+      {
+        "url": "https://retractionwatch.com/2026/01/23/fabricated-allegations-of-image-manipulation-baffle-expert/",
+        "title": "Fabricated allegations of image manipulation baffle expert",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-01-23",
+        "retrieved_at": "2026-12-28",
+        "quote": "The images in the comments appear to be quite carefully designed to mislead our moderators",
+        "relevance": "PubPeer spokesperson on the comments"
+      },
+      {
+        "url": "https://retractionwatch.com/2026/01/23/fabricated-allegations-of-image-manipulation-baffle-expert/",
+        "title": "Fabricated allegations of image manipulation baffle expert",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-01-23",
+        "retrieved_at": "2026-12-28",
+        "quote": "there are numerous allegations by this person (under the same pseudonym and other pseudonyms) that appear to be legitimate",
+        "relevance": "Rossner on the limits of the finding"
+      },
+      {
+        "url": "https://retractionwatch.com/wp-content/uploads/2026/01/Fabricated_PubPeer_Allegations.pdf",
+        "title": "Fabricated PubPeer Allegations",
+        "publisher": "Mike Rossner, via Retraction Watch",
+        "kind": "claim",
+        "published_at": "2026-01",
+        "retrieved_at": "2026-12-28",
+        "quote": "and the two lanes are thus the same. The copy/paste is obvious, because the commenter",
+        "relevance": "Rossner's figure-by-figure analysis"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13441088/",
+        "title": "Retraction for: p21-Activated Kinase 4 and Ischemic Acute Kidney Injury in Mice and Humans",
+        "publisher": "Journal of the American Society of Nephrology",
+        "kind": "official",
+        "published_at": "2026-05-18",
+        "retrieved_at": "2026-12-28",
+        "quote": "the data and images were reviewed by the Korea Advanced Institute of Science and Technology Research Integrity Committee, which made a determination of falsification.",
+        "relevance": "A different paper; shows that the rejection of this comment does not carry over to other work"
+      }
+    ],
+    "open_questions": [
+      "The review by the National Research Foundation of Korea is known only from Park. We found no statement from the foundation.",
+      "What did the KAIST investigation conclude about the other papers flagged on PubPeer?"
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z",
+    "status_limits": "Other claims by the same commenter. Only this comment and two similar ones were rejected; the image expert said many other allegations by the same person appear legitimate, and another paper by the same senior author was retracted in May 2026 with a finding of falsification."
+  },
+  {
+    "slug": "arora-2019-immunity-abcf1-blots",
+    "title": "ABCF1 and septic shock paper (Immunity, 2019): claim that western blot bands were duplicated or flipped",
+    "scope": "paper",
+    "paper": {
+      "title": "The ATP-Binding Cassette Gene ABCF1 Functions as an E2 Ubiquitin-Conjugating Enzyme Controlling Macrophage Polarization to Dampen Lethal Septic Shock",
+      "authors": [
+        "Hitesh Arora",
+        "Wilcox",
+        "Johnson",
+        "Munro",
+        "Eyford",
+        "Pfeifer",
+        "Welch",
+        "Wilfred Jefferies"
+      ],
+      "journal": "Immunity",
+      "publisher": "Elsevier",
+      "year": 2019,
+      "doi": "10.1016/j.immuni.2019.01.014",
+      "url": "https://doi.org/10.1016/j.immuni.2019.01.014"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of British Columbia"
+    ],
+    "field": "immunology",
+    "claim": "Western blot bands in several figures appear to have been duplicated or used in mirror image, in places for different proteins.",
+    "claim_quote": "contains many examples of Western blot bands that appear to have been duplicated or flipped",
+    "claimed_by": "PubPeer commenter \"Skeletonema ardens\" (March 2023), then Elisabeth Bik (July 2024)",
+    "claimed_at": "2023-03",
+    "claim_url": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/",
+    "method": "image comparison",
+    "ai_assisted": false,
+    "evidence_offered": "Marked-up figures on PubPeer, covering Figures 1, 4, 5, 6 and 7 and a supplemental figure.",
+    "status": "likely",
+    "status_basis": "Immunity published an expression of concern on the paper on 13 May 2025, as the publisher's Crossref record shows. It does not rule on the cause.",
+    "status_basis_quote": "\"type\": \"expression_of_concern\", \"label\": \"Expression of concern\", \"source\": \"publisher\"",
+    "status_basis_source": "https://api.crossref.org/works/10.1016/j.immuni.2025.03.015",
+    "status_changed_at": "2025-05-13",
+    "paper_status": "expression-of-concern",
+    "response": "Senior author Wilfred Jefferies wrote on PubPeer in July 2024 that the university had reviewed the images and found no manipulation.",
+    "response_quote": "They independently reviewed the images and files and concluded that no image manipulation had taken place.",
+    "response_source": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/",
+    "summary": "Commenters on PubPeer said western blot bands in this paper appear duplicated or flipped. By the account of the senior author, Wilfred Jefferies, the university reviewed the images and concluded that no manipulation had taken place. The university's own statement has not been found, so that account does not settle the claim. In May 2025 the journal published an expression of concern, which by Elisabeth Bik's account says an institutional investigation was ongoing. Bik, who is one of the claimants, disputes the reported clearing.",
+    "timeline": [
+      {
+        "at": "2023-03",
+        "event": "First PubPeer comment",
+        "source": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/"
+      },
+      {
+        "at": "2024-07",
+        "event": "Bik adds further examples; Jefferies replies on PubPeer",
+        "source": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/"
+      },
+      {
+        "at": "2025-05",
+        "event": "Immunity publishes an expression of concern",
+        "source": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/"
+      },
+      {
+        "at": "2026-12-13",
+        "event": "Bik publishes a review of the case",
+        "source": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/",
+        "title": "No image manipulation, according to the University of British Columbia",
+        "publisher": "Science Integrity Digest (Elisabeth Bik)",
+        "kind": "claim",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "In May 2025, Immunity published an Expression of Concern , referring to the PubPeer comments and stating that an institutional investigation was ongoing.",
+        "relevance": "Account of the journal's notice, by one of the claimants"
+      },
+      {
+        "url": "https://scienceintegritydigest.com/2026/12/13/no-image-manipulation-according-to-the-university-of-british-columbia/",
+        "title": "No image manipulation, according to the University of British Columbia",
+        "publisher": "Science Integrity Digest (Elisabeth Bik)",
+        "kind": "claim",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "I have not seen UBC’s investigation report, so I can only go by what the senior author wrote on PubPeer.",
+        "relevance": "Shows that the clearing is known only from the author"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1016/j.immuni.2025.03.015",
+        "title": "Crossref record of the expression of concern (doi 10.1016/j.immuni.2025.03.015)",
+        "publisher": "Crossref, from Elsevier",
+        "kind": "official",
+        "published_at": "2025-05-13",
+        "retrieved_at": "2026-12-28T15:22:25Z",
+        "quote": "\"update-to\": [{\"DOI\": \"10.1016/j.immuni.2019.01.014\", \"type\": \"expression_of_concern\", \"label\": \"Expression of concern\", \"source\": \"publisher\"",
+        "relevance": "Confirms from the publisher's own metadata that the expression of concern exists and its date. The text of the notice was not opened."
+      }
+    ],
+    "open_questions": [
+      "We could not open the text of the expression of concern (doi 10.1016/j.immuni.2025.03.015). Its existence and date are confirmed from Crossref; its wording is given here only as described by a claimant.",
+      "Has the University of British Columbia made any statement of its own, and is its investigation finished?"
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z"
+  },
+  {
+    "slug": "mann-1998-nature-hockey-stick",
+    "title": "\"Hockey stick\" climate reconstruction (Nature, 1998): claim that data was manipulated and the graph fraudulent",
+    "scope": "paper",
+    "paper": {
+      "title": "Global-scale temperature patterns and climate forcing over the past six centuries",
+      "authors": [
+        "Michael E. Mann",
+        "Raymond S. Bradley",
+        "Malcolm K. Hughes"
+      ],
+      "journal": "Nature",
+      "publisher": "Springer Nature",
+      "year": 1998,
+      "doi": "10.1038/33859",
+      "url": "https://doi.org/10.1038/33859"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Pennsylvania State University"
+    ],
+    "field": "climate science",
+    "claim": "Michael Mann manipulated data behind the \"hockey stick\" temperature graph, and the graph was fraudulent.",
+    "claim_quote": "he has molested and tortured data in the service of politicized science",
+    "claimed_by": "Rand Simberg (13 July 2012), quoted and extended by Mark Steyn (15 July 2012)",
+    "claimed_at": "2012-07-13",
+    "claim_url": "https://www.nationalreview.com/corner/football-and-hockey-mark-steyn/",
+    "method": "commentary on leaked emails; no analysis of the data was given in the posts we read",
+    "ai_assisted": false,
+    "evidence_offered": "Emails leaked from the University of East Anglia's Climatic Research Unit.",
+    "status": "disproven",
+    "status_basis": "In February 2024 a jury found both writers liable for defamation. In upholding the verdict on 4 March 2025, the court wrote that the jury had found Simberg's statement to be provably false.",
+    "status_basis_quote": "based on the evidence at trial, the jury here determined that Mr. Simberg’s statement was provably false.",
+    "status_basis_source": "https://medialaw.org/wp-content/uploads/2025/03/03.04.25mann.pdf",
+    "status_changed_at": "2025-03-04",
+    "paper_status": "published",
+    "response": "Mann sued both writers and their publishers for defamation in 2012.",
+    "response_quote": "Defamation action brought by climate scientist against authors and publishers of articles about scientist's work.",
+    "response_source": "https://www.climatecasechart.com/document/mann-v-simberg_68fa",
+    "summary": "Two 2012 blog posts said Michael Mann had manipulated data and called the \"hockey stick\" graph fraudulent. A jury in the District of Columbia found both writers liable for defamation in February 2024. It found Simberg liable on two of the four statements at issue. In March 2025 the court refused to set the verdict aside, and cut the punitive damages against Steyn from $1 million to $5,000. Its order also cites two earlier inquiries, by Penn State and by the National Science Foundation, that found no misconduct. Separately, the court sanctioned Mann for \"bad faith litigation\" conduct over a trial exhibit with a wrong figure for lost funding; that concerned the damages, not the science.",
+    "timeline": [
+      {
+        "at": "2012-07-13",
+        "event": "Simberg's post is published",
+        "source": "https://cei.org/blog/the-other-scandal-in-unhappy-valley/"
+      },
+      {
+        "at": "2012-07-15",
+        "event": "Steyn quotes it and calls the graph fraudulent",
+        "source": "https://www.nationalreview.com/corner/football-and-hockey-mark-steyn/"
+      },
+      {
+        "at": "2024-02-08",
+        "event": "Jury verdict for Mann",
+        "source": "https://www.climatecasechart.com/document/mann-v-simberg_68fa"
+      },
+      {
+        "at": "2025-03-04",
+        "event": "The court denies the defendants' motions for judgment and reduces the punitive damages against Steyn",
+        "source": "https://medialaw.org/wp-content/uploads/2025/03/03.04.25mann.pdf"
+      },
+      {
+        "at": "2025-03-12",
+        "event": "The court grants in part the defendants' motions for sanctions",
+        "source": "https://www.climatecasechart.com/document/mann-v-simberg_68fa"
+      },
+      {
+        "at": "2026-01-22",
+        "event": "The court refuses to reconsider the sanctions",
+        "source": "https://www.climatecasechart.com/document/mann-v-simberg_68fa"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nationalreview.com/corner/football-and-hockey-mark-steyn/",
+        "title": "Football and Hockey",
+        "publisher": "National Review (Mark Steyn)",
+        "kind": "claim",
+        "published_at": "2012-07-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "Michael Mann was the man behind the fraudulent climate-change “hockey-stick” graph",
+        "relevance": "Steyn's claim; the post also quotes Simberg's"
+      },
+      {
+        "url": "https://cei.org/blog/the-other-scandal-in-unhappy-valley/",
+        "title": "The Other Scandal in Unhappy Valley",
+        "publisher": "Competitive Enterprise Institute (Rand Simberg)",
+        "kind": "claim",
+        "published_at": "2012-07-13",
+        "retrieved_at": "2026-12-28",
+        "quote": "had been engaging in data manipulation to keep the blade on his famous hockey-stick graph",
+        "relevance": "Simberg's post as it stands now; the publisher has removed some sentences"
+      },
+      {
+        "url": "https://medialaw.org/wp-content/uploads/2025/03/03.04.25mann.pdf",
+        "title": "Mann v. National Review, omnibus order",
+        "publisher": "Superior Court of the District of Columbia, via Media Law Resource Center",
+        "kind": "filing",
+        "published_at": "2025-03-04",
+        "retrieved_at": "2026-12-28",
+        "quote": "based on the evidence at trial, the jury here determined that Mr. Simberg’s statement was provably false.",
+        "relevance": "What the court says the jury decided"
+      },
+      {
+        "url": "https://medialaw.org/wp-content/uploads/2025/03/03.04.25mann.pdf",
+        "title": "Mann v. National Review, omnibus order",
+        "publisher": "Superior Court of the District of Columbia, via Media Law Resource Center",
+        "kind": "filing",
+        "published_at": "2025-03-04",
+        "retrieved_at": "2026-12-28",
+        "quote": "The jury found Mr. Simberg liable for defamation as to two of four statements that were at issue at trial",
+        "relevance": "Limits of the verdict"
+      },
+      {
+        "url": "https://www.climatecasechart.com/document/mann-v-simberg_68fa",
+        "title": "Mann v. National Review, Inc.",
+        "publisher": "Climate Case Chart",
+        "kind": "news",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "statements made by the writers were defamatory, relied on provably false facts, and were false",
+        "relevance": "Independent summary of the verdict and the later orders"
+      },
+      {
+        "url": "https://www.climatecasechart.com/document/mann-v-simberg_68fa",
+        "title": "Mann v. National Review, Inc.",
+        "publisher": "Climate Case Chart",
+        "kind": "news",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "Court Ordered Climate Scientist Michael Mann to Pay Sanctions for “Bad Faith Litigation Conduct”",
+        "relevance": "The sanctions against Mann"
+      },
+      {
+        "url": "https://www.chronicle.com/blogs/ticker/science-foundation-finds-no-misconduct-by-climate-researcher",
+        "title": "Science Foundation Finds No Misconduct by Climate Researcher",
+        "publisher": "The Chronicle of Higher Education",
+        "kind": "news",
+        "published_at": "2011-08-23",
+        "retrieved_at": "2026-12-28",
+        "quote": "falsified or fabricated any data and no evidence that his actions amounted to research misconduct.",
+        "relevance": "Report of the National Science Foundation's 2011 closing memorandum, which found no indication of this"
+      }
+    ],
+    "open_questions": [
+      "The sources speak of the \"hockey stick\" graph, not of one named paper. We link the 1998 Nature paper by Mann, Bradley and Hughes.",
+      "Which of Simberg's four statements the \"engaging in data manipulation\" sentence fell under, and what the jury decided on it, was not confirmed from the verdict form.",
+      "Is an appeal pending?",
+      "We could not open the National Science Foundation memorandum itself."
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z"
+  },
+  {
+    "slug": "lesne-2006-nature-amyloid-beta-56",
+    "title": "Aβ*56 Alzheimer's paper (Nature, 2006): claim that images were manipulated",
+    "scope": "paper",
+    "paper": {
+      "title": "A specific amyloid-β protein assembly in the brain impairs memory",
+      "authors": [
+        "Sylvain Lesné",
+        "Koh",
+        "Kotilinek",
+        "Kayed",
+        "Glabe",
+        "Yang",
+        "Gallagher",
+        "Karen Ashe"
+      ],
+      "journal": "Nature",
+      "publisher": "Springer Nature",
+      "year": 2006,
+      "doi": "10.1038/nature04533",
+      "url": "https://doi.org/10.1038/nature04533"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of Minnesota"
+    ],
+    "field": "neuroscience",
+    "claim": "Images in the paper appear to have been manipulated.",
+    "claim_quote": "appeared to use manipulated data",
+    "claimed_by": "Matthew Schrag, reported by Science; Elisabeth Bik checked the findings for Science",
+    "claimed_at": "2022-07-21",
+    "claim_url": "https://web.archive.org/web/20250702234110/https://www.science.org/content/article/researchers-plan-retract-landmark-alzheimers-paper-containing-doctored-images",
+    "method": "image comparison",
+    "ai_assisted": false,
+    "evidence_offered": "Analysis of western blot images, published by Science in July 2022.",
+    "status": "likely",
+    "status_basis": "Nature retracted the paper in June 2024. The notice cites signs of manipulation; as quoted, it does not say who did it or rule on intent.",
+    "status_basis_quote": "signs of excessive manipulation, including splicing, duplication and the use of an eraser tool.",
+    "status_basis_source": "https://minnesotareformer.com/2025/02/07/alzheimers-researcher-alleged-to-have-doctored-images-is-leaving-umn/",
+    "status_changed_at": "2024-06-24",
+    "paper_status": "retracted",
+    "response": "Senior author Karen Ashe agreed that figures had been manipulated and said she had not known. The university said its review of two images ended with no finding of misconduct.",
+    "response_quote": "it is clear that several of the figures in Lesné et al. (2006) have been manipulated",
+    "response_source": "https://web.archive.org/web/20250702234110/https://www.science.org/content/article/researchers-plan-retract-landmark-alzheimers-paper-containing-doctored-images",
+    "summary": "Science reported in 2022 that images in this paper appeared to be manipulated. The University of Minnesota later said it had reviewed two images and closed that review \"with no findings of research misconduct pertaining to these figures\". Science noted that the statement did not mention several other questioned figures. Nature retracted the paper in June 2024, citing signs of manipulation. Every author approved the retraction except first author Sylvain Lesné, who did not reply to requests for comment from either outlet. No source we read contains a finding that a named person fabricated data.",
+    "timeline": [
+      {
+        "at": "2022-07-21",
+        "event": "Science publishes its investigation",
+        "source": "https://web.archive.org/web/20250702234110/https://www.science.org/content/article/researchers-plan-retract-landmark-alzheimers-paper-containing-doctored-images"
+      },
+      {
+        "at": "2024-06-04",
+        "event": "Science reports that all authors but Lesné have agreed to retract, and that the university closed its review of two images",
+        "source": "https://web.archive.org/web/20250702234110/https://www.science.org/content/article/researchers-plan-retract-landmark-alzheimers-paper-containing-doctored-images"
+      },
+      {
+        "at": "2024-06-24",
+        "event": "Nature retracts the paper",
+        "source": "https://doi.org/10.1038/s41586-024-07691-8"
+      },
+      {
+        "at": "2025-02-07",
+        "event": "Lesné's resignation, effective 1 March, is reported",
+        "source": "https://minnesotareformer.com/2025/02/07/alzheimers-researcher-alleged-to-have-doctored-images-is-leaving-umn/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://minnesotareformer.com/2025/02/07/alzheimers-researcher-alleged-to-have-doctored-images-is-leaving-umn/",
+        "title": "Alzheimer’s researcher alleged to have doctored images is leaving UMN",
+        "publisher": "Minnesota Reformer",
+        "kind": "news",
+        "published_at": "2025-02-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "signs of excessive manipulation, including splicing, duplication and the use of an eraser tool.",
+        "relevance": "Quotes the retraction notice"
+      },
+      {
+        "url": "https://minnesotareformer.com/2025/02/07/alzheimers-researcher-alleged-to-have-doctored-images-is-leaving-umn/",
+        "title": "Alzheimer’s researcher alleged to have doctored images is leaving UMN",
+        "publisher": "Minnesota Reformer",
+        "kind": "news",
+        "published_at": "2025-02-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "The retraction was approved by every author except Lesné",
+        "relevance": "Who agreed to the retraction"
+      },
+      {
+        "url": "https://web.archive.org/web/20250702234110/https://www.science.org/content/article/researchers-plan-retract-landmark-alzheimers-paper-containing-doctored-images",
+        "title": "Researchers plan to retract landmark Alzheimer’s paper containing doctored images",
+        "publisher": "Science",
+        "kind": "news",
+        "published_at": "2024-06-04",
+        "retrieved_at": "2026-12-28",
+        "quote": "has closed this review with no findings of research misconduct pertaining to these figures.",
+        "relevance": "The university's limited clearing"
+      },
+      {
+        "url": "https://web.archive.org/web/20250702234110/https://www.science.org/content/article/researchers-plan-retract-landmark-alzheimers-paper-containing-doctored-images",
+        "title": "Researchers plan to retract landmark Alzheimer’s paper containing doctored images",
+        "publisher": "Science",
+        "kind": "news",
+        "published_at": "2024-06-04",
+        "retrieved_at": "2026-12-28",
+        "quote": "The statement did not reference several other questioned figures in the same paper.",
+        "relevance": "What the clearing left out"
+      }
+    ],
+    "open_questions": [
+      "We could not open the retraction notice itself; its words are taken from a news report.",
+      "What did the university conclude about the other figures and Lesné's other papers?"
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z"
+  },
+  {
+    "slug": "vaitiekenas-2020-science-full-shell-nanowires",
+    "title": "Topological superconductivity in nanowires (Science, 2020): claim that selective data amounted to falsification",
+    "scope": "paper",
+    "paper": {
+      "title": "Flux-induced topological superconductivity in full-shell nanowires",
+      "authors": [
+        "S. Vaitiekėnas",
+        "Winkler",
+        "van Heck",
+        "Karzig",
+        "Deng",
+        "Karsten Flensberg",
+        "Charles Marcus"
+      ],
+      "journal": "Science",
+      "publisher": "AAAS",
+      "year": 2020,
+      "doi": "10.1126/science.aav3392",
+      "url": "https://doi.org/10.1126/science.aav3392"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of Copenhagen"
+    ],
+    "field": "condensed matter physics",
+    "claim": "The published data was selected so that it did not represent the full results, and the paper's claims amount to falsification. The claimants did not say data was invented.",
+    "claim_quote": "the claims in this paper amount to falsification",
+    "claimed_by": "Physicists Sergey Frolov and Vincent Mourik",
+    "claimed_at": "2021-07-29",
+    "claim_url": "https://retractionwatch.com/2024/02/22/science-majorana-particle-paper-earns-another-editors-note-as-expert-committee-finds-no-misconduct",
+    "method": "comparison of the paper with additional data released by the authors",
+    "ai_assisted": false,
+    "evidence_offered": "A review of the additional data, posted on Zenodo.",
+    "status": "disproven",
+    "status_basis": "An expert panel convened by the University of Copenhagen examined all the data. It reported that none was fabricated and that it did not see scientific misconduct.",
+    "status_basis_quote": "We are confident that we have seen all the data and that no data was fabricated.",
+    "status_basis_source": "https://zenodo.org/records/10647080/files/Report_final_July15_2023_and%20protocol%20by%20CM%20and%20SV.pdf",
+    "status_changed_at": "2024-02-15",
+    "paper_status": "corrected",
+    "response": "The authors rejected the concerns in 2021.",
+    "response_quote": "We stand behind our paper completely, every graph, data file, interpretation, and conclusion.",
+    "response_source": "https://retractionwatch.com/2021/07/29/science-majorana-paper-earns-an-expression-of-concern/",
+    "summary": "Two physicists said the data in this paper was not representative of everything the authors had measured, and later said its claims amount to falsification. Science posted an expression of concern in July 2021. An expert panel convened by the University of Copenhagen reported in February 2024 that no data was fabricated and that it did not regard the authors' behaviour as misconduct. The panel also criticised the paper: it said the selection of data led to conclusions that \"did not adequately capture the variability of outcomes\", though the excluded data did not undermine the main conclusions. Science published a long correction in August 2025. The claimants have not accepted the outcome.",
+    "timeline": [
+      {
+        "at": "2021-07-30",
+        "event": "Science publishes an expression of concern",
+        "source": "https://zenodo.org/records/10647080/files/Report_final_July15_2023_and%20protocol%20by%20CM%20and%20SV.pdf"
+      },
+      {
+        "at": "2024-02-15",
+        "event": "Date of the panel's report",
+        "source": "https://retractionwatch.com/2024/02/22/science-majorana-particle-paper-earns-another-editors-note-as-expert-committee-finds-no-misconduct"
+      },
+      {
+        "at": "2024-02-22",
+        "event": "Retraction Watch reports that Science has replaced the expression of concern with an editor's note; the claimants repeat their claim",
+        "source": "https://retractionwatch.com/2024/02/22/science-majorana-particle-paper-earns-another-editors-note-as-expert-committee-finds-no-misconduct"
+      },
+      {
+        "at": "2025-08-14",
+        "event": "Science publishes a correction",
+        "source": "https://doi.org/10.1126/science.aea6837"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://retractionwatch.com/2021/07/29/science-majorana-paper-earns-an-expression-of-concern/",
+        "title": "Science Majorana paper earns an expression of concern",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2021-07-29",
+        "retrieved_at": "2026-12-28",
+        "quote": "The core problem that we found in this paper is non-representative data selection",
+        "relevance": "The claim as first reported"
+      },
+      {
+        "url": "https://retractionwatch.com/2024/02/22/science-majorana-particle-paper-earns-another-editors-note-as-expert-committee-finds-no-misconduct",
+        "title": "Science ‘Majorana’ particle paper earns another editor’s note as expert committee finds no misconduct",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2024-02-22",
+        "retrieved_at": "2026-12-28",
+        "quote": "In our assessment, the claims in this paper amount to falsification",
+        "relevance": "The claimants after the panel's report"
+      },
+      {
+        "url": "https://zenodo.org/records/10647080/files/Report_final_July15_2023_and%20protocol%20by%20CM%20and%20SV.pdf",
+        "title": "Expert panel report on Vaitiekėnas et al.",
+        "publisher": "Expert panel for the University of Copenhagen, via Zenodo",
+        "kind": "official",
+        "published_at": "2024-02-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "scientific misconduct",
+        "relevance": "The report; its conclusions say the authors' behaviour is not viewed as an instance of this"
+      },
+      {
+        "url": "https://zenodo.org/records/10647080/files/Report_final_July15_2023_and%20protocol%20by%20CM%20and%20SV.pdf",
+        "title": "Expert panel report on Vaitiekėnas et al.",
+        "publisher": "Expert panel for the University of Copenhagen, via Zenodo",
+        "kind": "official",
+        "published_at": "2024-02-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "The shortcomings we have noted in this manuscript do not constitute gross negligence.",
+        "relevance": "Limits of the criticism"
+      },
+      {
+        "url": "https://www.scientificamerican.com/article/controversial-quantum-computing-paper-gets-a-hefty-correction/",
+        "title": "Controversial Quantum-Computing Paper Gets a Hefty Correction",
+        "publisher": "Scientific American",
+        "kind": "news",
+        "published_at": "2025-08-21",
+        "retrieved_at": "2026-12-28",
+        "quote": "Their year-long investigation found no misconduct",
+        "relevance": "Independent report of the outcome and the correction"
+      },
+      {
+        "url": "https://www.theregister.com/2025/07/31/microsoft_quantum_paper_science/",
+        "title": "Bitter fight over 2020 Microsoft quantum paper continues",
+        "publisher": "The Register",
+        "kind": "news",
+        "published_at": "2025-07-31",
+        "retrieved_at": "2026-12-28",
+        "quote": "has not engaged in questionable research practices in this matter",
+        "relevance": "University committee finding on Charles Marcus, as reported"
+      }
+    ],
+    "open_questions": [
+      "The panel report's pages are dated 14 July 2023; Retraction Watch gives its date as 15 February 2024.",
+      "What did the Danish board on research misconduct decide? We have not opened its decision.",
+      "We could not open the text of the August 2025 correction and editor's note."
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z",
+    "status_limits": "How the data was chosen. The panel said the selection of data led to conclusions that \"did not adequately capture the variability of outcomes\", and Science published a long correction in August 2025. The claimants have not accepted the outcome."
+  },
+  {
+    "slug": "depalma-2021-scirep-chicxulub-season",
+    "title": "Season of the dinosaur-killing asteroid (Scientific Reports, 2021): claim that isotope data was fabricated",
+    "scope": "paper",
+    "paper": {
+      "title": "Seasonal calibration of the end-cretaceous Chicxulub impact event",
+      "authors": [
+        "Robert DePalma",
+        "Oleinik",
+        "Gurche",
+        "Burnham",
+        "Phillip Manning"
+      ],
+      "journal": "Scientific Reports",
+      "publisher": "Springer Nature",
+      "year": 2021,
+      "doi": "10.1038/s41598-021-03232-9",
+      "url": "https://doi.org/10.1038/s41598-021-03232-9"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of Manchester"
+    ],
+    "field": "palaeontology",
+    "claim": "The isotope data in the paper may have been fabricated to fit a conclusion already known.",
+    "claim_quote": "we are compelled to ask whether the data [in the DePalma et al . paper] may be fabricated, created to fit an already known conclusion.",
+    "claimed_by": "Melanie During and Per Ahlberg, Uppsala University",
+    "claimed_at": "2022-12-03",
+    "claim_url": "https://web.archive.org/web/20250506172149/https://www.science.org/content/article/paleontologist-accused-faking-data-dino-killing-asteroid-paper",
+    "method": "inspection of the published graphs",
+    "ai_assisted": false,
+    "evidence_offered": "Missing and duplicated data points and error bars that made no sense, and no raw data.",
+    "status": "disproven",
+    "status_basis": "University of Manchester investigations, tested by an appeal panel, concluded that DePalma did not fabricate data.",
+    "status_basis_quote": "Robert DePalma did not fabricate data.",
+    "status_basis_source": "https://www.manchester.ac.uk/about/news/palaeontologist-cleared-of-fabricating-data-in-dino-killing-asteroid-paper/",
+    "status_changed_at": "2023-12-15",
+    "paper_status": "published",
+    "response": "DePalma denied it.",
+    "response_quote": "We absolutely would not, and have not ever, fabricated data and/or samples to fit this or another team’s results",
+    "response_source": "https://web.archive.org/web/20250506172149/https://www.science.org/content/article/paleontologist-accused-faking-data-dino-killing-asteroid-paper",
+    "summary": "Melanie During and Per Ahlberg asked in December 2022 whether the isotope data in this paper had been fabricated. The University of Manchester concluded that Robert DePalma did not fabricate data, and that the data existed before During came to the site. It did not clear DePalma of everything: it found poor practice in how the data was managed and presented, \"which together constituted research misconduct\" but did not invalidate the paper's conclusions. During welcomed the misconduct finding and said the paper should still be retracted. In August 2025 the university added that the experiments had been redone and the new data supports the original findings.",
+    "timeline": [
+      {
+        "at": "2022-12-03",
+        "event": "During posts the claim on PubPeer",
+        "source": "https://web.archive.org/web/20250506172149/https://www.science.org/content/article/paleontologist-accused-faking-data-dino-killing-asteroid-paper"
+      },
+      {
+        "at": "2023-12-12",
+        "event": "Science reports the outcome of the investigation",
+        "source": "https://web.archive.org/web/20250216203327/https://www.science.org/content/article/dino-extinction-researcher-committed-research-misconduct-not-fraud-university-report"
+      },
+      {
+        "at": "2023-12-15",
+        "event": "The university publishes its conclusions",
+        "source": "https://www.manchester.ac.uk/about/news/palaeontologist-cleared-of-fabricating-data-in-dino-killing-asteroid-paper/"
+      },
+      {
+        "at": "2025-08-15",
+        "event": "The university says the isotope experiments have been redone",
+        "source": "https://www.manchester.ac.uk/about/news/palaeontologist-cleared-of-fabricating-data-in-dino-killing-asteroid-paper/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.manchester.ac.uk/about/news/palaeontologist-cleared-of-fabricating-data-in-dino-killing-asteroid-paper/",
+        "title": "Palaeontologist cleared of fabricating data in dino-killing asteroid paper",
+        "publisher": "University of Manchester",
+        "kind": "official",
+        "published_at": "2023-12-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "Although there was no evidence of fabrication, there were several instances of poor research practice in the way the isotope data was managed and presented, which together constituted research misconduct",
+        "relevance": "What was and was not cleared"
+      },
+      {
+        "url": "https://www.manchester.ac.uk/about/news/palaeontologist-cleared-of-fabricating-data-in-dino-killing-asteroid-paper/",
+        "title": "Palaeontologist cleared of fabricating data in dino-killing asteroid paper",
+        "publisher": "University of Manchester",
+        "kind": "official",
+        "published_at": "2025-08-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "The isotopic experiments have been redone and the new data corroborates the original findings.",
+        "relevance": "Later update on the same page"
+      },
+      {
+        "url": "https://web.archive.org/web/20250506172149/https://www.science.org/content/article/paleontologist-accused-faking-data-dino-killing-asteroid-paper",
+        "title": "Paleontologist accused of faking data in dino-killing asteroid paper",
+        "publisher": "Science",
+        "kind": "news",
+        "published_at": "2022-12-06",
+        "retrieved_at": "2026-12-28",
+        "quote": "missing and duplicated data points and nonsensical error bars",
+        "relevance": "The evidence offered"
+      },
+      {
+        "url": "https://web.archive.org/web/20250216203327/https://www.science.org/content/article/dino-extinction-researcher-committed-research-misconduct-not-fraud-university-report",
+        "title": "Dino extinction researcher committed research misconduct—but not fraud, university report finds",
+        "publisher": "Science",
+        "kind": "news",
+        "published_at": "2023-12-12",
+        "retrieved_at": "2026-12-28",
+        "quote": "I’m happy the university acknowledged poor research practices [and] misconduct",
+        "relevance": "The claimant's reaction"
+      }
+    ],
+    "open_questions": [
+      "The investigation report has not been published in full, as far as we found.",
+      "Where were the redone isotope measurements published?",
+      "Which laboratory made the original measurements? The university's report, as described by Science, says DePalma did not know."
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z",
+    "status_limits": "Everything else about the work. The university found poor practice in how the data was managed and presented, \"which together constituted research misconduct\"."
+  },
+  {
+    "slug": "nikolaev-2009-nature-app-dr6",
+    "title": "APP and DR6 Alzheimer's paper (Nature, 2009): claim that a Genentech review found falsified data",
+    "scope": "paper",
+    "paper": {
+      "title": "APP binds DR6 to trigger axon pruning and neuron death via distinct caspases",
+      "authors": [
+        "Anatoly Nikolaev",
+        "McLaughlin",
+        "O'Leary",
+        "Marc Tessier-Lavigne"
+      ],
+      "journal": "Nature",
+      "publisher": "Springer Nature",
+      "year": 2009,
+      "doi": "10.1038/nature07767",
+      "url": "https://doi.org/10.1038/nature07767"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Stanford University"
+    ],
+    "field": "neuroscience",
+    "claim": "An internal review at Genentech, where the work was done, found that data had been falsified, and Marc Tessier-Lavigne kept this from becoming public.",
+    "claim_quote": "the inquiry discovered falsification of data in the research, and that Tessier-Lavigne kept the finding from becoming public",
+    "claimed_by": "Four people who were senior Genentech scientists or executives at the time, three of them unnamed, reported by The Stanford Daily",
+    "claimed_at": "2023-02-17",
+    "claim_url": "https://stanforddaily.com/2023/02/17/internal-review-found-falsified-data-in-stanford-presidents-alzheimers-research-colleagues-allege/",
+    "method": "recollection of an internal company review",
+    "ai_assisted": false,
+    "evidence_offered": "Interviews. The newspaper said it had not located a written document with the findings.",
+    "status": "disproven",
+    "status_basis": "A scientific panel reporting to Stanford's trustees concluded in July 2023 that the allegations of fraud about this paper appear to be mistaken.",
+    "status_basis_quote": "The allegations of fraud related to the paper appear to be mistaken, as Genentech also has stated publicly.",
+    "status_basis_source": "https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf",
+    "status_changed_at": "2023-07-17",
+    "paper_status": "retracted",
+    "response": "First author Anatoly Nikolaev and Tessier-Lavigne denied it. Genentech said its records showed no allegation of fraud.",
+    "response_quote": "nothing in our paper is ‘false’ or ‘falsified’",
+    "response_source": "https://stanforddaily.com/2023/02/17/internal-review-found-falsified-data-in-stanford-presidents-alzheimers-research-colleagues-allege/",
+    "summary": "The Stanford Daily reported in 2023 that former Genentech scientists said an internal review had found falsified data in this paper. A scientific panel reporting to Stanford's trustees concluded that this appears to be mistaken and that claims of a Genentech fraud investigation are unfounded. It also found multiple problems with the paper. The authors retracted it in December 2023, citing image anomalies, calculation errors, missing original data and claims that later work had corrected. The same panel looked at twelve papers in all: it found that Tessier-Lavigne did not personally engage in misconduct, but that several of the papers show manipulation of research data. This record covers only the 2009 paper.",
+    "timeline": [
+      {
+        "at": "2023-02-17",
+        "event": "The Stanford Daily publishes the claim",
+        "source": "https://stanforddaily.com/2023/02/17/internal-review-found-falsified-data-in-stanford-presidents-alzheimers-research-colleagues-allege/"
+      },
+      {
+        "at": "2023-07-17",
+        "event": "Date of the panel's report",
+        "source": "https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf"
+      },
+      {
+        "at": "2023-12-18",
+        "event": "The retraction is reported",
+        "source": "https://retractionwatch.com/2023/12/18/former-stanford-president-retracts-nature-paper-as-another-gets-expression-of-concern"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://stanforddaily.com/2023/02/17/internal-review-found-falsified-data-in-stanford-presidents-alzheimers-research-colleagues-allege/",
+        "title": "Internal review found ‘falsified data’ in Stanford President’s Alzheimer’s research, colleagues allege",
+        "publisher": "The Stanford Daily",
+        "kind": "news",
+        "published_at": "2023-02-17",
+        "retrieved_at": "2026-12-28",
+        "quote": "saw no allegations of fraud or wrongdoing",
+        "relevance": "Genentech's statement, in the article that carried the claim"
+      },
+      {
+        "url": "https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf",
+        "title": "Report of the Scientific Panel",
+        "publisher": "Scientific Panel for the Stanford Board of Trustees, via Courthouse News",
+        "kind": "official",
+        "published_at": "2023-07-17",
+        "retrieved_at": "2026-12-28",
+        "quote": "the claims of a Genentech fraud investigation into Nature ’09 are unfounded, the Panel has identified multiple problems with the Nature ’09 paper.",
+        "relevance": "What was rejected and what was not"
+      },
+      {
+        "url": "https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf",
+        "title": "Report of the Scientific Panel",
+        "publisher": "Scientific Panel for the Stanford Board of Trustees, via Courthouse News",
+        "kind": "official",
+        "published_at": "2023-07-17",
+        "retrieved_at": "2026-12-28",
+        "quote": "However, several of these papers do exhibit manipulation of research data.",
+        "relevance": "The panel's wider finding on twelve papers"
+      },
+      {
+        "url": "https://retractionwatch.com/2023/12/18/former-stanford-president-retracts-nature-paper-as-another-gets-expression-of-concern",
+        "title": "Former Stanford president retracts Nature paper as another gets expression of concern",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2023-12-18",
+        "retrieved_at": "2026-12-28",
+        "quote": "Certain biostatistical calculations underlying some figures contained errors.",
+        "relevance": "Quotes the retraction notice"
+      }
+    ],
+    "open_questions": [
+      "The panel wrote \"appear to be mistaken\", based on the evidence available to it. Have the scientists who made the claim responded to its report?"
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z",
+    "status_limits": "The paper itself, or the other eleven papers the panel examined. The panel found multiple problems with this paper, which the authors retracted in December 2023, and found that several of the twelve papers show manipulation of research data, while finding that Tessier-Lavigne did not personally engage in misconduct."
+  },
+  {
+    "slug": "sasisekharan-2015-2018-designed-antibodies",
+    "title": "Two papers on computer-designed antibodies (2015 and 2018): claim that their origin was misrepresented",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 2,
+    "papers_list_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601546",
+    "institutions": [
+      "Massachusetts Institute of Technology"
+    ],
+    "field": "antibody engineering",
+    "claim": "Antibodies presented as designed by computer closely match antibodies already known, so the papers' account of where they came from is not credible and was meant to mislead.",
+    "claim_quote": "in any light other than an intent to mislead as to the level of originality and significance of the published work",
+    "claimed_by": "Five authors at the company Adimab, including Tillman Gerngross",
+    "claimed_at": "2019-05-20",
+    "claim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601546",
+    "method": "comparison of antibody sequences with patent databases",
+    "ai_assisted": false,
+    "evidence_offered": "Sequence alignments showing high similarity to antibodies reported earlier.",
+    "status": "disproven",
+    "status_basis": "MIT completed an investigation of more than three years with no finding of research misconduct on any of the allegations submitted to it.",
+    "status_basis_quote": "MIT has completed its investigation with no finding of research misconduct for any of the submitted allegations.",
+    "status_basis_source": "https://orgchart.mit.edu/node/1151",
+    "status_changed_at": "2023-03-14",
+    "paper_status": "published",
+    "response": "Ram Sasisekharan denied the claims in 2019.",
+    "response_quote": "inaccurate and slanderous",
+    "response_source": "https://www.the-scientist.com/mit-researcher-allegedly-copied-other-groups-drug-designs-65948",
+    "summary": "In 2019 five authors at the antibody company Adimab wrote that two papers from Ram Sasisekharan's MIT laboratory misrepresented how their antibodies were designed. The papers appeared in PNAS (2015) and Cell Host & Microbe (2018). STAT later described the claim as an accusation of \"falsifying research\". MIT also received a formal complaint about the same research. In March 2023 it said its investigation had ended with no finding of misconduct for any allegation. Gerngross told STAT that he and his colleagues stand by their allegations.",
+    "timeline": [
+      {
+        "at": "2019-05-20",
+        "event": "The Adimab article is published",
+        "source": "https://orgchart.mit.edu/node/1151"
+      },
+      {
+        "at": "2023-03-14",
+        "event": "MIT announces the outcome",
+        "source": "https://orgchart.mit.edu/node/1151"
+      },
+      {
+        "at": "2023-06-14",
+        "event": "STAT reports on the case; Gerngross stands by the claim",
+        "source": "https://www.statnews.com/2023/06/14/ram-sasisekharan-mit-vindicated-fraud-investigation/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601546",
+        "title": "Connecting the sequence dots",
+        "publisher": "mAbs (Vásquez, Krauland, Walker, Wittrup, Gerngross)",
+        "kind": "claim",
+        "published_at": "2019-05-20",
+        "retrieved_at": "2026-12-28",
+        "quote": "the presented fact pattern calls into question the publications’ claimed genesis of VIS410 and ZAb_FLEP",
+        "relevance": "The claim as made"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601546",
+        "title": "Connecting the sequence dots",
+        "publisher": "mAbs (Vásquez, Krauland, Walker, Wittrup, Gerngross)",
+        "kind": "claim",
+        "published_at": "2019-05-20",
+        "retrieved_at": "2026-12-28",
+        "quote": "All authors are equity stakeholders in, and or employed by, Adimab LLC.",
+        "relevance": "The claimants' declared interest"
+      },
+      {
+        "url": "https://orgchart.mit.edu/node/1151",
+        "title": "Information on a research misconduct matter",
+        "publisher": "Massachusetts Institute of Technology",
+        "kind": "official",
+        "published_at": "2023-03-14",
+        "retrieved_at": "2026-12-28",
+        "quote": "MIT has yet to receive the official closure of the matter by ORI.",
+        "relevance": "What was still open at the time"
+      },
+      {
+        "url": "https://www.statnews.com/2023/06/14/ram-sasisekharan-mit-vindicated-fraud-investigation/",
+        "title": "Muzzled for years, vindicated MIT professor says fraud investigation into his lab did lasting damage",
+        "publisher": "STAT",
+        "kind": "news",
+        "published_at": "2023-06-14",
+        "retrieved_at": "2026-12-28",
+        "quote": "publicly accused his lab of falsifying research",
+        "relevance": "How an independent outlet described the claim"
+      },
+      {
+        "url": "https://www.the-scientist.com/mit-researcher-allegedly-copied-other-groups-drug-designs-65948",
+        "title": "MIT Researcher Allegedly Copied Other Groups’ Drug Designs",
+        "publisher": "The Scientist",
+        "kind": "news",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "inaccurate and slanderous",
+        "relevance": "The reply"
+      }
+    ],
+    "open_questions": [
+      "MIT's letter does not explain its reasoning or address the sequence comparison, and its report is confidential.",
+      "Has the US Office of Research Integrity closed the matter?"
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z",
+    "status_limits": "The reasoning. MIT's letter does not explain how it reached its conclusion or address the sequence comparison, its report is confidential, and the claimants stand by their allegations."
+  },
+  {
+    "slug": "zhang-2018-nature-quantized-majorana",
+    "title": "Quantized Majorana conductance (Nature, 2018): claim that contradicting data was left out",
+    "scope": "paper",
+    "paper": {
+      "title": "Quantized Majorana conductance",
+      "authors": [
+        "Hao Zhang",
+        "Liu",
+        "Gazibegovic",
+        "Leo Kouwenhoven"
+      ],
+      "journal": "Nature",
+      "publisher": "Springer Nature",
+      "year": 2018,
+      "doi": "10.1038/nature26142",
+      "url": "https://doi.org/10.1038/nature26142"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Delft University of Technology"
+    ],
+    "field": "condensed matter physics",
+    "claim": "The authors left out data that contradicted the result, and the published figures did not match the raw measurements.",
+    "claim_quote": "they skipped some data that contradicts directly what was in the paper",
+    "claimed_by": "Physicists Sergey Frolov and Vincent Mourik",
+    "claimed_at": "2021-02",
+    "claim_url": "https://retractionwatch.com/2021/03/08/authors-retract-nature-majorana-paper-apologize-for-insufficient-scientific-rigour",
+    "method": "comparison of the raw measurements with the published figures",
+    "ai_assisted": false,
+    "evidence_offered": "Their own analysis of extra data supplied by the authors.",
+    "status": "disproven",
+    "status_basis": "External experts engaged by the university's integrity committee found no evidence of fabrication and no evidence of intent. In June 2022 the university ruled that scientific integrity had not been violated, while finding two authors negligent.",
+    "status_basis_quote": "found no evidence of fabrication: all data in the publication seem to be genuine results of measurements",
+    "status_basis_source": "https://qutech.nl/research-engineering/qubit-research/retracted-majorana-papers/",
+    "status_changed_at": "2021-03-08",
+    "paper_status": "retracted",
+    "response": "The authors retracted the paper and apologised.",
+    "response_quote": "insufficient scientific rigour",
+    "response_source": "https://retractionwatch.com/2021/03/08/authors-retract-nature-majorana-paper-apologize-for-insufficient-scientific-rigour",
+    "summary": "Two physicists found that the figures in this paper did not match the raw data, and said contradicting data had been left out. That part was upheld: external experts said the authors selected data that supported the effect they were looking for and omitted data that could have raised questions. The same experts found no evidence of fabrication and no evidence that the omission was intentional. The authors retracted the paper in March 2021. In June 2022 Delft University of Technology ruled that Hao Zhang and Leo Kouwenhoven had been partly negligent and partly culpably negligent, but that there was no violation of scientific integrity.",
+    "timeline": [
+      {
+        "at": "2020-04",
+        "event": "Nature posts an expression of concern; the university starts an investigation",
+        "source": "https://qutech.nl/research-engineering/qubit-research/retracted-majorana-papers/"
+      },
+      {
+        "at": "2021-03-08",
+        "event": "The expert report is released and the paper is retracted",
+        "source": "https://qutech.nl/research-engineering/qubit-research/retracted-majorana-papers/"
+      },
+      {
+        "at": "2022-06-08",
+        "event": "The university announces its judgment",
+        "source": "https://qutech.nl/research-engineering/qubit-research/retracted-majorana-papers/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://qutech.nl/research-engineering/qubit-research/retracted-majorana-papers/",
+        "title": "Timeline retracted Majorana papers",
+        "publisher": "QuTech, Delft University of Technology",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "the authors selected data that supported the phenomenon they were looking for, while omitting data that could have raised questions about the conclusions presented. They found no evidence that this may have been intentional.",
+        "relevance": "What the experts upheld"
+      },
+      {
+        "url": "https://qutech.nl/research-engineering/qubit-research/retracted-majorana-papers/",
+        "title": "Timeline retracted Majorana papers",
+        "publisher": "QuTech, Delft University of Technology",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "were partly negligent and partly culpably negligent. There was no violation of scientific integrity.",
+        "relevance": "The university's judgment of 8 June 2022"
+      },
+      {
+        "url": "https://retractionwatch.com/2021/03/08/authors-retract-nature-majorana-paper-apologize-for-insufficient-scientific-rigour",
+        "title": "Authors retract Nature Majorana paper, apologize for “insufficient scientific rigour”",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2021-03-08",
+        "retrieved_at": "2026-12-28",
+        "quote": "several inconsistencies were pointed out by Sergey Frolov and Vincent Mourik between the raw measurement data that was made available to them and the figures that were published in the paper",
+        "relevance": "Quotes the retraction notice"
+      },
+      {
+        "url": "https://retractionwatch.com/2021/03/08/authors-retract-nature-majorana-paper-apologize-for-insufficient-scientific-rigour",
+        "title": "Authors retract Nature Majorana paper, apologize for “insufficient scientific rigour”",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2021-03-08",
+        "retrieved_at": "2026-12-28",
+        "quote": "The retraction note published today in Nature misrepresents the sequence of events.",
+        "relevance": "The claimants' reply to the notice"
+      }
+    ],
+    "open_questions": [
+      "The claimants spoke of omitted data and did not, in the sources we read, use the word fabrication. The experts tested for it. Leaving out data without saying so can count as falsification under some codes; the university did not find that here.",
+      "We read the experts' and the university's words on QuTech's own timeline page, not in the reports it links."
+    ],
+    "reviewed_at": "2026-12-28T15:20:04Z",
+    "status_limits": "The omission of data, which was upheld. The experts said the authors selected data that supported the effect and left out data that could have raised questions. The paper was retracted, and the university found two authors negligent."
+  }
+]

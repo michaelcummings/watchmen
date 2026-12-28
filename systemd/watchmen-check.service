@@ -1,0 +1,17 @@
+# Watchmen: one pass over every site, then rebuild the static site from what it saw
+# and upload it to the public host.
+# Logs: journalctl --user -u watchmen-check
+[Unit]
+Description=Watchmen: daily check that research sites are online
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/.t3/projects/watchmen
+ExecStart=%h/.local/share/mise/shims/node bin/watchmen check --scheduled
+# Rebuild ./site and upload it, so the public copy never shows yesterday's check. If a
+# page would leak something private, or the upload fails, the unit fails and the public
+# site keeps the last good copy. The API token is read from
+# ~/.config/watchmen/cloudflare.env, which is not in the repo.
+ExecStartPost=%h/.local/share/mise/shims/node bin/watchmen publish
+TimeoutStartSec=45min
+Nice=10

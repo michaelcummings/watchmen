@@ -1,0 +1,16 @@
+# Watchmen live preview, read-only. It listens on localhost unless
+# ~/.config/watchmen/web.env sets WATCHMEN_HOST (kept out of the repo so no private
+# address is published). Logs: journalctl --user -u watchmen-web
+[Unit]
+Description=Watchmen live preview (port 8790)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/.t3/projects/watchmen
+EnvironmentFile=-%h/.config/watchmen/web.env
+ExecStart=%h/.local/share/mise/shims/node bin/watchmen serve --port 8790
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=default.target

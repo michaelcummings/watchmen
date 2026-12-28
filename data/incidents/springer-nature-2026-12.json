@@ -1,0 +1,710 @@
+{
+  "slug": "springer-nature-2026-12",
+  "title": "Springer Nature platforms offline since 24 December 2026; company cites a cybersecurity incident",
+  "operator": "Springer Nature",
+  "hosts": [
+    "www.nature.com",
+    "link.springer.com",
+    "www.springer.com",
+    "www.springernature.com",
+    "group.springernature.com",
+    "www.biomedcentral.com",
+    "bmcmedicine.biomedcentral.com",
+    "www.springeropen.com",
+    "www.palgrave.com",
+    "www.apress.com",
+    "www.macmillaneducation.com",
+    "www.springermedizin.de",
+    "www.springerprofessional.de",
+    "submission.nature.com",
+    "submission.springernature.com",
+    "mts-nature.nature.com",
+    "idp.nature.com",
+    "dev.springernature.com",
+    "api.springernature.com",
+    "beta.springernature.com",
+    "experiments.springernature.com",
+    "media.springernature.com",
+    "static-content.springer.com"
+  ],
+  "unaffected_hosts": [
+    "www.scientificamerican.com",
+    "www.researchsquare.com",
+    "www.protocols.io",
+    "support.springernature.com",
+    "support.nature.com",
+    "communities.springernature.com",
+    "authorservices.springernature.com",
+    "blogs.nature.com",
+    "www.metzlerverlag.de",
+    "www.editorialmanager.com"
+  ],
+  "status": "ongoing",
+  "started_at": "2026-12-24T11:05:00Z",
+  "ended_at": null,
+  "stated_reason": "Springer Nature says it uncovered evidence of a cybersecurity incident on 24 December and itself shut down multiple systems and platforms to protect data while it and external specialists investigate.",
+  "stated_reason_quote": "Springer Nature uncovered evidence of a cybersecurity incident on December 24th. The Company takes its role as guardian of the scientific record very seriously and took immediate action to protect data by proactively shutting down multiple systems and platforms.",
+  "stated_reason_source": "https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM",
+  "reason_basis": "official",
+  "summary": "Springer Nature's main platforms, including nature.com, SpringerLink, BMC and the Snapp submission system, were still returning HTTP 503 when we checked at 12:41 UTC on 28 December 2026. An outside monitor logged its first failed check of the Springer site at 11:05 UTC on 24 December. The company first gave a reason on LinkedIn at 15:42 UTC on 25 December, saying it was investigating a cybersecurity incident and had \"proactively suspended some systems\". In a press release on 27 December it said it had uncovered evidence of the incident on 24 December and shut down multiple systems itself, and that it expects phased restoration \"starting in the coming week\"; we found no later company statement by 13:00 UTC on 28 December. It says there is no evidence that research records (27 December) or customer data (25 December) have been impacted. The statements we read do not say what kind of incident it was, name an attacker or mention ransomware.",
+  "timeline": [
+    {
+      "at": "2026-12-10",
+      "event": "Blacklight Science publishes a list of 500 papers whose reported data match random-number-generator output. (Context for the alternative claims; no source we found ties it to the outage.)",
+      "source": "https://blacklight.science/posts/papers-report-rng-data/"
+    },
+    {
+      "at": "2026-12-12",
+      "event": "David Baker apologises to readers and the journal over data abnormalities in a paper Blacklight flagged. (Context.)",
+      "source": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
+    },
+    {
+      "at": "2026-12-17",
+      "event": "Nature's news team reports that Springer Nature, PLOS, Frontiers and Taylor & Francis are beginning to investigate flagged papers in their titles. (Context.)",
+      "source": "https://web.archive.org/web/20261219220255/https://www.nature.com/articles/d41586-026-04116-6"
+    },
+    {
+      "at": "2026-12-24T00:32:16Z",
+      "event": "Last Wayback Machine capture we found of the nature.com home page loading normally (HTTP 200).",
+      "source": "https://web.archive.org/web/20261224003216/https://www.nature.com/"
+    },
+    {
+      "at": "2026-12-24",
+      "event": "Date on which Springer Nature says it uncovered evidence of a cybersecurity incident and shut systems down. No time of day given.",
+      "source": "https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM"
+    },
+    {
+      "at": "2026-12-24T11:05:00Z",
+      "event": "Uptime monitor Notifier logs its first failed check of the Springer site.",
+      "source": "https://notifier.so/status-radar/status/springer/"
+    },
+    {
+      "at": "2026-12-25T15:42:29Z",
+      "event": "First company statement we found, on LinkedIn: a cybersecurity incident is being investigated and some systems have been proactively suspended.",
+      "source": "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ"
+    },
+    {
+      "at": "2026-12-26",
+      "event": "Chief Publishing Officer Harsh Jegadeesan emails users, saying access to many systems, including SNAPP and Springer Nature Link, is temporarily suspended as a precaution.",
+      "source": "https://www.yahoo.com/news/science/articles/large-research-publisher-offline-due-191328566.html"
+    },
+    {
+      "at": "2026-12-27T20:20:03Z",
+      "event": "Press release via EQS News (21:20 CET): multiple systems were shut down by the company, and phased restoration is anticipated to start in the coming week.",
+      "source": "https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM"
+    },
+    {
+      "at": "2026-12-27T20:25:05Z",
+      "event": "The same update, in shorter form, is posted on X and Bluesky.",
+      "source": "https://x.com/SpringerNature/status/2137283649468846143"
+    },
+    {
+      "at": "2026-12-27T20:25:05Z",
+      "event": "The 27 December update is also posted on LinkedIn, where it says systems were shut down \"to protect data and research information\".",
+      "source": "https://www.linkedin.com/posts/springernature_springer-nature-is-continuing-to-investigate-activity-7543049339552571392-hXgT"
+    },
+    {
+      "at": "2026-12-28T02:05:37Z",
+      "event": "Our check: the main platforms return HTTP 503 and the Springer Nature API and Nature manuscript-tracking hosts return 502. No restoration seen.",
+      "source": "https://www.nature.com/"
+    },
+    {
+      "at": "2026-12-28T06:00:00Z",
+      "event": "ZeroHedge publishes an article setting the timing of the nature.com and Harvard Dataverse outages beside AI fraud audits. It states no cause.",
+      "source": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud"
+    },
+    {
+      "at": "2026-12-28T08:27:15Z",
+      "event": "First trading day since the press release. Reuters reports the share 2.2% lower in early Frankfurt trading; dpa-AFX, half an hour later, reports it about 1% higher.",
+      "source": "https://www.onvista.de/news/2026/12-28-springer-nature-aktie-nach-cyber-vorfall-schwaecher-0-20-26597486"
+    },
+    {
+      "at": "2026-12-28T12:41:42Z",
+      "event": "Our check: nature.com, SpringerLink, the group site, the Snapp submission host, springermedizin.de, springerprofessional.de, macmillaneducation.com and palgrave.com return HTTP 503, and the Springer Nature API returns 502. No restoration seen.",
+      "source": "https://www.nature.com/"
+    },
+    {
+      "at": "2026-12-28T12:51:53Z",
+      "event": "Quote data on onvista shows the share at 24.95 EUR on Xetra against a previous close of 25.00 EUR (down 0.2%).",
+      "source": "https://www.onvista.de/aktien/Springer-Nature-Aktie-DE000SPG1003"
+    },
+    {
+      "at": "2026-12-28T13:00:00Z",
+      "event": "No company statement later than 27 December found on its LinkedIn page, its Bluesky account, Webdisclosure or EQS News, and no ad hoc stock-exchange disclosure.",
+      "source": "https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM",
+      "title": "Notice of Cybersecurity Incident at Springer Nature (EQS-News)",
+      "publisher": "Springer Nature AG & Co. KGaA, via EQS News / Webdisclosure",
+      "kind": "official",
+      "published_at": "2026-12-27T20:20:03Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Springer Nature uncovered evidence of a cybersecurity incident on December 24th. The Company takes its role as guardian of the scientific record very seriously and took immediate action to protect data by proactively shutting down multiple systems and platforms.",
+      "relevance": "Fullest official statement: stated reason, company-initiated shutdown, phased restoration, no evidence research records were impacted. Labelled a press release / Corporate News, not an ad hoc disclosure. Read on a syndication site because the company site is down."
+    },
+    {
+      "url": "https://onvista.de/news/2026/12-27-eqs-news-mitteilung-ueber-einen-cybersicherheitsvorfall-bei-springer-nature-0-37-26597313",
+      "title": "EQS-News: Mitteilung über einen Cybersicherheitsvorfall bei Springer Nature",
+      "publisher": "Springer Nature AG & Co. KGaA, via EQS News / onvista",
+      "kind": "official",
+      "published_at": "2026-12-27T20:20:03Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Vorsorglich wurden mehrere Systeme und Plattformen heruntergefahren. [...] Es gibt keine Hinweise darauf, dass Forschungsdaten beeinträchtigt wurden.",
+      "relevance": "German version. Where the English says \"research records\", it says \"Forschungsdaten\" (research data)."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ",
+      "title": "LinkedIn post on the cybersecurity incident",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-25T15:42:29Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Springer Nature is currently investigating a cybersecurity incident. [...] The team has proactively suspended some systems for security reasons while they investigate. There is currently no evidence that customer data has been impacted.",
+      "relevance": "First company statement we found, and the only one with the customer-data assurance."
+    },
+    {
+      "url": "https://x.com/SpringerNature/status/2137283649468846143",
+      "title": "Post by @SpringerNature",
+      "publisher": "Springer Nature on X",
+      "kind": "official",
+      "published_at": "2026-12-27T20:25:05Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Springer Nature continues to investigate the cybersecurity incident uncovered on Dec 24th. Systems and platforms remain offline as a precaution, with phased access restoration anticipated to begin in the coming week. There is no evidence that research records have been impacted.",
+      "relevance": "Company update; read through the fxtwitter JSON mirror."
+    },
+    {
+      "url": "https://bsky.app/profile/springernature.com/post/3n5ohh6iroh2r",
+      "title": "Post by springernature.com",
+      "publisher": "Springer Nature on Bluesky",
+      "kind": "official",
+      "published_at": "2026-12-27T20:25:05Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Systems and platforms remain offline as a precaution, with phased access restoration anticipated to begin in the coming week.",
+      "relevance": "Same text on a second company account with a domain-verified handle."
+    },
+    {
+      "url": "https://www.yahoo.com/news/science/articles/large-research-publisher-offline-due-191328566.html",
+      "title": "Large Research Publisher Offline Due To Cybersecurity Incident",
+      "publisher": "Forbes, via Yahoo",
+      "kind": "news",
+      "published_at": "2026-12-26T19:13:28Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "As a precaution, we have taken the necessary step of temporarily suspending access to many of our systems whilst the cyber security team works to restore them safely.",
+      "relevance": "Quotes the Jegadeesan email (the quote here) and reports no evidence of a financial demand. Updated after publication with the 27 December release."
+    },
+    {
+      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+      "title": "Nature's website is down as publisher probes a cybersecurity incident",
+      "publisher": "The Next Web",
+      "kind": "news",
+      "published_at": "2026-12-26T17:58:27Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "The statement does not say what happened, or whether anyone broke in. It names no attacker and does not mention ransomware.",
+      "relevance": "Independent tests of four sites; dates the email to Saturday 26 December; notes what the first statement leaves out."
+    },
+    {
+      "url": "https://heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html",
+      "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+      "publisher": "heise online",
+      "kind": "news",
+      "published_at": "2026-12-27T17:15:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Das ist allerdings nur der erste protokollierte Ausfall – wann der eigentliche Vorfall begann oder wann der Verlag ihn bemerkte, geht daraus nicht hervor.",
+      "relevance": "Scope and timing; cautions that the 11:05 UTC monitor reading is only the first logged failure."
+    },
+    {
+      "url": "https://onvista.de/news/2026/12-27-springer-nature-faehrt-systeme-nach-moeglichem-cyberangriff-herunter-0-10-26597320",
+      "title": "Springer Nature fährt Systeme nach möglichem Cyberangriff herunter",
+      "publisher": "dpa-AFX, via onvista",
+      "kind": "news",
+      "published_at": "2026-12-27T21:20:13Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Der Wissenschaftsverlag Springer Nature hat nach einem möglichen Cyberangriff mehrere Systeme und Plattformen heruntergefahren.",
+      "relevance": "News agency report of the release. \"Possible cyberattack\" is the agency's wording; the company says \"cybersecurity incident\"."
+    },
+    {
+      "url": "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026",
+      "title": "Springer Nature investigates cybersecurity incident as Nature and its other journals go offline",
+      "publisher": "CASRAI",
+      "kind": "news",
+      "published_at": "2026-12-26T06:54:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "The statement does not name the systems, describe the incident or say who was behind it.",
+      "relevance": "Independent host tests, Snapp scope (more than 1,000 journals), monitor log and library notices."
+    },
+    {
+      "url": "https://casrai.org/news/springer-nature-phased-restoration-research-records-2026",
+      "title": "Springer Nature expects phased return of journals from coming week",
+      "publisher": "CASRAI",
+      "kind": "news",
+      "published_at": "2026-12-27T21:21:46Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "The 27 December release does not repeat the line on customer data, and it does not withdraw it.",
+      "relevance": "Compares the two statements: customer data on 25 December, research records on 27 December."
+    },
+    {
+      "url": "https://notifier.so/status-radar/status/springer/",
+      "title": "Is Springer Down Right Now? Live Status & Outage History",
+      "publisher": "Notifier",
+      "kind": "status-page",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Dec 24, 2026 11:05 Ongoing 3 days 15 h",
+      "relevance": "Third-party monitor polling every 5 minutes; basis for started_at. It is not a Springer Nature status page."
+    },
+    {
+      "url": "https://bsky.app/profile/bert-hubert.eupolicy.social.ap.brid.gy/post/3n5iap5mrpzl2",
+      "title": "Bluesky post by Bert Hubert (bridged from Mastodon)",
+      "publisher": "Bert Hubert",
+      "kind": "social",
+      "published_at": "2026-12-25T09:08:05Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Nature.com has been down for 24 hours now.",
+      "relevance": "A user account suggesting nature.com may have failed somewhat before 11:05 UTC on 24 December."
+    },
+    {
+      "url": "https://web.archive.org/web/20261224003216/https://www.nature.com/",
+      "title": "nature.com home page, captured 24 December 2026",
+      "publisher": "Internet Archive Wayback Machine",
+      "kind": "archive",
+      "published_at": "2026-12-24T00:32:16Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "",
+      "relevance": "Last normal home-page capture we found; the next one listed, 25 December 19:36 UTC, is a 503."
+    },
+    {
+      "url": "https://www.nature.com/",
+      "title": "Direct HTTP checks of Springer Nature hosts",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": "2026-12-28T02:05:37Z",
+      "retrieved_at": "2026-12-28T02:05:37Z",
+      "quote": "This Springer Nature service is currently unavailable. This could be due to abnormal network traffic or problems with our systems. We are working to resolve the issue. Error details: 503 Backend is unhealthy",
+      "relevance": "We requested about 35 hosts at 02:05 UTC and rechecked a selection at 02:09 UTC. Basis for hosts and unaffected_hosts. www.cureus.com returned a bot challenge (403), so its state is unknown."
+    },
+    {
+      "url": "https://doi.org/10.1038/nature14539",
+      "title": "DOI 10.1038/nature14539",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": "2026-12-28T02:05:37Z",
+      "retrieved_at": "2026-12-28T02:05:37Z",
+      "quote": "",
+      "relevance": "The DOI redirects correctly to nature.com, which returns 503."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893642/",
+      "title": "A framework for assessing distributive justice and fairness in energy systems (Nature Communications, 20 December 2026)",
+      "publisher": "PubMed Central",
+      "kind": "archive",
+      "published_at": "2026-12-20",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Nat Commun. 2026 Dec 20;17:12553. doi: 10.1038/s41467-026-80113-7",
+      "relevance": "Opened normally (200) while the same DOI ended at a 503. Europe PMC also served its full-text XML."
+    },
+    {
+      "url": "https://web.archive.org/web/20261206113315/https://www.nature.com/articles/nature14539",
+      "title": "Deep learning | Nature, archived 6 December 2026",
+      "publisher": "Internet Archive Wayback Machine",
+      "kind": "archive",
+      "published_at": "2026-12-06T11:33:15Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "",
+      "relevance": "Archived nature.com article page loads (200) while the live page returns 503."
+    },
+    {
+      "url": "https://news.sulat.com/2026/12/28/springer-nature-outage/",
+      "title": "Nature and Springer Nature journals offline: what still works",
+      "publisher": "Sulat",
+      "kind": "news",
+      "published_at": "2026-12-27T13:17:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "I checked 400 of its 2025 papers. I could open 182 somewhere else, and found no other copy of 203.",
+      "relevance": "Small sample test of how much content is readable elsewhere."
+    },
+    {
+      "url": "https://cypro.co.uk/insights/cyber-bulletins/springer-nature-cyber-incident-disrupts-services/",
+      "title": "Springer Nature Cyber Incident Disrupts Services",
+      "publisher": "CyPro",
+      "kind": "news",
+      "published_at": "2026-12-26T20:59:35Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "No ransomware group, criminal operation or other threat actor has claimed responsibility in a way that has been publicly verified.",
+      "relevance": "Security firm bulletin: no verified claim of responsibility as of 26 December."
+    },
+    {
+      "url": "https://www.archynewsy.com/springer-nature-suspended-nature-springer-link-biomed-central-snapp/",
+      "title": "Springer Nature Suspended Nature, Springer Link, BioMed Central and Snapp on Thursday",
+      "publisher": "Archynewsy",
+      "kind": "news",
+      "published_at": "2026-12-27T17:55:22Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "No ransomware group has claimed responsibility on ransomware.live, RansomLook or Ransomfeed, dpo partage said.",
+      "relevance": "Second-hand report that leak-site trackers show no claim. Our own ransomware.live search for \"springer\" returned no Springer Nature entry."
+    },
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "title": "Hundreds of papers report randomly generated numbers as data",
+      "publisher": "Blacklight Science",
+      "kind": "claim",
+      "published_at": "2026-12-10",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "In 500 published scientific papers, numbers presented as measured data match the outputs of random number generators.",
+      "relevance": "The AI-assisted audit that preceded the outage by two weeks."
+    },
+    {
+      "url": "https://web.archive.org/web/20261219220255/https://www.nature.com/articles/d41586-026-04116-6",
+      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "publisher": "Nature news team, via Wayback Machine",
+      "kind": "news",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "The presence of generated data in a paper or its supplementary material does not necessarily indicate misconduct by authors, the researchers behind the analyses emphasize.",
+      "relevance": "Springer Nature titles among those flagged; publishers beginning to investigate. Nature is published by Springer Nature; the article says its news team is editorially independent."
+    },
+    {
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "title": "Statement on Blacklight findings",
+      "publisher": "Institute for Protein Design, University of Washington",
+      "kind": "news",
+      "published_at": "2026-12-12T22:40:50Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "I am very concerned about the data abnormalities found in one of our papers [...] I apologize to the readers of our article and to the journal, and thank Blacklight for identifying these problems.",
+      "relevance": "Author confirmation of a problem in a flagged Nature paper."
+    },
+    {
+      "url": "https://news.sulat.com/2026/12/27/ai-science-paper-audits/",
+      "title": "AI is flagging science papers by the thousand",
+      "publisher": "Sulat",
+      "kind": "news",
+      "published_at": "2026-12-27T08:42:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "AI checkers have flagged more than 14,500 published science papers in the past 30 days, according to Science Audit, a site that tracks them.",
+      "relevance": "Audits were still producing flags when the outage began; reports 1,848 flagged Nature Communications papers and that flags are not proof of fraud."
+    },
+    {
+      "url": "https://x.com/Cernovich/status/2137350149227925830",
+      "title": "Post by @Cernovich",
+      "publisher": "Cernovich on X",
+      "kind": "claim",
+      "published_at": "2026-12-28T00:49:20Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Nature went offline after fraud was being discovered in its papers. This is their cover story.",
+      "relevance": "Alternative claim."
+    },
+    {
+      "url": "https://bsky.app/profile/mushtaqbilalphd.bsky.social/post/3n5nxallann25",
+      "title": "Post by mushtaqbilalphd.bsky.social",
+      "publisher": "Mushtaq Bilal on Bluesky",
+      "kind": "claim",
+      "published_at": "2026-12-27T15:35:04Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Springer Nature's website is down. Looks like they are busy deleting fradulent papers.",
+      "relevance": "Alternative claim, earlier than the Cernovich post."
+    },
+    {
+      "url": "https://x.com/dougdevine/status/2137291993436823743",
+      "title": "Reply by @dougdevine",
+      "publisher": "dougdevine on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T20:58:14Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "\"Cybersecurity incident,\" eh? No one is buying it.",
+      "relevance": "Most-liked reply we saw under the company post (about 1,130 likes)."
+    },
+    {
+      "url": "https://x.com/jimdrix8/status/2137324024221032899",
+      "title": "Reply by @jimdrix8",
+      "publisher": "jimdrix8 on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T23:05:31Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "There was no incident. You are trying to scrub the publications. You’re not fooling anyone.",
+      "relevance": "Explicit version of the \"no incident\" claim."
+    },
+    {
+      "url": "https://inshorts.com/en/news/harvard-takes-down-site-after-ai-exposes-fake-data-in-nobel-winner-s-research-1798384543278",
+      "title": "Harvard takes down site after AI exposes fake data in Nobel winner's research",
+      "publisher": "Inshorts",
+      "kind": "news",
+      "published_at": "2026-12-27T15:15:43Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "X users raised suspicions over the timing as this comes days after AI uncovered fake data in thousands of research journals",
+      "relevance": "Shows the timing argument was already circulating on 27 December."
+    },
+    {
+      "url": "https://bsky.app/profile/rickywilhelmson.bsky.social/post/3n5j3dbvqqc2o",
+      "title": "Post by rickywilhelmson.bsky.social",
+      "publisher": "Bluesky",
+      "kind": "claim",
+      "published_at": "2026-12-25T17:04:51Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "I am just guessing but maybe someone is retaliating for the 'global enforcement action' that took down annas-archive some days ago.",
+      "relevance": "Alternative speculation about motive, labelled a guess by its author."
+    },
+    {
+      "url": "https://ipscell.com/2026/12/weekly-reads-nature-outage-for-days-immortal-jellyfish-stem-cell-oversight-in-japan/",
+      "title": "Weekly reads: Nature outage for days, 'immortal' jellyfish, stem cell oversight in Japan",
+      "publisher": "The Niche",
+      "kind": "news",
+      "published_at": "2026-12-27T09:28:29Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Some have speculated it is related to AI-based hacking.",
+      "relevance": "Reports speculation without naming who made it."
+    },
+    {
+      "url": "https://www.the-geyser.com/http-503-at-springer-nature/",
+      "title": "HTTP: 503 at Springer Nature",
+      "publisher": "The Geyser (Kent Anderson)",
+      "kind": "news",
+      "published_at": "2026-12-25T15:58:51Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Whoever attacked Springer Nature’s servers, assuming that’s the cause, attacked scientific information.",
+      "relevance": "Notes more than a day of silence while social posts continued; treats an attack as an assumption."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/springernature_springer-nature-is-continuing-to-investigate-activity-7543049339552571392-hXgT",
+      "title": "LinkedIn post: Springer Nature is continuing to investigate the cybersecurity incident",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-27T20:25:05Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "We take our role as guardian of the scientific record very seriously which is why we took immediate action to protect data and research information by proactively shutting down multiple systems and platforms. It is anticipated that access will be restored in a phased approach in the coming week. For the time being, websites and publishing systems remain suspended. There is no evidence that research records have been impacted.",
+      "relevance": "A third company channel for the 27 December update, not a new statement. It adds 'and research information' to what the shutdown protects. Read without logging in. No Wayback capture found."
+    },
+    {
+      "url": "https://www.nature.com/",
+      "title": "Direct HTTP checks of Springer Nature hosts, 12:41 UTC",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": "2026-12-28T12:41:42Z",
+      "retrieved_at": "2026-12-28T12:41:42Z",
+      "quote": "This Springer Nature service is currently unavailable. This could be due to abnormal network traffic or problems with our systems. We are working to resolve the issue. Error details: 503 Backend is unhealthy",
+      "relevance": "The error page is unchanged from the 02:05 UTC check. Eight hosts returned 503 and api.springernature.com returned 502; www.scientificamerican.com returned 200. The scheduled check at 12:08 UTC found the same."
+    },
+    {
+      "url": "https://www.onvista.de/news/2026/12-28-springer-nature-aktie-nach-cyber-vorfall-schwaecher-0-20-26597486",
+      "title": "Springer-Nature-Aktie nach Cyber-Vorfall schwächer",
+      "publisher": "Reuters, via onvista",
+      "kind": "news",
+      "published_at": "2026-12-28T08:27:15Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Im Frankfurter Frühhandel wurde das im SDax enthaltene Papier 2,2 Prozent schwächer notiert.",
+      "relevance": "Share price at the Frankfurt open. In English: in early Frankfurt trading the SDax-listed share was quoted 2.2 percent lower. Adds no new statement from the company."
+    },
+    {
+      "url": "https://www.onvista.de/news/2026/12-28-roundup-springer-nature-faehrt-systeme-nach-moeglichem-cyberangriff-herunter-0-10-26597504",
+      "title": "ROUNDUP: Springer Nature fährt Systeme nach möglichem Cyberangriff herunter",
+      "publisher": "dpa-AFX, via onvista",
+      "kind": "news",
+      "published_at": "2026-12-28T08:57:22Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Die Aktie des Verlags legte im frühen Montagshandel trotz des möglichen Cyberangriffs um rund ein Prozent zu.",
+      "relevance": "Conflicts with Reuters on the direction of the early move. In English: the publisher's share rose about one percent in early Monday trading despite the possible cyberattack. 'Possible cyberattack' is the agency's wording; the company says 'cybersecurity incident'."
+    },
+    {
+      "url": "https://www.onvista.de/news/2026/12-28-dax-steigt-trotz-us-angriff-auf-kuba-und-neuen-chip-kontrollen-41121301-19-26597489",
+      "title": "Dax steigt trotz US-Angriff auf Kuba und neuen Chip-Kontrollen",
+      "publisher": "onvista (with dpa-AFX material)",
+      "kind": "news",
+      "published_at": "2026-12-28T09:00:01Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Ebenfalls im Plus hielt sich der SDax-Wert Springer Nature mit einem Zuwachs von 0,4 Prozent.",
+      "relevance": "A third early-trading figure. In English: the SDax stock Springer Nature also stayed in positive territory, up 0.4 percent."
+    },
+    {
+      "url": "https://aktiencheck.de/artikel/springer-nature-aktie-cyberangriff-plattformen-offline",
+      "title": "Springer Nature Aktie: Nature offline, Anleger bleiben ruhig",
+      "publisher": "aktiencheck.de",
+      "kind": "news",
+      "published_at": "2026-12-28T08:12:56Z",
+      "retrieved_at": "2026-12-28T12:50:00Z",
+      "quote": "Bisher gelassen. Vor Handelsbeginn lag sie gut 1 Prozent im Minus, kurz nach 9 Uhr auf Tradegate mit 25,20 Euro 0,8 Prozent im Plus.",
+      "relevance": "In English: calm so far; a good 1 percent down before the open, and 0.8 percent up at 25.20 euros on Tradegate shortly after 9:00. It also notes that the 27 December release no longer mentions customer data. Read by the research pass at about 12:50 UTC; our two later requests got HTTP 429, so this quote was not re-read."
+    },
+    {
+      "url": "https://www.onvista.de/aktien/Springer-Nature-Aktie-DE000SPG1003",
+      "title": "Springer Nature share quote data",
+      "publisher": "onvista",
+      "kind": "observation",
+      "published_at": "2026-12-28T12:51:53Z",
+      "retrieved_at": "2026-12-28T13:31:45Z",
+      "quote": "\"nameExchange\":\"Xetra\" \"previousLast\":25 \"performancePct\":-0.2 \"last\":24.95 \"datetimeLast\":\"2026-12-28T12:51:53.860+00:00\"",
+      "relevance": "Fields from the quote data embedded in the page. By early afternoon in Frankfurt the share was within 0.2% of its previous close."
+    },
+    {
+      "url": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
+      "title": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
+      "publisher": "ZeroHedge (byline Tyler Durden)",
+      "kind": "claim",
+      "published_at": "2026-12-28T06:00:00Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "The timing of simultaneous outages at Harvard Dataverse and Nature.com, just as scrutiny of academic research intensifies on X, has certaintly raised eyebrows.",
+      "relevance": "A large outlet carrying the timing argument. It does not give Springer Nature's stated reason. Archived at https://web.archive.org/web/20261228072210/https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud"
+    },
+    {
+      "url": "https://x.com/MushtaqBilalPhD/status/2137210660740350282",
+      "title": "Post by @MushtaqBilalPhD",
+      "publisher": "Mushtaq Bilal on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T15:35:03Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Nature has taken down their website. And Harvard's repository is also down. Looks like they are deleting fradulent papers.",
+      "relevance": "The X version of the Bluesky post already in this record, with far more reach: about 311,000 views, 783 reposts and 2,638 likes at 13:20 UTC on 28 December (read through the fxtwitter mirror)."
+    },
+    {
+      "url": "https://x.com/HansMahncke/status/2137324883931803779",
+      "title": "Quote-post of @SpringerNature by @HansMahncke",
+      "publisher": "Hans Mahncke on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T23:08:56Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "What a gigantic coincidence. Just as AI is exposing so many of their supposedly academic papers as outright frauds, Springer Nature reports a “cybersecurity incident” and takes all their papers offline.",
+      "relevance": "New claim post. Read through the fxtwitter mirror."
+    },
+    {
+      "url": "https://x.com/liz_churchill10/status/2137362543400059265",
+      "title": "Quote-post of @SpringerNature by @liz_churchill10",
+      "publisher": "liz_churchill10 on X",
+      "kind": "claim",
+      "published_at": "2026-12-28T01:38:35Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "This is what a cover-up looks like. This happened because their fraudulent research was busted by AI.",
+      "relevance": "New claim post. Read through the fxtwitter mirror."
+    },
+    {
+      "url": "https://x.com/rand_longevity/status/2137293252885926121",
+      "title": "Quote-post of @SpringerNature by @rand_longevity",
+      "publisher": "rand_longevity on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T21:03:15Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "\"we took down our papers as soon as we knew they were being audited\"",
+      "relevance": "A mock paraphrase of the company's post, in quotation marks in the original. Read through the fxtwitter mirror."
+    },
+    {
+      "url": "https://x.com/TheCoinCollect8/status/2137319874787438861",
+      "title": "Reply to @SpringerNature by @TheCoinCollect8",
+      "publisher": "TheCoinCollect8 on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T22:49:02Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "I’m an AI researcher at one of the big 3 labs. We’ve collected all of your papers for training data. We have them all - every single one.",
+      "relevance": "An anonymous account says copies of all the papers exist outside the publisher. Neither the claim nor the author's job is verified. Read through the fxtwitter mirror."
+    },
+    {
+      "url": "https://mediagazer.com/261228/p1",
+      "title": "Mediagazer, 28 December 2026",
+      "publisher": "Mediagazer",
+      "kind": "news",
+      "published_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T13:36:00Z",
+      "quote": "Springer Nature",
+      "relevance": "Used only to show pickup: the page's coverage of the Springer Nature statement links the X posts by @HansMahncke, @liz_churchill10, @rand_longevity, @TheCoinCollect8, @dougdevine and @Cernovich. We checked that those names appear on the page; no sentence from it is relied on."
+    },
+    {
+      "url": "https://sachsuno.com/harvard-dataverse-springer-nature-outage-x-cover-up-claims-ai-fraud/",
+      "title": "X Says Harvard Took Its Journals Offline to Hide AI-Found Fraud — but the Outage Is a Data Repository, and Harvard Has Not Said Why It Is Down",
+      "publisher": "SachSuno",
+      "kind": "news",
+      "published_at": "2026-12-28T01:11:34Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Harvard has not explained why a repository used worldwide is set to be down for at least about two weeks.",
+      "relevance": "Catalogues the X posts that tie the Harvard and Springer Nature outages to fraud, and sets them beside what each operator has said."
+    },
+    {
+      "url": "https://www.ransomware.live/",
+      "title": "Ransomware.live victim search",
+      "publisher": "Ransomware.live",
+      "kind": "observation",
+      "published_at": "",
+      "retrieved_at": "2026-12-28T12:55:00Z",
+      "quote": "",
+      "relevance": "The research pass searched this tracker for 'springer' at about 12:55 UTC and found no Springer Nature entry. An absence, so there is nothing to quote; we did not visit any leak site."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Nature went offline after fraud was being discovered in its papers, and the cybersecurity incident is a \"cover story\".",
+      "made_by": "@Cernovich on X",
+      "url": "https://x.com/Cernovich/status/2137350149227925830",
+      "made_at": "2026-12-28T00:49:20Z",
+      "evidence_offered": "None given; the post quotes the Springer Nature statement.",
+      "corroboration": "The order of events is documented: AI audits flagged papers in Springer Nature journals from 10 December (https://blacklight.science/posts/papers-report-rng-data/), and Nature's news team reported on 17 December that the publisher was beginning to investigate them (https://web.archive.org/web/20261219220255/https://www.nature.com/articles/d41586-026-04116-6); the sites went down on 24 December. The post does not say which findings it means. Flags are not proof of fraud, according to the auditors as reported by Nature. We found no source showing that the audits caused the shutdown. The cybersecurity explanation rests on the company's own statements; we found no independent technical confirmation of it either.",
+      "reach": "About 78,000 views, 710 reposts and 5,900 likes at 13:20 UTC on 28 December (fxtwitter mirror); linked from Mediagazer. A separate, earlier post by the same account about Harvard (https://x.com/Cernovich/status/2137064047615131801, about 2.6 million views) does not name Springer Nature and is recorded under the Harvard Dataverse outage."
+    },
+    {
+      "claim": "Springer Nature is using the downtime to delete or scrub fraudulent papers.",
+      "made_by": "Mushtaq Bilal on Bluesky (\"Looks like they are busy deleting fradulent papers\"); similar replies on X, e.g. @jimdrix8",
+      "url": "https://bsky.app/profile/mushtaqbilalphd.bsky.social/post/3n5nxallann25",
+      "made_at": "2026-12-27T15:35:04Z",
+      "evidence_offered": "For the deletion claim, none given beyond the timing. The same thread lists data anomalies in individual papers and links to audit.science.",
+      "corroboration": "None found. Deletion cannot be checked on the live sites while they are down. Independent copies exist outside the publisher's control for some papers (https://pmc.ncbi.nlm.nih.gov/articles/PMC13893642/, https://web.archive.org/web/20261206113315/https://www.nature.com/articles/nature14539), so removals could be tested against them after restoration. The company says there is no evidence that research records have been impacted (https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM). As of 13:00 UTC on 28 December no service has been restored, so there is nothing yet to compare against archived copies, and we found no published comparison.",
+      "reach": "The same text went out on X one second earlier (https://x.com/MushtaqBilalPhD/status/2137210660740350282) and had about 311,000 views, 783 reposts and 2,638 likes at 13:20 UTC on 28 December. The Bluesky post had 1 like and no reposts."
+    },
+    {
+      "claim": "The \"cybersecurity incident\" explanation is not believable.",
+      "made_by": "@dougdevine and other repliers to @SpringerNature on X",
+      "url": "https://x.com/dougdevine/status/2137291993436823743",
+      "made_at": "2026-12-27T20:58:14Z",
+      "evidence_offered": "None given.",
+      "corroboration": "None found for or against from an independent technical source. The company has repeated the explanation on LinkedIn (https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ), by email to users (https://www.yahoo.com/news/science/articles/large-research-publisher-offline-due-191328566.html) and in a press release to investors and media (https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM).",
+      "reach": "About 20,900 views and 2,100 likes at about 12:50 UTC on 28 December; linked from Mediagazer. The company post it replies to had about 420,000 views."
+    },
+    {
+      "claim": "The outage may be retaliation for enforcement action against Anna's Archive.",
+      "made_by": "rickywilhelmson.bsky.social",
+      "url": "https://bsky.app/profile/rickywilhelmson.bsky.social/post/3n5j3dbvqqc2o",
+      "made_at": "2026-12-25T17:04:51Z",
+      "evidence_offered": "None given; the author says \"I am just guessing\".",
+      "corroboration": "None found. No verified claim of responsibility had been reported as of 26 December (https://cypro.co.uk/insights/cyber-bulletins/springer-nature-cyber-incident-disrupts-services/). Still no claim of responsibility on 28 December: a search of the tracker Ransomware.live for 'springer' at about 12:55 UTC showed no Springer Nature entry (https://www.ransomware.live/), and none of the coverage we read reports one."
+    },
+    {
+      "claim": "The outage is related to AI-based hacking.",
+      "made_by": "Unnamed people, as reported by The Niche",
+      "url": "https://ipscell.com/2026/12/weekly-reads-nature-outage-for-days-immortal-jellyfish-stem-cell-oversight-in-japan/",
+      "made_at": "2026-12-27T09:28:29Z",
+      "evidence_offered": "None given.",
+      "corroboration": "None found. The company has not described how the incident happened."
+    },
+    {
+      "claim": "The 'cybersecurity incident' is a cover-up: Springer Nature took its papers offline because AI audits were exposing fraudulent research.",
+      "made_by": "Hans Mahncke (@HansMahncke, 'What a gigantic coincidence'); @liz_churchill10 ('This is what a cover-up looks like'); @rand_longevity (a mock quote: 'we took down our papers as soon as we knew they were being audited'). All three quote-post the company's 27 December X post.",
+      "url": "https://x.com/HansMahncke/status/2137324883931803779",
+      "made_at": "2026-12-27T21:03:15Z to 2026-12-28T01:38:35Z",
+      "reach": "At 13:20 UTC on 28 December (fxtwitter mirror): Mahncke about 35,000 views, 650 reposts, 2,700 likes; liz_churchill10 about 17,700 views, 213 reposts, 1,100 likes; rand_longevity about 73,600 views, 613 reposts, 7,300 likes. All three are linked from Mediagazer (https://mediagazer.com/261228/p1), and ZeroHedge carries the timing argument (https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud).",
+      "evidence_offered": "None given beyond the timing.",
+      "corroboration": "Same standing as the @Cernovich claim above. The timing of the audits is documented, but we found no source showing that they caused the shutdown. The company continues to give a cybersecurity incident as the reason (https://www.linkedin.com/posts/springernature_springer-nature-is-continuing-to-investigate-activity-7543049339552571392-hXgT). We found no independent technical confirmation of the incident either."
+    },
+    {
+      "claim": "An AI lab already holds copies of every Springer Nature paper.",
+      "made_by": "@TheCoinCollect8 on X, which describes itself as 'an AI researcher at one of the big 3 labs'",
+      "url": "https://x.com/TheCoinCollect8/status/2137319874787438861",
+      "made_at": "2026-12-27T22:49:02Z",
+      "reach": "About 67,000 views, 129 reposts and 2,700 likes at 13:20 UTC on 28 December (fxtwitter mirror); linked from Mediagazer.",
+      "evidence_offered": "None given; the account is anonymous.",
+      "corroboration": "None found for the claim or for the author's job. It bears on the deletion claim only in that it asserts copies exist outside the publisher. The copies we can document are partial: PubMed Central and the Wayback Machine (see content_availability)."
+    }
+  ],
+  "content_availability": "Some articles can still be read elsewhere: we opened a Nature Communications paper in PubMed Central (https://pmc.ncbi.nlm.nih.gov/articles/PMC13893642/) and an archived nature.com article in the Wayback Machine (https://web.archive.org/web/20261206113315/https://www.nature.com/articles/nature14539), while DOIs still redirect but end at the 503 page. Coverage is partial: Sulat opened copies of 182 of 400 sampled 2025 Springer Nature papers and found no other copy of 203 (https://news.sulat.com/2026/12/28/springer-nature-outage/).",
+  "open_questions": [
+    "What kind of incident it was: the company has not said whether there was an intrusion, ransomware or data theft.",
+    "Who was responsible. We found no verified claim of responsibility.",
+    "The exact start. The company gives only the date; the monitor's first failure is 11:05 UTC, and one user post implies nature.com may have failed around 09:00 UTC.",
+    "Whether unpublished manuscripts, peer reviews or author accounts were affected; the statements do not mention them.",
+    "Whether the 25 December assurance on customer data still stands; the 27 December release neither repeats nor withdraws it.",
+    "What \"research records\" covers; the German release says \"Forschungsdaten\" (research data).",
+    "Which services return first, and when.",
+    "Whether any articles differ or are missing after restoration, compared with independent copies.",
+    "How many Springer Nature papers the Blacklight audit flagged: Nature's report says more than 250 of the 500, while some secondary coverage says 221.",
+    "Whether regulators or police are involved. We found no public record of this, nor an ad hoc stock-exchange disclosure separate from the press release.",
+    "Which way the share moved when Frankfurt opened on 28 December: Reuters reports it 2.2% lower, dpa-AFX about 1% higher, onvista 0.4% higher and aktiencheck 0.8% higher on Tradegate. By 12:51 UTC it was 0.2% below its previous close on Xetra.",
+    "Whether 'research information' (LinkedIn, 27 December) means anything different from 'research records' (press release) and 'Forschungsdaten' (German release).",
+    "What databreaches.net (27 December), Forbes, MarketWatch and BleepingComputer report: all refused our requests on 28 December, so they were not read.",
+    "No statement was found from the German BSI, a data-protection authority, police or prosecutors, BaFin, the UK ICO or NCSC, or from partners such as EMBO Press, Scientific American, DEAL or Jisc. We searched; we did not ask them."
+  ],
+  "reviewed_at": "2026-12-28T13:38:06Z"
+}

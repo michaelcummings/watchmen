@@ -1,0 +1,838 @@
+[
+  {
+    "slug": "arxiv-2026-12",
+    "title": "arXiv blocks new user registration until 28 December",
+    "operator": "arXiv",
+    "hosts": [
+      "arxiv.org"
+    ],
+    "unaffected_hosts": [],
+    "status": "partial",
+    "started_at": "2026-12-25",
+    "ended_at": null,
+    "stated_reason": null,
+    "stated_reason_quote": null,
+    "stated_reason_source": null,
+    "reason_basis": "none",
+    "summary": "arXiv's registration page returns HTTP 410 with the text \"Registration is blocked temporarily until Dec 28th.\" No reason is given on the page. Reading, login and submission by existing account holders still work, according to arXiv's status page and the checks recorded here. CASRAI reports that arXiv's scientific director, Steinn Sigurðsson, confirmed the suspension on X without explaining it.",
+    "timeline": [
+      {
+        "at": "2026-12-24T06:15:00Z",
+        "event": "An Internet Archive copy still showed the normal registration form, according to CASRAI.",
+        "source": "https://casrai.org/news/arxiv-suspends-new-user-registration-december-2026"
+      },
+      {
+        "at": "2026-12-26T02:38:00Z",
+        "event": "arXiv's scientific director posted that new user registration was suspended, according to CASRAI.",
+        "source": "https://casrai.org/news/arxiv-suspends-new-user-registration-december-2026"
+      },
+      {
+        "at": "2026-12-28T02:15:02Z",
+        "event": "Registration page still returned HTTP 410; the login page returned 200.",
+        "source": "https://arxiv.org/user/register"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/user/register",
+        "title": "Registration page",
+        "publisher": "arXiv",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-28T02:14:46Z",
+        "quote": "Registration is blocked temporarily until Dec 28th.",
+        "relevance": "Confirms the block and its stated end date; gives no reason."
+      },
+      {
+        "url": "https://status.arxiv.org/",
+        "title": "arXiv operational status",
+        "publisher": "arXiv",
+        "kind": "status-page",
+        "published_at": null,
+        "retrieved_at": "2026-12-28T02:14:46Z",
+        "quote": "✅ Up - Users are able to log in and submit papers",
+        "relevance": "Shows that login and submission were up."
+      },
+      {
+        "url": "https://casrai.org/news/arxiv-suspends-new-user-registration-december-2026",
+        "title": "Preprint server arXiv suspends new user registration until 28 December",
+        "publisher": "CASRAI",
+        "kind": "news",
+        "published_at": "2026-12-26T04:55:29Z",
+        "retrieved_at": "2026-12-28T02:15:01Z",
+        "quote": "arXiv has blocked new accounts until 28 December without giving a reason; existing users can still log in and submit papers.",
+        "relevance": "Dates the change and reports the director’s post."
+      },
+      {
+        "url": "https://science20.com/quantum_gravity/20261225/arxivorg_has_suspended_new_user_registration-300225",
+        "title": "arXiv.org Has Suspended New User Registration",
+        "publisher": "Science 2.0",
+        "kind": "news",
+        "published_at": "2026-12-25T23:13:34-05:00",
+        "retrieved_at": "2026-12-28T02:15:02Z",
+        "quote": "The arXiv has not said that AI or a flood of bogus user registrations are behind this suspension of new user registration.",
+        "relevance": "Earliest report found; notes that no reason was given."
+      },
+      {
+        "url": "https://arxiv.org/user/register",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:15:02Z",
+        "retrieved_at": "2026-12-28T02:15:02Z",
+        "quote": "HTTP 410 on two requests",
+        "relevance": "Own confirmation of the block."
+      }
+    ],
+    "claims": [],
+    "content_availability": "All papers remain readable. People without an account cannot submit until registration reopens.",
+    "open_questions": [
+      "started_at is approximate: the change happened between 24 December 06:15 UTC and 26 December 02:38 UTC.",
+      "Why registration was suspended.",
+      "Whether it reopens on 28 December."
+    ]
+  },
+  {
+    "slug": "crossref-2026-12",
+    "title": "Crossref Metadata Search degraded by automated traffic",
+    "operator": "Crossref",
+    "hosts": [
+      "search.crossref.org"
+    ],
+    "unaffected_hosts": [
+      "www.crossref.org",
+      "api.crossref.org",
+      "doi.org"
+    ],
+    "status": "partial",
+    "started_at": "2026-12-07T14:30:00Z",
+    "ended_at": null,
+    "stated_reason": "An increase in automated traffic is causing intermittent timeouts; a longer-term fix is planned for January.",
+    "stated_reason_quote": "Metadata Search is experiencing intermittent timeouts due to an increase in automated traffic. We are planning to implement a longer-term solution in January, but we are expecting the service to be degraded until then.",
+    "stated_reason_source": "https://stspg.io/9p0frdht6h7l",
+    "reason_basis": "official",
+    "summary": "Crossref's search website returned 504 errors on 7 December and recovered the same day. Intermittent timeouts were logged again from 9 to 11 December. A third incident, opened on 22 December, is still open, and Crossref expects degraded service until January. The site loaded in about two seconds when checked on 28 December UTC.",
+    "timeline": [
+      {
+        "at": "2026-12-07T14:50:28Z",
+        "event": "Crossref reported 504 errors on Metadata Search since about 14:30 UTC; resolved at 21:55 UTC.",
+        "source": "https://stspg.io/hppl3gckr6yy"
+      },
+      {
+        "at": "2026-12-09T15:29:38Z",
+        "event": "Intermittent timeouts attributed to increased automated traffic; resolved on 11 December.",
+        "source": "https://stspg.io/d3nr9v3q15g0"
+      },
+      {
+        "at": "2026-12-22T11:02:30Z",
+        "event": "New timeouts incident opened; degraded service expected until January.",
+        "source": "https://stspg.io/9p0frdht6h7l"
+      },
+      {
+        "at": "2026-12-28T02:15:02Z",
+        "event": "search.crossref.org returned HTTP 200 twice in about 2 seconds.",
+        "source": "https://search.crossref.org/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://status.crossref.org/api/v2/incidents.json",
+        "title": "Crossref status incidents feed",
+        "publisher": "Crossref",
+        "kind": "status-page",
+        "published_at": "2026-12-22T11:02:30Z",
+        "retrieved_at": "2026-12-28T02:15:00Z",
+        "quote": "Metadata Search is experiencing intermittent timeouts due to an increase in automated traffic. We are planning to implement a longer-term solution in January, but we are expecting the service to be degraded until then.",
+        "relevance": "States the cause and expected duration; also holds the two earlier incidents."
+      },
+      {
+        "url": "https://search.crossref.org/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:15:02Z",
+        "retrieved_at": "2026-12-28T02:15:02Z",
+        "quote": "HTTP 200 in 1.9 to 2.1 seconds",
+        "relevance": "The site was loading at the time of the check."
+      }
+    ],
+    "claims": [],
+    "content_availability": "DOI resolution and the Crossref API responded normally when checked. Only the search website is reported as degraded.",
+    "open_questions": [
+      "Source and purpose of the automated traffic."
+    ]
+  },
+  {
+    "slug": "trinity-college-dublin-2026-12",
+    "title": "Trinity College Dublin library services and TARA repository disrupted by cyber incident",
+    "operator": "Trinity College Dublin",
+    "hosts": [
+      "www.tara.tcd.ie",
+      "digitalcollections.tcd.ie",
+      "stella.catalogue.tcd.ie"
+    ],
+    "unaffected_hosts": [
+      "www.tcd.ie"
+    ],
+    "status": "partial",
+    "started_at": "2026-12-12",
+    "ended_at": null,
+    "stated_reason": "The university says it contained an external cybersecurity incident by taking certain systems offline.",
+    "stated_reason_quote": "an external cybersecurity incident",
+    "stated_reason_source": "https://www.rte.ie/news/regional/2026/1213/1602763-trinity-dublin-cyberattack/",
+    "reason_basis": "official",
+    "summary": "Trinity took systems including library services offline on the weekend of 12 and 13 December after what it called an external cybersecurity incident. Its service page, last updated on 23 December, lists the TARA research repository and Digital Collections as unavailable and says some electronic resources work only on campus Wi-Fi. The main website and library website are back. Trinity said there was no evidence that data had been compromised.",
+    "timeline": [
+      {
+        "at": "2026-12-12",
+        "event": "Systems were taken offline, including library services and student Wi-Fi.",
+        "source": "https://www.rte.ie/news/regional/2026/1213/1602763-trinity-dublin-cyberattack/"
+      },
+      {
+        "at": "2026-12-14T10:06:16Z",
+        "event": "Student newspaper reported the main and library websites restored.",
+        "source": "https://www.trinitynews.ie/2026/12/tcards-not-working-cybersecurity-incident/"
+      },
+      {
+        "at": "2026-12-23T16:00:00Z",
+        "event": "Service page still listed TARA and Digital Collections as unavailable.",
+        "source": "https://www.tcd.ie/news_events/articles/2026/update-service/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tcd.ie/news_events/articles/2026/update-service/",
+        "title": "Cybersecurity incident contained at Trinity",
+        "publisher": "Trinity College Dublin",
+        "kind": "official",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-28T02:13:23Z",
+        "quote": "Some electronic resources are accessible via Databases A-Z on Trinity Wi-Fi only. No online requesting of print materials. TARA and Digital Collections are unavailable.",
+        "relevance": "Official list of affected library services, last updated 23 December."
+      },
+      {
+        "url": "https://www.rte.ie/news/regional/2026/1213/1602763-trinity-dublin-cyberattack/",
+        "title": "TCD hit by cyberattack, incident largely contained",
+        "publisher": "RTÉ",
+        "kind": "news",
+        "published_at": "2026-12-13T15:44:01Z",
+        "retrieved_at": "2026-12-28T02:10:53Z",
+        "quote": "which it said it contained by taking certain systems, including library services and student WiFi, offline over the past 24 hours.",
+        "relevance": "Carries the university’s statement on cause and scope."
+      },
+      {
+        "url": "https://www.trinitynews.ie/2026/12/tcards-not-working-cybersecurity-incident/",
+        "title": "TCards not working on foot of weekend cybersecurity incident",
+        "publisher": "Trinity News",
+        "kind": "news",
+        "published_at": "2026-12-14T10:06:16Z",
+        "retrieved_at": "2026-12-28T02:10:53Z",
+        "quote": "The Academic Registry and Library websites are also restored",
+        "relevance": "Dates the partial restoration."
+      },
+      {
+        "url": "https://www.tara.tcd.ie/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:14:09Z",
+        "retrieved_at": "2026-12-28T02:14:09Z",
+        "quote": "HTTP 403 with a \"Just a moment...\" bot-check page",
+        "relevance": "Inconclusive: a bot check hides the state of the repository."
+      },
+      {
+        "url": "https://stella.catalogue.tcd.ie/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:12:00Z",
+        "retrieved_at": "2026-12-28T02:12:00Z",
+        "quote": "Connection timed out after 25 seconds",
+        "relevance": "The library catalogue host did not answer."
+      }
+    ],
+    "claims": [],
+    "content_availability": "TARA and Digital Collections were listed as unavailable on 23 December. No official workaround for TARA was found.",
+    "open_questions": [
+      "Whether TARA has returned since 23 December; the site’s bot check blocked a clear answer.",
+      "The hostname digitalcollections.tcd.ie showed a CAPTCHA, so its state is also unknown.",
+      "How the attackers got in."
+    ]
+  },
+  {
+    "slug": "university-of-basel-2026-12",
+    "title": "University of Basel closes research portal after data theft, then restricts external access",
+    "operator": "University of Basel",
+    "hosts": [],
+    "unaffected_hosts": [
+      "www.unibas.ch",
+      "its.unibas.ch",
+      "edoc.unibas.ch"
+    ],
+    "status": "partial",
+    "started_at": "2026-12-17T23:42:00+01:00",
+    "ended_at": null,
+    "stated_reason": "The portal was blocked after a cyberattack. External access to most services was then restricted because of the current threat of cyberattacks.",
+    "stated_reason_quote": "Aufgrund der aktuellen Bedrohungslage durch Cyberangriffe schränkt die Universität Basel den Zugriff auf ihre Dienste aus dem Internet generell ein",
+    "stated_reason_source": "https://www.unibas.ch/de/Aktuell/Update.html",
+    "reason_basis": "official",
+    "summary": "The University of Basel detected a cyberattack on its research portal, Universe, at 23:42 on 17 December and blocked access to it. About 54,000 personal records were taken. Separately, the university is restricting internet access to most of its services from 23 December to 11 January because of the wider threat. University members can still connect by VPN.",
+    "timeline": [
+      {
+        "at": "2026-12-17T23:42:00+01:00",
+        "event": "Attack on the Universe research portal detected; portal blocked.",
+        "source": "https://www.unibas.ch/de/Aktuell/Update.html"
+      },
+      {
+        "at": "2026-12-23T17:00:00+01:00",
+        "event": "General restriction on external access to online services began.",
+        "source": "https://www.unibas.ch/de/Aktuell/Update.html"
+      },
+      {
+        "at": "2027-01-11T17:00:00+01:00",
+        "event": "Announced end of the restriction.",
+        "source": "https://www.unibas.ch/de/Aktuell/Update.html"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.unibas.ch/de/Aktuell/Update.html",
+        "title": "Update – Aktuelle Lage",
+        "publisher": "Universität Basel",
+        "kind": "official",
+        "published_at": "2026-12-22",
+        "retrieved_at": "2026-12-28T02:10:54Z",
+        "quote": "Betroffen ist nach aktuellem Kenntnisstand ausschliesslich das Forschungsportal Universe.",
+        "relevance": "Official account of the attack and of the holiday restriction."
+      },
+      {
+        "url": "https://www.nau.ch/politik/bundeshaus/bei-cyberangriff-auf-uni-basel-54000-personendatensatze-gestohlen-67217571",
+        "title": "Bei Cyberangriff auf Uni Basel 54’000 Personendatensätze gestohlen",
+        "publisher": "Nau.ch",
+        "kind": "news",
+        "published_at": "2026-12-19T06:52:28Z",
+        "retrieved_at": "2026-12-28T02:11:12Z",
+        "quote": "Das Forschungsportal Universe sei umgehend gesperrt und eine Untersuchung sei eingeleitet worden.",
+        "relevance": "Independent press report of the same facts."
+      },
+      {
+        "url": "https://edoc.unibas.ch/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:14:27Z",
+        "retrieved_at": "2026-12-28T02:14:27Z",
+        "quote": "HTTP 200",
+        "relevance": "The institutional repository was reachable from outside."
+      }
+    ],
+    "claims": [],
+    "content_availability": "The institutional repository edoc answered from outside the university. The research portal is closed.",
+    "open_questions": [
+      "The hostname of the Universe portal is not stated by the university.",
+      "When the Universe portal will reopen.",
+      "Who was behind the attack."
+    ]
+  },
+  {
+    "slug": "mdx-tokyo-2026-12",
+    "title": "Japanese shared research cloud mdx I partly offline after intrusion",
+    "operator": "Information Technology Center, University of Tokyo (mdx consortium)",
+    "hosts": [],
+    "unaffected_hosts": [
+      "mdx.jp"
+    ],
+    "status": "partial",
+    "started_at": "2026-12-09T00:00:00+09:00",
+    "ended_at": null,
+    "stated_reason": "Some services were stopped after outside unauthorised access on 8 December that exploited a system vulnerability.",
+    "stated_reason_quote": "システムの脆弱性に起因した外部からの不正アクセスが発生し",
+    "stated_reason_source": "https://mdx.jp/mdx1/news/11086",
+    "reason_basis": "official",
+    "summary": "The University of Tokyo said an intruder entered mdx I, a research cloud shared by Japanese universities, on 8 December, and that it stopped some services from midnight on 9 December. User, personal and credential data and some research data leaked or may have leaked. CASRAI, citing the university, puts the number of affected projects at 15 of 224. The user portal is open only to approved IP addresses, and object storage was still suspended with no restart date.",
+    "timeline": [
+      {
+        "at": "2026-12-08",
+        "event": "Intrusion through a system vulnerability.",
+        "source": "https://mdx.jp/mdx1/news/11086"
+      },
+      {
+        "at": "2026-12-09T00:00:00+09:00",
+        "event": "Some services stopped.",
+        "source": "https://mdx.jp/mdx1/news/11086"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "User portal reopened for approved IP addresses only.",
+        "source": "https://mdx.jp/mdx1/news/11000"
+      },
+      {
+        "at": "2026-12-24",
+        "event": "Whole system stopped from 09:00 to 20:00 for an emergency VMware update.",
+        "source": "https://mdx.jp/mdx1/news/10957"
+      },
+      {
+        "at": "2026-12-25",
+        "event": "University of Tokyo disclosed the intrusion and possible leak.",
+        "source": "https://mdx.jp/mdx1/news/11086"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mdx.jp/mdx1/news/11086",
+        "title": "mdx I: information leak through unauthorised access, University of Tokyo announcement (in Japanese)",
+        "publisher": "mdx / University of Tokyo",
+        "kind": "official",
+        "published_at": "2026-12-25",
+        "retrieved_at": "2026-12-28T02:14:46Z",
+        "quote": "12月9日午前0時から一部サービスを停止するとともに、関係機関及び警察とも連携して調査を進めています。",
+        "relevance": "Official cause, dates and scope."
+      },
+      {
+        "url": "https://mdx.jp/mdx1/news/11000",
+        "title": "Limited Access to the User Portal Restored",
+        "publisher": "mdx / University of Tokyo",
+        "kind": "status-page",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-28T02:14:32Z",
+        "quote": "Access to the User Portal is currently limited to approved IP addresses.",
+        "relevance": "Shows the remaining access restriction."
+      },
+      {
+        "url": "https://casrai.org/news/university-of-tokyo-mdx-breach-research-projects-2026",
+        "title": "Breach of research cloud shared by Japanese universities may have leaked data from 15 projects",
+        "publisher": "CASRAI",
+        "kind": "news",
+        "published_at": null,
+        "retrieved_at": "2026-12-28T02:14:22Z",
+        "quote": "Object storage remains unavailable, with no restart date.",
+        "relevance": "English summary with counts and current service state."
+      }
+    ],
+    "claims": [],
+    "content_availability": "Projects with approved addresses can use virtual machines. Object storage was reported as unavailable.",
+    "open_questions": [
+      "Which 15 projects were affected.",
+      "When object storage will return."
+    ]
+  },
+  {
+    "slug": "cnrs-2026-12",
+    "title": "CNRS takes about 20 applications offline over the holidays as a precaution",
+    "operator": "CNRS (French National Centre for Scientific Research)",
+    "hosts": [],
+    "unaffected_hosts": [
+      "www.cnrs.fr",
+      "hal.science"
+    ],
+    "status": "ongoing",
+    "started_at": "2026-12-24T17:00:00+01:00",
+    "ended_at": null,
+    "stated_reason": "A precaution against cyberattack during the holidays, when staffing is low, citing a threat of a particularly serious and unprecedented level.",
+    "stated_reason_quote": "d'un niveau particulièrement grave et inédit",
+    "stated_reason_source": "https://fr.news.yahoo.com/sport/menace-cyber-cnrs-d%C3%A9branche-vingtaine-161208610.html",
+    "reason_basis": "reported",
+    "summary": "The CNRS disconnected about 20 applications it considers non-essential at 17:00 on 24 December and plans to restore them at 09:00 on 4 January. Staff were told on 11 December, according to Politico as cited in later reports. The reports describe a planned precaution and do not report an attack on these applications. The applications have not been named.",
+    "timeline": [
+      {
+        "at": "2026-12-11",
+        "event": "Staff told by email that applications would be secured as a precaution.",
+        "source": "https://fr.news.yahoo.com/sport/menace-cyber-cnrs-d%C3%A9branche-vingtaine-161208610.html"
+      },
+      {
+        "at": "2026-12-24T17:00:00+01:00",
+        "event": "About 20 applications disconnected.",
+        "source": "https://fr.news.yahoo.com/sport/menace-cyber-cnrs-d%C3%A9branche-vingtaine-161208610.html"
+      },
+      {
+        "at": "2027-01-04T09:00:00+01:00",
+        "event": "Announced return.",
+        "source": "https://fr.news.yahoo.com/sport/menace-cyber-cnrs-d%C3%A9branche-vingtaine-161208610.html"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://fr.news.yahoo.com/sport/menace-cyber-cnrs-d%C3%A9branche-vingtaine-161208610.html",
+        "title": "Menace cyber : Le CNRS débranche une vingtaine d’applications pendant les fêtes",
+        "publisher": "Yahoo Actualités",
+        "kind": "news",
+        "published_at": "2026-12-24T16:12:08Z",
+        "retrieved_at": "2026-12-28T02:14:47Z",
+        "quote": "Cette mise en sécurité préventive doit durer jusqu'au lundi 4 janvier, à 9 heures.",
+        "relevance": "Dates and the stated reason."
+      },
+      {
+        "url": "https://casrai.org/news/cnrs-applications-offline-cyber-threat-2026",
+        "title": "CNRS takes 20 applications offline over cyber risk",
+        "publisher": "CASRAI",
+        "kind": "news",
+        "published_at": "2026-12-25T05:49:49Z",
+        "retrieved_at": "2026-12-28T02:14:46Z",
+        "quote": "The applications concerned are those the organisation considers non-essential.",
+        "relevance": "Background and the wider French alert."
+      },
+      {
+        "url": "https://hal.science/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:07:44Z",
+        "retrieved_at": "2026-12-28T02:07:44Z",
+        "quote": "HTTP 200 (bot-check page)",
+        "relevance": "The HAL repository host was answering."
+      }
+    ],
+    "claims": [],
+    "content_availability": "No publication repository is reported as affected. The HAL host was answering.",
+    "open_questions": [
+      "Which applications were disconnected.",
+      "No CNRS public notice was found; the reason is known through press reports."
+    ]
+  },
+  {
+    "slug": "university-of-arizona-2026-12",
+    "title": "University of Arizona disables all NetID-login systems after cyber incident",
+    "operator": "University of Arizona",
+    "hosts": [],
+    "unaffected_hosts": [
+      "repository.arizona.edu",
+      "lib.arizona.edu",
+      "it.arizona.edu"
+    ],
+    "status": "ongoing",
+    "started_at": "2026-12-24",
+    "ended_at": null,
+    "stated_reason": "The university removed access as a precaution while it addresses a cybersecurity incident that occurred on 24 December.",
+    "stated_reason_quote": "As a precaution, we have temporarily removed access to university systems that require a NetID and password to sign in",
+    "stated_reason_source": "https://it.arizona.edu/incident",
+    "reason_basis": "official",
+    "summary": "The University of Arizona removed access to all systems that need a NetID login after a cybersecurity incident on 24 December. Its incident page still listed those systems as unavailable when read on 28 December UTC. The public repository and library sites loaded normally. Whether library databases behind the NetID login are affected is not stated.",
+    "timeline": [
+      {
+        "at": "2026-12-24",
+        "event": "Cybersecurity incident occurred.",
+        "source": "https://it.arizona.edu/incident"
+      },
+      {
+        "at": "2026-12-28T02:11:22Z",
+        "event": "Incident page still said NetID systems were unavailable; the repository and library sites returned 200.",
+        "source": "https://it.arizona.edu/incident"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://it.arizona.edu/incident",
+        "title": "Cybersecurity Incident Updates",
+        "publisher": "University of Arizona",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-28T02:10:53Z",
+        "quote": "As a precaution, we have temporarily removed access to university systems that require a NetID and password to sign in",
+        "relevance": "Official reason and scope."
+      },
+      {
+        "url": "https://kvoa.com/news/top-stories/university-of-arizona-cuts-system-access-after-cyber-incident/article_8a33a7cd-ae7c-4ce8-bdf2-f438931716c0.html",
+        "title": "University of Arizona cuts system access after cyber incident",
+        "publisher": "KVOA",
+        "kind": "news",
+        "published_at": "2026-12-26T12:44:00-07:00",
+        "retrieved_at": "2026-12-28T02:08:29Z",
+        "quote": "a specific timeline for restoration has not been released.",
+        "relevance": "Independent report."
+      },
+      {
+        "url": "https://repository.arizona.edu/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:11:22Z",
+        "retrieved_at": "2026-12-28T02:11:22Z",
+        "quote": "HTTP 200",
+        "relevance": "The institutional repository was up."
+      }
+    ],
+    "claims": [],
+    "content_availability": "The public repository was reachable. Services behind the university login were not.",
+    "open_questions": [
+      "Whether licensed journals and databases are reachable by staff and students.",
+      "Nature of the incident."
+    ]
+  },
+  {
+    "slug": "healthdata-gov-2026-12",
+    "title": "HealthData.gov portal and APIs retired",
+    "operator": "US Department of Health and Human Services",
+    "hosts": [
+      "healthdata.gov"
+    ],
+    "unaffected_hosts": [
+      "catalog.data.gov",
+      "healthdata.hhs.gov"
+    ],
+    "status": "not-an-outage",
+    "started_at": "2026-12-10",
+    "ended_at": null,
+    "stated_reason": "HHS says it is modernising its data systems, removing duplicate catalogue entries and centralising discovery on Data.gov.",
+    "stated_reason_quote": "Retiring the legacy HealthData.gov portal eliminates duplicate catalog entries, centralizes discovery on Data.gov, and establishes the HHS Data Inventory as the Department's single source of truth.",
+    "stated_reason_source": "https://healthdata.gov/",
+    "reason_basis": "official",
+    "summary": "HHS scheduled the HealthData.gov portal to shut down on 10 December 2026 and points users to Data.gov. Old dataset and API addresses do not redirect. A check on 28 December UTC found a retired-endpoint error on the old API. HHS says historical and inactive datasets will move to official archives instead of the public catalogue, and one software project reported datasets it could not find after the change.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Announced shutdown date.",
+        "source": "https://healthdata.gov/"
+      },
+      {
+        "at": "2026-12-15T23:44:46Z",
+        "event": "A research software project reported that the change broke three of its data feeds.",
+        "source": "https://github.com/NAU-CCL/Epymorph/issues/332"
+      },
+      {
+        "at": "2026-12-28T02:11:22Z",
+        "event": "The old API address returned HTTP 404 with the code healthdata.endpoint.retired.",
+        "source": "https://healthdata.gov/api/views"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://healthdata.gov/",
+        "title": "Find HHS Data",
+        "publisher": "US Department of Health and Human Services",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-28T02:08:29Z",
+        "quote": "After December 10, 2026, legacy API and data feed endpoints will cease functioning and will not redirect automatically.",
+        "relevance": "Official notice of the retirement and its reason."
+      },
+      {
+        "url": "https://github.com/NAU-CCL/Epymorph/issues/332",
+        "title": "HealthData.gov transition breaks several ADRIOs",
+        "publisher": "Epymorph project on GitHub",
+        "kind": "social",
+        "published_at": "2026-12-15T23:44:46Z",
+        "retrieved_at": "2026-12-28T02:10:53Z",
+        "quote": "A preliminary search of Data.gov does not yield the missing datasets, possibly because they are inactive.",
+        "relevance": "Example of a user who lost access to datasets."
+      },
+      {
+        "url": "https://healthdata.gov/api/views",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:11:22Z",
+        "retrieved_at": "2026-12-28T02:11:22Z",
+        "quote": "HTTP 404: This legacy HealthData.gov URL no longer serves data.",
+        "relevance": "Confirms the old API no longer serves data."
+      }
+    ],
+    "claims": [],
+    "content_availability": "Current HHS datasets are listed on Data.gov. HHS says inactive ones will be kept in official archives.",
+    "open_questions": [
+      "How many datasets have no replacement on Data.gov."
+    ]
+  },
+  {
+    "slug": "epa-web-archive-2026-12",
+    "title": "EPA web archive due to be retired on 31 December",
+    "operator": "US Environmental Protection Agency",
+    "hosts": [
+      "archive.epa.gov"
+    ],
+    "unaffected_hosts": [
+      "www.epa.gov"
+    ],
+    "status": "not-an-outage",
+    "started_at": null,
+    "ended_at": null,
+    "stated_reason": "EPA says it is carrying out a retirement decision made under the previous administration, that this complies with recordkeeping policy, and that it is still evaluating all options.",
+    "stated_reason_quote": "We have confirmed that the decision the Biden EPA made to retire the archive is in compliance with all federal and agency recordkeeping policies.",
+    "stated_reason_source": "https://federalnewsnetwork.com/open-datatransparency/2026/12/epa-finally-to-sunset-online-archive/",
+    "reason_basis": "reported",
+    "summary": "The EPA plans to retire its public web archive on 31 December 2026. More than 50 environmental and archivist groups have asked it to reconsider. The agency told Federal News Network that the plan began under the Biden administration and that it is still evaluating all options. The archive was still online when checked on 28 December UTC.",
+    "timeline": [
+      {
+        "at": "2026-10-31",
+        "event": "Grist republished a Mother Jones report on the plan.",
+        "source": "https://grist.org/accountability/the-epa-is-quietly-killing-its-web-archive/"
+      },
+      {
+        "at": "2026-12-18T23:53:43Z",
+        "event": "Federal News Network reported the date, the objections and EPA’s reply.",
+        "source": "https://federalnewsnetwork.com/open-datatransparency/2026/12/epa-finally-to-sunset-online-archive/"
+      },
+      {
+        "at": "2026-12-28T02:11:22Z",
+        "event": "archive.epa.gov returned HTTP 200.",
+        "source": "https://archive.epa.gov/"
+      },
+      {
+        "at": "2026-12-31",
+        "event": "Planned retirement date.",
+        "source": "https://federalnewsnetwork.com/open-datatransparency/2026/12/epa-finally-to-sunset-online-archive/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://federalnewsnetwork.com/open-datatransparency/2026/12/epa-finally-to-sunset-online-archive/",
+        "title": "EPA finally to sunset online archive",
+        "publisher": "Federal News Network",
+        "kind": "news",
+        "published_at": "2026-12-18T23:53:43Z",
+        "retrieved_at": "2026-12-28T02:08:28Z",
+        "quote": "As of Dec. 31, EPA will retire its archive website, four years after its first attempt to shutter it.",
+        "relevance": "Date, objections and the agency’s statement."
+      },
+      {
+        "url": "https://grist.org/accountability/the-epa-is-quietly-killing-its-web-archive/",
+        "title": "The EPA is quietly killing its web archive",
+        "publisher": "Grist / Mother Jones",
+        "kind": "news",
+        "published_at": "2026-10-31T13:00:00Z",
+        "retrieved_at": "2026-12-28T02:10:53Z",
+        "quote": "the Environmental Protection Agency has announced a plan to decommission its online web archive at the end of the year",
+        "relevance": "Earlier report of the plan."
+      },
+      {
+        "url": "https://archive.epa.gov/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:11:22Z",
+        "retrieved_at": "2026-12-28T02:11:22Z",
+        "quote": "HTTP 200",
+        "relevance": "The archive was still online."
+      }
+    ],
+    "claims": [],
+    "content_availability": "Still online at the time of the check.",
+    "open_questions": [
+      "Whether EPA will go ahead on 31 December.",
+      "Total size: reports give conflicting counts."
+    ]
+  },
+  {
+    "slug": "osf-projects-2026-11",
+    "title": "OSF Projects being phased out; read-only after 19 February 2027",
+    "operator": "Center for Open Science",
+    "hosts": [
+      "osf.io"
+    ],
+    "unaffected_hosts": [],
+    "status": "not-an-outage",
+    "started_at": "2026-11-16",
+    "ended_at": null,
+    "stated_reason": "A challenging funding environment for open research infrastructure.",
+    "stated_reason_quote": "These changes are necessary because of a challenging funding environment for open research infrastructure.",
+    "stated_reason_source": "https://www.cos.io/osf-changes",
+    "reason_basis": "official",
+    "summary": "The Center for Open Science stopped the creation of new OSF projects on 16 November 2026. All projects become read-only after 19 February 2027. Registrations and preprints continue, and public projects and their DOIs stay online. The change is included here because a post on 27 December grouped it with the Springer Nature and Harvard outages.",
+    "timeline": [
+      {
+        "at": "2026-11-16",
+        "event": "Creation of new projects ended.",
+        "source": "https://www.cos.io/osf-changes"
+      },
+      {
+        "at": "2026-12-27T10:45:31Z",
+        "event": "A Substack post grouped the change with the Springer Nature and Harvard outages.",
+        "source": "https://shadowrunners.substack.com/p/ai-and-the-research-fraud-crisis"
+      },
+      {
+        "at": "2027-02-19",
+        "event": "Last day before projects become read-only.",
+        "source": "https://www.cos.io/osf-changes"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cos.io/osf-changes",
+        "title": "OSF Changes",
+        "publisher": "Center for Open Science",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-28T02:11:12Z",
+        "quote": "After February 19, 2027, all public and private OSF projects will become read-only.",
+        "relevance": "Official dates and reason."
+      },
+      {
+        "url": "https://shadowrunners.substack.com/p/ai-and-the-research-fraud-crisis",
+        "title": "AI and the research fraud crisis",
+        "publisher": "Shadow Runners (Substack)",
+        "kind": "claim",
+        "published_at": "2026-12-27T10:45:31Z",
+        "retrieved_at": "2026-12-28T02:07:37Z",
+        "quote": "which will stop accepting submissions in February 2027.",
+        "relevance": "Shows how the change has been presented alongside the outages."
+      },
+      {
+        "url": "https://osf.io/",
+        "title": "Direct HTTP check with a browser User-Agent",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2026-12-28T02:11:22Z",
+        "retrieved_at": "2026-12-28T02:11:22Z",
+        "quote": "HTTP 200",
+        "relevance": "OSF was online."
+      }
+    ],
+    "claims": [],
+    "content_availability": "Public projects stay readable at the same addresses.",
+    "open_questions": []
+  },
+  {
+    "slug": "chinese-universities-ransomware-2026-12",
+    "title": "Unnamed Chinese universities reported to have lost research files to ransomware",
+    "operator": "Several unnamed universities in China",
+    "hosts": [],
+    "unaffected_hosts": [],
+    "status": "unverified",
+    "started_at": null,
+    "ended_at": null,
+    "stated_reason": "A notice from another university says ransomware encrypted papers, course materials and experimental data that could not be recovered.",
+    "stated_reason_quote": "国内多所高校已出现论文、课件、实验数据被加密且无法恢复的情况",
+    "stated_reason_source": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqcii5840616.shtml",
+    "reason_basis": "reported",
+    "summary": "Nanjing University of Information Science and Technology told its staff and students on 25 December that ransomware had encrypted papers, course materials and experimental data at several Chinese universities beyond recovery. It did not name them. No statement from an affected university was found, so the losses are not independently confirmed.",
+    "timeline": [
+      {
+        "at": "2026-12-25",
+        "event": "Emergency notice issued.",
+        "source": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqcii5840616.shtml"
+      },
+      {
+        "at": "2026-12-27",
+        "event": "Notice reported by Chinese media and CASRAI.",
+        "source": "https://casrai.org/news/chinese-universities-ransomware-research-data-lost-2026"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqcii5840616.shtml",
+        "title": "Several universities issue emergency notices (in Chinese)",
+        "publisher": "Sina Finance",
+        "kind": "news",
+        "published_at": "2026-12-27",
+        "retrieved_at": "2026-12-28T02:14:23Z",
+        "quote": "国内多所高校已出现论文、课件、实验数据被加密且无法恢复的情况",
+        "relevance": "Reproduces the wording of the notice."
+      },
+      {
+        "url": "https://casrai.org/news/chinese-universities-ransomware-research-data-lost-2026",
+        "title": "Research data at several Chinese universities lost to ransomware, emergency campus notice says",
+        "publisher": "CASRAI",
+        "kind": "news",
+        "published_at": "2026-12-27T11:32:20Z",
+        "retrieved_at": "2026-12-28T02:11:12Z",
+        "quote": "It did not name the universities.",
+        "relevance": "English report; confirms that no victims were named."
+      }
+    ],
+    "claims": [],
+    "content_availability": "Unknown.",
+    "open_questions": [
+      "Which universities were affected and when.",
+      "How much research data was lost."
+    ]
+  }
+]

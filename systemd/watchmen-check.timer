@@ -1,0 +1,14 @@
+# Daily at 12:00 UTC, fixed, so the public pages can say so all year (06:00 US Central
+# in winter, 07:00 in summer). data/site.json "check_time_utc" must say the same.
+# The T3 "Watchmen daily pass" task follows at 07:30 Central and researches whatever
+# this run found in trouble.
+# Persistent: a run missed while the VM was off happens at the next boot.
+[Unit]
+Description=Watchmen check, daily at 12:00 UTC
+
+[Timer]
+OnCalendar=*-*-* 12:00:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "science-audit-2026-data-file-screen",
+    "title": "At least 5,200 papers: inconsistencies in released data files, reproduced by a second AI system (Science Audit)",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 5200,
+    "papers_list_url": "https://scienceaudit.ai",
+    "institutions": [],
+    "field": "many fields",
+    "claim": "In at least 5,200 papers, a second AI system reproduced an inconsistency that a first had flagged in the released data files.",
+    "claim_quote": "In at least 5,200 of those papers, a second AI system downloaded the file again and reproduced an inconsistency.",
+    "claimed_by": "Science Audit",
+    "claimed_at": "2026-12-26",
+    "claim_url": "https://scienceaudit.ai",
+    "method": "AI systems checked the released data files of about 46,000 papers. A different AI system repeated each check.",
+    "ai_assisted": true,
+    "evidence_offered": "Counts from its own screening and a public page for many papers. The page does not offer the 5,200 as a separate list.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "paper_status": "mixed",
+    "response": "Science Audit reports that authors of 150 papers replied in person and authors of 75 confirmed an error in the released data, a figure or its caption. These are its own counts.",
+    "response_quote": "We emailed the authors of 559 of them privately first; authors of 150 have replied in person, and authors of 75 confirmed an error in the released data, a figure or its caption.",
+    "response_source": "https://scienceaudit.ai",
+    "summary": "Science Audit has run its own screening since 15 December 2026. As of 26 December it reported inconsistencies in at least 5,200 papers. It does not call them fraud: it says being listed does not indicate fraud or scientific dishonesty, and that a reproduced inconsistency is a question for the authors, not a finding of error. It says it cannot tell how an inconsistency arose. The same site also collects reports by other people and groups. That wider list held 14,555 papers on 28 December.",
+    "timeline": [
+      {
+        "at": "2026-12-15",
+        "event": "Science Audit’s own screening began.",
+        "source": "https://scienceaudit.ai"
+      },
+      {
+        "at": "2026-12-26",
+        "event": "The count stood at 5,200 or more.",
+        "source": "https://scienceaudit.ai"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://scienceaudit.ai",
+        "title": "Papers questioned in public in the last 30 days",
+        "publisher": "Science Audit",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "Being listed does not indicate fraud or scientific dishonesty.",
+        "relevance": "The group’s own caveat."
+      },
+      {
+        "url": "https://scienceaudit.ai",
+        "title": "What these numbers count",
+        "publisher": "Science Audit",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "A reproduced inconsistency is a question for the authors, not a finding of error.",
+        "relevance": "What the 5,200 figure means."
+      },
+      {
+        "url": "https://scienceaudit.ai",
+        "title": "Random sample note",
+        "publisher": "Science Audit",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-28",
+        "quote": "We report what is in the data and cannot say how it arose.",
+        "relevance": "The group does not say the data were made up."
+      }
+    ],
+    "open_questions": [
+      "No formal body has ruled on the set as a whole.",
+      "The group reports inconsistencies, not fabrication. It is recorded here because it is one of the audits covered in this file.",
+      "The 75 confirmed errors are the group’s count and could not be checked independently."
+    ],
+    "reviewed_at": "2026-12-28T15:09:39Z",
+    "out_of_scope_reason": "Science Audit reports inconsistencies in released data files and says a listing does not indicate fraud. It does not claim that data are fabricated or not genuine, so this is background, not a fabrication claim. It is covered as a dated event in data/incidents/context-ai-integrity-2026-12.json."
+  }
+]

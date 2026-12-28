@@ -1,0 +1,13 @@
+data/*.db
+data/*.db-*
+data/snapshots/
+node_modules/
+# the exported public site; rebuilt after every check
+site/
+site.building/
+# local settings and secrets never belong in the repo
+.env
+.env.*
+*.env
+.dev.vars
+.wrangler/

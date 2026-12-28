@@ -1,0 +1,38 @@
+[
+  {
+    "case": "Hagfeldt and co-authors, Chemical Engineering Journal 2022 (doi 10.1016/j.cej.2022.134913)",
+    "why": "Sweden's misconduct board is reported to have found the data in figures 2b and 2c fabricated or falsified while clearing Hagfeldt. Would be proven for the paper, with the clearing in status_limits.",
+    "start_at": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf",
+    "noted": "2026-12-28"
+  },
+  {
+    "case": "PAK4 and kidney injury, JASN 2025 (doi 10.1681/ASN.0000000649)",
+    "why": "The May 2026 retraction notice is reported to say a KAIST committee made a determination of falsification.",
+    "start_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13441088/",
+    "noted": "2026-12-28"
+  },
+  {
+    "case": "The twelve Tessier-Lavigne papers examined by the Stanford panel (2023)",
+    "why": "The panel found manipulation of research data in several papers while finding that Tessier-Lavigne did not personally engage in misconduct. Only the 2009 Nature paper has a record.",
+    "start_at": "https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf",
+    "noted": "2026-12-28"
+  },
+  {
+    "case": "Giorcelli economics papers",
+    "why": "Raised by people, not by the December 2026 AI audits; the audit agent came across it and left it out.",
+    "start_at": null,
+    "noted": "2026-12-28"
+  },
+  {
+    "case": "A Nature paper on DNA repair",
+    "why": "Raised by people, not by the December 2026 AI audits; the audit agent came across it and left it out.",
+    "start_at": null,
+    "noted": "2026-12-28"
+  },
+  {
+    "case": "Other large AI-audit lists: Audit.science, anomalies.io, Duped",
+    "why": "They publish lists of flagged papers. Check each against the scope rule before recording: does the maker say the data are not genuine, or only that something is inconsistent?",
+    "start_at": null,
+    "noted": "2026-12-28"
+  }
+]

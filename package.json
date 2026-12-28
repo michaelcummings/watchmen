@@ -1,0 +1,18 @@
+{
+  "name": "watchmen",
+  "private": true,
+  "description": "A daily-checked reference on where research lives online, and on public claims that evidence in a paper was fabricated.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@10.34.9",
+  "scripts": {
+    "check": "bin/watchmen check",
+    "export": "bin/watchmen export",
+    "publish-site": "bin/watchmen publish"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}

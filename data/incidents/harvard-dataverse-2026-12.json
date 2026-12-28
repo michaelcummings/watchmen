@@ -1,0 +1,668 @@
+{
+  "slug": "harvard-dataverse-2026-12",
+  "title": "Harvard Dataverse offline through Harvard's winter break; no cause stated",
+  "operator": "Harvard University (Institute for Quantitative Social Science, Harvard Library and Harvard University Information Technology)",
+  "hosts": [
+    "dataverse.harvard.edu"
+  ],
+  "unaffected_hosts": [
+    "support.dataverse.harvard.edu",
+    "dataverse.org",
+    "demo.dataverse.org",
+    "guides.dataverse.org",
+    "www.iq.harvard.edu",
+    "library.harvard.edu",
+    "status.huit.harvard.edu",
+    "dash.harvard.edu"
+  ],
+  "status": "ongoing",
+  "started_at": "2026-12-22",
+  "ended_at": null,
+  "stated_reason": null,
+  "stated_reason_quote": null,
+  "stated_reason_source": null,
+  "reason_basis": "none",
+  "summary": "Harvard Dataverse, the public research data repository at dataverse.harvard.edu, has been offline since 2026-12-22: outside projects recorded 504 errors that day, and on 2026-12-28 its pages and API still redirect to Harvard's status page. That page's notice, last updated on 24 December and unchanged on 28 December, says the service will stay unavailable throughout Harvard's winter break, with gradual restoration expected in the week of 2027-01-04. It gives no cause, and no Harvard channel we could read has said more since. Separately, Harvard's FAS Research Computing says HUIT Security asked all university groups to shut off specific sites over the recess because of security concerns; it shut off twelve of its own and reported brute-force and password-reset attempts on its account portal with \"no signs of compromise\". Its notices do not name Dataverse, and no source found connects the two. Posts on X with millions of combined views link the outage to AI-detected research fraud or to data being deleted; none offers evidence of either.",
+  "timeline": [
+    {
+      "at": "2026-12-15T01:16:29Z",
+      "event": "The Internet Archive captured the API version address answering normally (HTTP 200, version 6.12.1), so the later redirect to the status page is not its usual behaviour.",
+      "source": "https://web.archive.org/web/20261215011629/https://dataverse.harvard.edu/api/info/version"
+    },
+    {
+      "at": "2026-12-22T08:09:37Z",
+      "event": "Creation time of the newest Harvard Dataverse DOI in DataCite's index as of 2026-12-28; none has been added since.",
+      "source": "https://api.datacite.org/dois?client-id=gdcc.harvard-dv&sort=-created"
+    },
+    {
+      "at": "2026-12-22",
+      "event": "A US open-data project's nightly run failed on a 504 from Harvard Dataverse; it reported 504s still occurring late that morning.",
+      "source": "https://github.com/craigSochocki/receipts-v2/pull/311"
+    },
+    {
+      "at": "2026-12-22T12:40:00",
+      "event": "Harvard's status page (page time, zone not given) says the service is unavailable, is being restored as soon as possible, and will then run at reduced capacity for the winter break.",
+      "source": "https://web.archive.org/web/20261222191553/https://support.dataverse.harvard.edu/status"
+    },
+    {
+      "at": "2026-12-23",
+      "event": "An astronomy software project recorded every Dataverse API path it checked redirecting (301) to the status page.",
+      "source": "https://github.com/TuSKan/astrogo/issues/1382"
+    },
+    {
+      "at": "2026-12-23T17:06:00Z",
+      "event": "FAS Research Computing disables password resets on its account portal (portal.rc.fas.harvard.edu) and says it is investigating. This concerns FASRC's portal, not Dataverse.",
+      "source": "https://status.rc.fas.harvard.edu/"
+    },
+    {
+      "at": "2026-12-23T20:19:00Z",
+      "event": "FASRC reports unauthorised password-reset attempts and brute-force attempts that locked accounts. It says HUIT security tools and its own investigation show no signs of compromise, and that the portal stays down for the winter recess. Dataverse is not mentioned.",
+      "source": "https://status.rc.fas.harvard.edu/"
+    },
+    {
+      "at": "2026-12-23T20:26:00Z",
+      "event": "FAS Research Computing posts that HUIT Security asked all university groups to immediately shut off specific sites during winter recess because of security concerns. Dataverse is not named.",
+      "source": "https://status.rc.fas.harvard.edu/"
+    },
+    {
+      "at": "2026-12-24T12:05:00",
+      "event": "Harvard updates the status page (page time, zone not given): unavailable throughout winter break, gradual restoration expected in the week of 2027-01-04.",
+      "source": "https://support.dataverse.harvard.edu/status"
+    },
+    {
+      "at": "2026-12-27T05:52:28Z",
+      "event": "A widely viewed X post claims Harvard took journals offline as a result of AI finding fraud; it cites no evidence.",
+      "source": "https://x.com/Cernovich/status/2137064047615131801"
+    },
+    {
+      "at": "2026-12-27T14:25:49Z",
+      "event": "An X post by Dr. Isaiah Hankel says Harvard took 'their journals' down after AI found about 10% of its papers fraudulent, and mocks 'winter break' as the reported reason. About 423,000 views by 13:20 UTC on 28 December.",
+      "source": "https://x.com/drisaiahhankel/status/2137193237752271202"
+    },
+    {
+      "at": "2026-12-27T15:35:03Z",
+      "event": "An X post by Mushtaq Bilal says Harvard's repository is down and 'Looks like they are deleting fradulent papers'. About 311,000 views by 13:20 UTC on 28 December.",
+      "source": "https://x.com/MushtaqBilalPhD/status/2137210660740350282"
+    },
+    {
+      "at": "2026-12-27T19:25:40Z",
+      "event": "An X post by DC_Draino says Harvard shut down its research website after AI showed fraudulent data. About 171,000 views and 7,500 reposts by 13:20 UTC on 28 December.",
+      "source": "https://x.com/DC_Draino/status/2137268696641085773"
+    },
+    {
+      "at": "2026-12-28T02:10:00Z",
+      "event": "Watchmen check: homepage, dataset page and search page end at the status page in a browser. No restoration found.",
+      "source": "https://dataverse.harvard.edu/"
+    },
+    {
+      "at": "2026-12-28T06:00:00Z",
+      "event": "ZeroHedge publishes 'Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud'. It embeds the Cernovich post and quotes no Harvard statement.",
+      "source": "https://web.archive.org/web/20261228084707/https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud"
+    },
+    {
+      "at": "2026-12-28T12:44:50Z",
+      "event": "Watchmen browser read of the status page: the notice is the 24 December one, word for word (last updated December 24, 2026, at 12:05 PM). The short banner above it still carries the 22 December wording. A second read at 13:27 UTC found the same.",
+      "source": "https://support.dataverse.harvard.edu/status"
+    },
+    {
+      "at": "2026-12-28T13:03:00Z",
+      "event": "Watchmen read of portal.rc.fas.harvard.edu: a FASRC stand-in page says some older services are down from 12/24 through 1/4 'Due to increased threat of cyber attacks and minimal holiday staffing'. Dataverse is not listed.",
+      "source": "https://portal.rc.fas.harvard.edu/"
+    },
+    {
+      "at": "2026-12-28T13:04:09Z",
+      "event": "DASH, Harvard's open-access repository, loads normally in a browser.",
+      "source": "https://dash.harvard.edu/"
+    },
+    {
+      "at": "2026-12-28T13:29:19Z",
+      "event": "We asked the Internet Archive to capture the FASRC status page and stand-in page, and it did. The same request for the Dataverse status page produced no capture, so the 24 December notice is still not archived.",
+      "source": "https://web.archive.org/web/20261228132919/https://status.rc.fas.harvard.edu/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://support.dataverse.harvard.edu/status",
+      "title": "Status: Service Temporarily Unavailable",
+      "publisher": "Harvard Dataverse Support",
+      "kind": "status-page",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Harvard Dataverse is currently unavailable and will remain so throughout Harvard's winter break. We anticipate a gradual restoration of service during the week of January 4, 2027. We apologize for the inconvenience and thank you for your patience.",
+      "relevance": "Current official notice: outage, duration, expected return. Gives no cause. Page says last updated December 24, 2026, at 12:05 PM."
+    },
+    {
+      "url": "https://web.archive.org/web/20261222191553/https://support.dataverse.harvard.edu/status",
+      "title": "Status page as captured 2026-12-22T19:15:53Z",
+      "publisher": "Internet Archive",
+      "kind": "archive",
+      "published_at": "2026-12-22",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Harvard Dataverse is currently unavailable. We are working to restore service as soon as possible. Once restored, the system will operate in a reduced capacity for the duration of the winter break.",
+      "relevance": "Earlier official wording, marked last updated December 22, 2026, at 12:40 PM. Shows the plan changed by December 24."
+    },
+    {
+      "url": "https://dataverse.harvard.edu/",
+      "title": "Browser and curl checks of dataverse.harvard.edu",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": "2026-12-28T02:10:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": null,
+      "relevance": "2026-12-28 02:06-02:10Z. In a browser the homepage, dataset doi:10.7910/DVN/TJCLKP and a collection search ended at the status page. curl got HTTP 202 (bot challenge) for the homepage and dataset page."
+    },
+    {
+      "url": "https://dataverse.harvard.edu/api/info/version",
+      "title": "curl checks of API, search API and file download",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": "2026-12-28T02:10:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": null,
+      "relevance": "2026-12-28 02:06-02:09Z. /api/info/version and /api/search?q=data returned 301 to the status page; /api/access/datafile/2902710 ended at the status page. That page answers curl with 403, so scripts see 'forbidden'."
+    },
+    {
+      "url": "https://web.archive.org/web/20261215011629/https://dataverse.harvard.edu/api/info/version",
+      "title": "API version address captured 2026-12-15",
+      "publisher": "Internet Archive",
+      "kind": "archive",
+      "published_at": "2026-12-15T01:16:29Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "{\"status\":\"OK\",\"data\":{\"version\":\"6.12.1\",\"build\":\"iqss-1\"}}",
+      "relevance": "The API answered normally a week before the outage, so the redirect is new."
+    },
+    {
+      "url": "https://api.datacite.org/dois?client-id=gdcc.harvard-dv&sort=-created",
+      "title": "DOI records for Harvard Dataverse, newest first",
+      "publisher": "DataCite",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": null,
+      "relevance": "822,734 records still listed; newest was created 2026-12-22T08:09:37Z."
+    },
+    {
+      "url": "https://github.com/craigSochocki/receipts-v2/pull/311",
+      "title": "Pull request on failed Dataverse requests",
+      "publisher": "GitHub, receipts-v2 project",
+      "kind": "social",
+      "published_at": "2026-12-22T16:27:01Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Dataverse was still 504ing on the 2016, 2024 and 2025 records late that morning, so this is a sustained outage, not a hiccup a retry would beat.",
+      "relevance": "Contemporary third-party record of server errors on December 22."
+    },
+    {
+      "url": "https://github.com/TuSKan/astrogo/issues/1382",
+      "title": "The SFD map has a single source, and it is down",
+      "publisher": "GitHub, astrogo project",
+      "kind": "social",
+      "published_at": "2026-12-23T18:30:29Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Every Dataverse API path answers 301 to `https://support.dataverse.harvard.edu/status`.",
+      "relevance": "Dates the API redirect to December 23 or earlier; reports byte-identical copies of two files at NERSC."
+    },
+    {
+      "url": "https://github.com/nikmarch/open-data-duck/issues/1244",
+      "title": "Source upstream unreachable: growthlab_atlas_sitc",
+      "publisher": "GitHub, open-data-duck project",
+      "kind": "social",
+      "published_at": "2026-12-23T11:12:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "HTTP GET error on 'https://dataverse.harvard.edu/api/access/datafile/13685143' (HTTP 403 Forbidden)",
+      "relevance": "File downloads failing for another project; last checked 2026-12-27T21:23:03Z."
+    },
+    {
+      "url": "https://status.rc.fas.harvard.edu/",
+      "title": "FAS Research Computing status page",
+      "publisher": "Harvard FAS Research Computing",
+      "kind": "official",
+      "published_at": "2026-12-24T16:26:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "HUIT Security has requested all university groups to immediately shut off specific sites during winter recess due to security concerns.",
+      "relevance": "Harvard-wide security request, in notices of December 23 and 24. Lists other sites, not Dataverse."
+    },
+    {
+      "url": "https://status.huit.harvard.edu/",
+      "title": "HUIT Service Status Dashboard",
+      "publisher": "Harvard University Information Technology",
+      "kind": "status-page",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "All Systems Operational",
+      "relevance": "Lists DASH, HART, HOLLIS and the Financial and HR Data Warehouses as operational at 2026-12-28T02:07Z; no Dataverse incident seen in the parts read. Points to Dataverse as the affected service."
+    },
+    {
+      "url": "https://bsky.app/profile/harvarddataverse.bsky.social/post/3n5bmbknctc25",
+      "title": "Dataverse newsletter post",
+      "publisher": "Harvard Dataverse on Bluesky",
+      "kind": "official",
+      "published_at": "2026-12-22T17:46:49Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "*Harvard will be closed for Winter break from December 24th to January 1st!",
+      "relevance": "The account's latest post seen; it does not mention the outage."
+    },
+    {
+      "url": "https://github.com/IQSS/dataverse/releases/tag/v6.13.1",
+      "title": "Dataverse 6.13.1 release notes",
+      "publisher": "IQSS / Dataverse Project",
+      "kind": "official",
+      "published_at": "2026-12-21T22:01:41Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "This release contains important security updates.",
+      "relevance": "Security release of the software the day before the outage. The notes do not mention an outage; no source found links them."
+    },
+    {
+      "url": "https://casrai.org/news/harvard-dataverse-offline-january-2027",
+      "title": "Harvard Dataverse offline until January, as Harvard also shuts other research sites over security concerns",
+      "publisher": "CASRAI",
+      "kind": "news",
+      "published_at": "2026-12-27",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "The repository is supported by Harvard Library and HUIT, but neither page says the two events are connected.",
+      "relevance": "Only detailed independent report found. Says the status page gives no cause and nothing supports claims of data deletion."
+    },
+    {
+      "url": "https://x.com/SpringerNature/status/2137283649468846143",
+      "title": "Statement on X",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-27T20:25:05Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "There is no evidence that research records have been impacted.",
+      "relevance": "Springer Nature's account of its separate outage: a cybersecurity incident uncovered December 24. Does not mention Harvard."
+    },
+    {
+      "url": "https://x.com/Cernovich/status/2137064047615131801",
+      "title": "X post",
+      "publisher": "@Cernovich",
+      "kind": "claim",
+      "published_at": "2026-12-27T05:52:28Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "As a result of AI finding the fraud, Harvard has taken many of its journals offline. A cover-up in real time.",
+      "relevance": "Source of a widely viewed fraud claim (about 1.6 million views when read)."
+    },
+    {
+      "url": "https://x.com/ClassicLearner/status/2137080298781475000",
+      "title": "X post",
+      "publisher": "Brett Pike (@ClassicLearner)",
+      "kind": "claim",
+      "published_at": "2026-12-27T06:57:02Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "AI is uncovering pervasive levels of scientific fraud & now Harvard has taken a large number of their journals off-line.",
+      "relevance": "Second post making the same link."
+    },
+    {
+      "url": "https://x.com/JamieAA_Again/status/2137118794401345551",
+      "title": "X post",
+      "publisher": "Jamie Andrews (@JamieAA_Again)",
+      "kind": "claim",
+      "published_at": "2026-12-27T09:30:00Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Are they furiously deleting stuff given the tidal wave of AI fraud detection?",
+      "relevance": "Raises data deletion as a question."
+    },
+    {
+      "url": "https://wltreport.com/2026/12/27/breaking-super-intelligence-exposing-massive-fraud-at-elite-institutions-cancer-research-completely-faked/",
+      "title": "Blog post embedding the X posts",
+      "publisher": "WLT Report",
+      "kind": "claim",
+      "published_at": "2026-12-27",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": null,
+      "relevance": "Repeats the fraud suggestion and quotes the status notice."
+    },
+    {
+      "url": "https://market-ticker.org/akcs-www?singlepost=4379788",
+      "title": "The Market Ticker post",
+      "publisher": "Karl Denninger",
+      "kind": "claim",
+      "published_at": "2026-12-27",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "I'm sure none of it has to do with the discovery of industrial scale scientific fraud.",
+      "relevance": "Sarcastic suggestion linking the Harvard and Springer Nature outages to fraud."
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51069136",
+      "title": "Harvard Dataverse has been taken offline",
+      "publisher": "Hacker News",
+      "kind": "social",
+      "published_at": "2026-12-27T01:34:15Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": null,
+      "relevance": "Community thread on the outage."
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51069331",
+      "title": "Comment by A_D_E_P_T",
+      "publisher": "Hacker News",
+      "kind": "claim",
+      "published_at": "2026-12-27T02:01:55Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "There's rampant speculation -- though only speculation -- that this is due to stuff like this",
+      "relevance": "Commenter suggests 'Bandwidth spike or damage control', labelled speculation."
+    },
+    {
+      "url": "https://bsky.app/profile/pamherd.bsky.social/post/3n5dof3gjl22n",
+      "title": "Bluesky post",
+      "publisher": "@pamherd.bsky.social",
+      "kind": "claim",
+      "published_at": "2026-12-23T13:29:54Z",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Is this an AI thing? I'm worried these repositories won't be able to handle the demand it generates.",
+      "relevance": "Raises AI-driven load as a question."
+    },
+    {
+      "url": "https://agihunt.info/en/p/1a2b36a311d029fb97c459ee81e",
+      "title": "Harvard Dataverse offline until Jan 4 as Springer Nature sites go down over cybersecurity incident",
+      "publisher": "AGI Hunt, summarising X user McDonaghMatthew",
+      "kind": "claim",
+      "published_at": "2026-12-27",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": null,
+      "relevance": "Aggregator page whose visible summary, seen via search, says Dataverse is down following a cybersecurity incident. Original post not read."
+    },
+    {
+      "url": "https://agihunt.info/en/story/1a2b36bb2171d8966c3c9fc54e9",
+      "title": "Harvard Dataverse Outage and Fraud Rumors",
+      "publisher": "AGI Hunt",
+      "kind": "claim",
+      "published_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "Harvard Dataverse went offline after a security incident, fueling viral claims that AI screening found ~10% of Harvard papers fraudulent",
+      "relevance": "Aggregator record of the security-incident and 10% claims."
+    },
+    {
+      "url": "https://shadowrunners.substack.com/p/ai-and-the-research-fraud-crisis",
+      "title": "AI and the research fraud crisis",
+      "publisher": "Shadowrunners (Substack)",
+      "kind": "claim",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "both just suspended operations of and access to their research data ecosystems during the last couple of days, citing security breaches",
+      "relevance": "Says Harvard cited a security breach; the Harvard pages read do not."
+    },
+    {
+      "url": "https://inshorts.com/en/news/harvard-takes-down-site-after-ai-exposes-fake-data-in-nobel-winner-s-research-1798384543278",
+      "title": "Harvard takes down site after AI exposes fake data in Nobel winner's research",
+      "publisher": "Inshorts",
+      "kind": "news",
+      "published_at": "2026-12-27",
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": "X users raised suspicions over the timing",
+      "relevance": "Short news item; the headline implies a sequence, the text reports only suspicion about timing."
+    },
+    {
+      "url": "https://portal.nersc.gov/cfs/cosmo/data/dust/v0_1/maps/SFD_i100_4096_ngp.fits",
+      "title": "SFD dust map, north file",
+      "publisher": "NERSC",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2026-12-28T02:10:00Z",
+      "quote": null,
+      "relevance": "Answered HTTP 200 on 2026-12-28; an alternative copy of one Dataverse file."
+    },
+    {
+      "url": "https://support.dataverse.harvard.edu/status",
+      "title": "Status page, browser reads on 2026-12-28",
+      "publisher": "Harvard Dataverse Support",
+      "kind": "observation",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-28T13:27:36Z",
+      "quote": "Harvard Dataverse is currently unavailable and will remain so throughout Harvard's winter break. We anticipate a gradual restoration of service during the week of January 4, 2027. We apologize for the inconvenience and thank you for your patience. (Last updated: December 24, 2026, at 12:05 PM)",
+      "relevance": "The notice is unchanged since 24 December (read at 12:44 and 13:27 UTC). The banner at the top of the same page reads 'Harvard Dataverse is currently unavailable. We’re working to restore service as soon as possible. Thank you for your patience.', which is the 22 December wording, so the banner was never updated. Plain requests to this page get an Akamai 403; only a browser reads it. The Internet Archive holds one capture, from 22 December."
+    },
+    {
+      "url": "https://status.rc.fas.harvard.edu/",
+      "title": "FASRC status: Portal down (updates of 23 December)",
+      "publisher": "Harvard FAS Research Computing",
+      "kind": "official",
+      "published_at": "2026-12-23T20:19:00Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Several users reported unauthorized password reset attempts on their accounts. FASRC also noted brute force attempts on several systems and user accounts. The high volume of attempts led to account lockouts on filesystems and other services. As per HUIT security tools (Crowdstrike) and FASRC investigation, we see no signs of compromise. However due to this malicious activity, Portal will remain down for the duration of winter recess.",
+      "relevance": "Harvard's own account of a security event on 23 December affecting FASRC's account portal. It does not mention Dataverse. Earlier updates in the same incident: password resets disabled at 5:06 PM UTC; portal taken offline 'to address a security concern' at 5:29 PM UTC. Archived at https://web.archive.org/web/20261228132919/https://status.rc.fas.harvard.edu/"
+    },
+    {
+      "url": "https://status.rc.fas.harvard.edu/",
+      "title": "FASRC status: sites shut off at HUIT Security's request (23 December, 8:35 PM UTC)",
+      "publisher": "Harvard FAS Research Computing",
+      "kind": "official",
+      "published_at": "2026-12-23T20:35:00Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "HUIT Security has requested all university groups to shut off specific sites during winter recess due to security concerns. This includes: portal.rc.fas.harvard.edu spinal.rc.fas.harvard.edu ifx.rc.fas.harvard.edu cas.rc.fas.harvard.edu smms.rc.fas.harvard.edu msprl.rc.fas.harvard.edu These sites and their associated services will remain unavailable for the duration of winter recess (12/24 - 1/4).",
+      "relevance": "One of three notices listing the shut-off sites. The other two (23 December 8:26 PM UTC and 24 December 4:26 PM UTC) add lichtman.rc, faun.rc, nebel.rc, bicepkeck.org, rhoana.rc and minecat.rc: twelve names in all. No Dataverse host appears. Archived at https://web.archive.org/web/20261228132919/https://status.rc.fas.harvard.edu/"
+    },
+    {
+      "url": "https://portal.rc.fas.harvard.edu/",
+      "title": "FASRC stand-in page served on its shut-off portal",
+      "publisher": "Harvard FAS Research Computing",
+      "kind": "official",
+      "published_at": "",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Due to increased threat of cyber attacks and minimal holiday staffing, some older services will be down over the break (from 12/24 through 1/4)",
+      "relevance": "The only Harvard wording found that gives reasons for the recess shutdowns. It covers FASRC's 'older services', not Dataverse, which is run by IQSS, Harvard Library and HUIT. Archived at https://web.archive.org/web/20261228132942/https://portal.rc.fas.harvard.edu/"
+    },
+    {
+      "url": "https://web.archive.org/web/20261228132919/https://status.rc.fas.harvard.edu/",
+      "title": "FASRC status page as captured 2026-12-28T13:29:19Z",
+      "publisher": "Internet Archive",
+      "kind": "archive",
+      "published_at": "2026-12-28T13:29:19Z",
+      "retrieved_at": "2026-12-28T13:30:30Z",
+      "quote": "As per HUIT security tools (Crowdstrike) and FASRC investigation, we see no signs of compromise.",
+      "relevance": "Capture made at our request; it holds the 23 and 24 December notices quoted here."
+    },
+    {
+      "url": "https://web.archive.org/web/20261228132942/https://portal.rc.fas.harvard.edu/",
+      "title": "FASRC stand-in page as captured 2026-12-28T13:29:42Z",
+      "publisher": "Internet Archive",
+      "kind": "archive",
+      "published_at": "2026-12-28T13:29:42Z",
+      "retrieved_at": "2026-12-28T13:30:30Z",
+      "quote": "Due to increased threat of cyber attacks and minimal holiday staffing, some older services will be down over the break",
+      "relevance": "Capture made at our request."
+    },
+    {
+      "url": "https://library.harvard.edu/about/news/2026-12-09/library-services-winter-recess-schedule-2026-2027",
+      "title": "Library Services Winter Recess Schedule 2026–2027",
+      "publisher": "Harvard Library",
+      "kind": "official",
+      "published_at": "2026-12-09",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Library Technology Services will be closed starting Friday, December 25, 2026 through Monday, January 4, 2027.",
+      "relevance": "The recess schedule published on 9 December lists service pauses and does not mention Dataverse (the word does not appear on the page)."
+    },
+    {
+      "url": "https://status.huit.harvard.edu/incidents/pph8skrvhg43",
+      "title": "HUIT incident: Harvard Dataverse Unavailable (February 2026)",
+      "publisher": "Harvard University Information Technology",
+      "kind": "status-page",
+      "published_at": "2026-02-03T11:36:00-05:00",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "HUIT is aware of an issue impacting Harvard Dataverse.",
+      "relevance": "HUIT has listed a Dataverse outage on its dashboard before, in February 2026. On 2026-12-28 the dashboard front page says 'All Systems Operational' and does not mention Dataverse."
+    },
+    {
+      "url": "https://dash.harvard.edu/",
+      "title": "DASH home, browser read",
+      "publisher": "Harvard Library",
+      "kind": "observation",
+      "published_at": "",
+      "retrieved_at": "2026-12-28T13:04:09Z",
+      "quote": "DASH is the central, open-access institutional repository of research by members of the Harvard community.",
+      "relevance": "DASH loads normally in a browser, and our scheduled checks at 02:45 and 12:08 UTC found the same. A plain request gets HTTP 202."
+    },
+    {
+      "url": "https://x.com/drisaiahhankel/status/2137193237752271202",
+      "title": "Post by @drisaiahhankel",
+      "publisher": "Dr. Isaiah Hankel on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T14:25:49Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Harvard takes their journals down after AI finds about 10% of their research papers are fraudulent. Their reported reason for the outage is “winter break“ lol.",
+      "relevance": "The largest single source found for the 10% figure. Read through the fxtwitter mirror. No Wayback capture."
+    },
+    {
+      "url": "https://x.com/MushtaqBilalPhD/status/2137210660740350282",
+      "title": "Post by @MushtaqBilalPhD",
+      "publisher": "Mushtaq Bilal on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T15:35:03Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "And Harvard's repository is also down. Looks like they are deleting fradulent papers.",
+      "relevance": "Deletion claim covering both Harvard and Springer Nature. Read through the fxtwitter mirror. No Wayback capture."
+    },
+    {
+      "url": "https://x.com/DC_Draino/status/2137268696641085773",
+      "title": "Post by @DC_Draino",
+      "publisher": "DC_Draino on X",
+      "kind": "claim",
+      "published_at": "2026-12-27T19:25:40Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Then AI showed some Harvard research papers used fraudulent data. So Harvard shut down its research website.",
+      "relevance": "Read by the research pass in a browser at about 13:05 UTC; our check through the fxtwitter mirror confirmed the second sentence. No Wayback capture."
+    },
+    {
+      "url": "https://x.com/i/trending/2137277186369290469",
+      "title": "AI Flags Issues in 13,000+ Scientific Papers, Sparking Platform Outages",
+      "publisher": "X (trending summary written by Grok)",
+      "kind": "claim",
+      "published_at": "2026-12-27T21:00:00Z",
+      "retrieved_at": "2026-12-28T13:05:00Z",
+      "quote": "Harvard's Dataverse took its datasets offline over the winter break, planning a gradual return in early January 2027, right after the AI flags appeared.",
+      "relevance": "A platform-written summary that presents a sequence of events. Read by the research pass in a browser at 13:05 UTC, when it said 'Last updated 16 hours ago', so the time is approximate; a plain request is refused, so we did not re-read it."
+    },
+    {
+      "url": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
+      "title": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
+      "publisher": "ZeroHedge (byline Tyler Durden)",
+      "kind": "claim",
+      "published_at": "2026-12-28T06:00:00Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "the timing of disruptions to research platforms associated with Harvard and even Nature raises uncomfortable questions",
+      "relevance": "Large-reach pickup of the timing argument. It embeds the Cernovich post and quotes no Harvard statement. Archived at https://web.archive.org/web/20261228084707/https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud"
+    },
+    {
+      "url": "https://www.investmentwatchblog.com/harvards-research-data-goes-dark-until-january-while-ai-investigators-are-hunting-suspicious-science-across-academia/",
+      "title": "Harvard's research data goes dark until January while AI investigators are hunting suspicious science across academia",
+      "publisher": "Investment Watch Blog",
+      "kind": "claim",
+      "published_at": "2026-12-27",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "On December 23, Harvard reported unauthorized password-reset attempts and brute-force activity targeting accounts.",
+      "relevance": "Attributes FASRC's portal notice to 'Harvard' in general and sets it beside the Dataverse outage without stating a link."
+    },
+    {
+      "url": "https://sachsuno.com/harvard-dataverse-springer-nature-outage-x-cover-up-claims-ai-fraud/",
+      "title": "X Says Harvard Took Its Journals Offline to Hide AI-Found Fraud — but the Outage Is a Data Repository, and Harvard Has Not Said Why It Is Down",
+      "publisher": "SachSuno",
+      "kind": "news",
+      "published_at": "2026-12-28T01:11:34Z",
+      "retrieved_at": "2026-12-28T13:20:00Z",
+      "quote": "Harvard has not explained why a repository used worldwide is set to be down for at least about two weeks.",
+      "relevance": "Independent write-up of the X claims that reaches the same finding as this record: no cause stated by Harvard."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Harvard took its 'journals' offline as a result of AI finding research fraud, as a cover-up.",
+      "made_by": "@Cernovich on X; similar post by Brett Pike (@ClassicLearner, https://x.com/ClassicLearner/status/2137080298781475000)",
+      "url": "https://x.com/Cernovich/status/2137064047615131801",
+      "made_at": "2026-12-27T05:52:28Z",
+      "evidence_offered": "none given",
+      "corroboration": "None found. Harvard's status page (https://support.dataverse.harvard.edu/status) announces the outage and expected return but gives no cause. The affected service is a research data repository, not a set of journals. CASRAI reports the fraud claim has no support in the public record (https://casrai.org/news/harvard-dataverse-offline-january-2027). Picked up by ZeroHedge on 28 December, which presents it as an allegation and quotes no Harvard statement (https://web.archive.org/web/20261228084707/https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud). No new evidence for or against as of 13:30 UTC on 28 December.",
+      "reach": "About 2.6 million views, 12,100 reposts and 73,200 likes at 13:20 UTC on 28 December (fxtwitter mirror), up from about 1.6 million views at 02:10 UTC. The similar post by @ClassicLearner had about 258,000 views at about 12:55 UTC."
+    },
+    {
+      "claim": "Harvard may be deleting data in response to AI fraud detection (posed as a question).",
+      "made_by": "Jamie Andrews (@JamieAA_Again) on X; repeated by WLT Report (https://wltreport.com/2026/12/27/breaking-super-intelligence-exposing-massive-fraud-at-elite-institutions-cancer-research-completely-faked/)",
+      "url": "https://x.com/JamieAA_Again/status/2137118794401345551",
+      "made_at": "2026-12-27T09:30:00Z",
+      "evidence_offered": "The status notice, which WLT Report shows with the post; nothing about deletion",
+      "corroboration": "None found for deletion. The notice says service is expected to return (https://support.dataverse.harvard.edu/status). DataCite still lists 822,734 records (https://api.datacite.org/dois?client-id=gdcc.harvard-dv&sort=-created), but those are descriptions and do not show the state of the files. Larger restatements now exist (Mushtaq Bilal, about 311,000 views: https://x.com/MushtaqBilalPhD/status/2137210660740350282). Still no evidence of deletion as of 28 December.",
+      "reach": "About 107,000 views, 1,000 reposts and 3,500 likes at 13:09 UTC on 28 December."
+    },
+    {
+      "claim": "AI screening flagged about 10% of Harvard papers as fraudulent before the outage.",
+      "made_by": "X users summarised by AGI Hunt (iamfakhrealam, AccBalanced)",
+      "url": "https://agihunt.info/en/story/1a2b36bb2171d8966c3c9fc54e9",
+      "made_at": "2026-12-27/2026-12-28",
+      "evidence_offered": "none visible in the aggregator summary; the original posts were not read",
+      "corroboration": "none found The largest source found for the 10% figure is Dr. Isaiah Hankel's X post (https://x.com/drisaiahhankel/status/2137193237752271202, about 423,000 views), which gives no source for it. The research pass read AGI Hunt's 28 December daily page as saying the claim 'is not confirmed by the university' (https://agihunt.info/en/daily/2026-12-28); our later request for that page got HTTP 403, so the wording was not re-read."
+    },
+    {
+      "claim": "The outage followed a cybersecurity incident or breach at Harvard Dataverse.",
+      "made_by": "X user McDonaghMatthew via AGI Hunt; Shadowrunners on Substack (https://shadowrunners.substack.com/p/ai-and-the-research-fraud-crisis)",
+      "url": "https://agihunt.info/en/p/1a2b36a311d029fb97c459ee81e",
+      "made_at": "2026-12-27",
+      "evidence_offered": "none visible; the Substack post says Harvard cited a security breach but gives no quotation",
+      "corroboration": "No Harvard page read says this of Dataverse. Harvard's status page (https://support.dataverse.harvard.edu/status) announces the outage and expected return but gives no cause. Related but not shown to be connected: the HUIT Security request to shut off specific sites (https://status.rc.fas.harvard.edu/) and the Dataverse 6.13.1 security release of December 21 (https://github.com/IQSS/dataverse/releases/tag/v6.13.1). The only Harvard security statements found concern FAS Research Computing, not Dataverse: its portal notice reports password-reset and brute-force attempts and 'no signs of compromise' (https://status.rc.fas.harvard.edu/), and its stand-in page cites 'increased threat of cyber attacks and minimal holiday staffing' for shutting 'some older services' (https://portal.rc.fas.harvard.edu/). Investment Watch Blog attributes the portal notice to 'Harvard' and sets it beside the Dataverse outage without stating a link. HUIT's dashboard front page says 'All Systems Operational' on 28 December."
+    },
+    {
+      "claim": "The Harvard and Springer Nature outages share a cause tied to the discovery of scientific fraud.",
+      "made_by": "Karl Denninger, The Market Ticker (sarcastic)",
+      "url": "https://market-ticker.org/akcs-www?singlepost=4379788",
+      "made_at": "2026-12-27",
+      "evidence_offered": "none given beyond the timing",
+      "corroboration": "None found. Dataverse errors were recorded on December 22 (https://github.com/craigSochocki/receipts-v2/pull/311), two days before the date Springer Nature gives for uncovering its incident (https://x.com/SpringerNature/status/2137283649468846143). Springer Nature attributes its outage to a cybersecurity incident and does not mention Harvard."
+    },
+    {
+      "claim": "The outage reflects AI-driven traffic or demand (posed as a question or speculation).",
+      "made_by": "@pamherd.bsky.social; a Hacker News commenter (https://news.ycombinator.com/item?id=51069331)",
+      "url": "https://bsky.app/profile/pamherd.bsky.social/post/3n5dof3gjl22n",
+      "made_at": "2026-12-23T13:29:54Z",
+      "evidence_offered": "The reduced-capacity wording in the first status notice",
+      "corroboration": "None found for this outage. The first notice did mention reduced capacity (https://web.archive.org/web/20261222191553/https://support.dataverse.harvard.edu/status) but did not say why."
+    },
+    {
+      "claim": "Harvard took 'their journals' down after AI found about 10% of its research papers fraudulent; 'winter break' is a pretext.",
+      "made_by": "Dr. Isaiah Hankel (@drisaiahhankel) on X",
+      "url": "https://x.com/drisaiahhankel/status/2137193237752271202",
+      "made_at": "2026-12-27T14:25:49Z",
+      "reach": "About 423,000 views, 2,400 reposts and 13,300 likes at 13:20 UTC on 28 December (fxtwitter mirror).",
+      "evidence_offered": "An attached image, which we did not examine. No source given for the 10% figure.",
+      "corroboration": "None found for the 10% figure or for the motive. The affected service is a data repository, not journals. Harvard's notice does not give winter break as a cause; it says the service 'will remain so throughout Harvard's winter break' (https://support.dataverse.harvard.edu/status)."
+    },
+    {
+      "claim": "Harvard (and Springer Nature) appear to be deleting fraudulent papers.",
+      "made_by": "Mushtaq Bilal (@MushtaqBilalPhD) on X",
+      "url": "https://x.com/MushtaqBilalPhD/status/2137210660740350282",
+      "made_at": "2026-12-27T15:35:03Z",
+      "reach": "About 311,000 views, 783 reposts and 2,638 likes at 13:20 UTC on 28 December (fxtwitter mirror).",
+      "evidence_offered": "Screenshots of the two outages; nothing about deletion.",
+      "corroboration": "None found. Harvard's notice expects service to return in the week of 2027-01-04 (https://support.dataverse.harvard.edu/status). Dataset descriptions are still held at DataCite, but those do not show the state of the files. Nothing can be compared until the site is back."
+    },
+    {
+      "claim": "After AI showed some Harvard papers used fraudulent data, Harvard shut down its research website.",
+      "made_by": "DC_Draino (@DC_Draino) on X",
+      "url": "https://x.com/DC_Draino/status/2137268696641085773",
+      "made_at": "2026-12-27T19:25:40Z",
+      "reach": "About 171,000 views, 7,500 reposts and 20,200 likes at 13:20 UTC on 28 December (fxtwitter mirror).",
+      "evidence_offered": "An attached image, which we did not examine; otherwise the order of events.",
+      "corroboration": "None found for a link. Server errors at Harvard Dataverse were recorded on 22 December (https://github.com/craigSochocki/receipts-v2/pull/311). We did not establish whether the AI-fraud posts about Harvard began before or after that date."
+    },
+    {
+      "claim": "Harvard Dataverse took its datasets offline 'right after the AI flags appeared'.",
+      "made_by": "X's trending summary, written by Grok and labelled a summary of posts on X",
+      "url": "https://x.com/i/trending/2137277186369290469",
+      "made_at": "about 2026-12-27T21:00Z",
+      "reach": "Shown on X's trending page; related trending stories listed 82,200, 16,900 and 7,900 posts at 13:05 UTC on 28 December.",
+      "evidence_offered": "none given",
+      "corroboration": "No source found for the sequence. Dataverse errors were recorded on 22 December (https://github.com/craigSochocki/receipts-v2/pull/311). The page itself says 'Grok can make mistakes, verify its outputs.'"
+    }
+  ],
+  "content_availability": "Datasets and files cannot be reached through Harvard Dataverse; DOI links lead back to the offline site. Descriptions remain readable at DataCite (for example https://api.datacite.org/dois/10.7910/dvn/tjclkp), and some files have copies elsewhere (for example https://portal.nersc.gov/cfs/cosmo/data/dust/v0_1/maps/SFD_i100_4096_ngp.fits).",
+  "open_questions": [
+    "What caused the 504 errors on 2026-12-22, and whether the site failed or was deliberately taken down.",
+    "Why the plan changed between December 22 (restore soon at reduced capacity) and December 24 (offline through the break).",
+    "Whether HUIT Security's request to shut off specific sites covered Dataverse.",
+    "Whether the December 21 Dataverse security release is related.",
+    "Whether any data or accounts were affected; no Harvard statement on this was found.",
+    "No Harvard Crimson, Inside Higher Ed, Retraction Watch or Scholarly Kitchen coverage turned up in web searches. Reddit could not be searched directly.",
+    "The Internet Archive holds no capture of the 24 December status notice. Our capture request on 2026-12-28 produced none (plain requests to that page get an Akamai 403), so the notice's wording rests on our own browser reads.",
+    "Whether the 'reduced capacity' plan in the 22 December notice still applies once service returns; the 24 December notice speaks only of 'gradual restoration'.",
+    "Whether the outage was planned. Harvard Library's 9 December recess schedule does not mention Dataverse, and no source says either way.",
+    "Whether FASRC's stated reasons for its own shutdowns ('increased threat of cyber attacks and minimal holiday staffing') applied to Dataverse, which FASRC does not run. No source says.",
+    "No statement on the outage was found on 28 December from IQSS, Harvard Library, HUIT, the Harvard Dataverse or Dataverse Project accounts, the dataverse-community group or the IQSS GitHub projects, and no coverage in The Harvard Crimson, Retraction Watch or The Scholarly Kitchen (on break since 18 December)."
+  ],
+  "reviewed_at": "2026-12-28T13:38:06Z"
+}

@@ -1,0 +1,631 @@
+[
+  {
+    "slug": "university-of-cambridge-2026-12",
+    "title": "Apollo repository answering 503 on and off; no reason found",
+    "operator": "University of Cambridge",
+    "hosts": [
+      "www.repository.cam.ac.uk"
+    ],
+    "unaffected_hosts": [
+      "api.repository.cam.ac.uk"
+    ],
+    "target_slugs": [
+      "cambridge-apollo"
+    ],
+    "status": "partial",
+    "started_at": "2026-12-28T02:45:18Z",
+    "ended_at": null,
+    "stated_reason": null,
+    "stated_reason_quote": null,
+    "stated_reason_source": null,
+    "reason_basis": "none",
+    "summary": "Apollo, the University of Cambridge's repository at www.repository.cam.ac.uk, answered HTTP 503 to both of our checks at 02:45 and 02:55 UTC on 2026-12-28. Since then it has answered on and off: the 12:08 UTC check got the normal page, but 10 of 22 direct requests for the home page between 12:34 and 13:23 UTC got the same 503 after about 10 seconds, and the other 12 got the normal page after 11 to 13 seconds. Its API at api.repository.cam.ac.uk answered normally in under a second each time. The 503 page is a generic server message and gives no reason or return time. Apollo's service-level page says routine maintenance is announced on the home page in advance; the home page carried no such notice. No announcement or report about this was found.",
+    "timeline": [
+      {
+        "at": "2026-12-04T00:22:58Z",
+        "event": "Internet Archive captured the homepage answering HTTP 200.",
+        "source": "https://web.archive.org/web/20261204002258/https://www.repository.cam.ac.uk/"
+      },
+      {
+        "at": "2026-12-28T02:45:18Z",
+        "event": "First Watchmen check to see the 503.",
+        "source": "https://www.repository.cam.ac.uk/"
+      },
+      {
+        "at": "2026-12-28T02:55:20Z",
+        "event": "Second Watchmen check: 503 again.",
+        "source": "https://www.repository.cam.ac.uk/"
+      },
+      {
+        "at": "2026-12-28T12:08:51Z",
+        "event": "Watchmen check: the home page answered 200 with the normal 'Apollo :: Home' page.",
+        "source": "https://www.repository.cam.ac.uk/"
+      },
+      {
+        "at": "2026-12-28T12:34:34Z",
+        "event": "Direct requests show the site answering on and off. Between 12:34 and 13:23 UTC, 10 of 22 requests for the home page got '503 Service Unavailable' after about 10.4 s; the other 12 got the normal page after 11 to 13 s. The API root answered 200 in under 1 s every time it was asked (9 requests).",
+        "source": "https://www.repository.cam.ac.uk/"
+      },
+      {
+        "at": "2026-12-28T13:20:56Z",
+        "event": "Watchmen check recorded the site as up (one request succeeded); direct requests at 13:22 and 13:23 UTC still got 503 twice in six tries.",
+        "source": "https://www.repository.cam.ac.uk/"
+      },
+      {
+        "at": "2026-12-28T13:32:41Z",
+        "event": "The University's IT service status portal sent a headless browser to a University sign-in page, so it could not be read.",
+        "source": "https://help.it.cam.ac.uk/portal/servicestatus"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.repository.cam.ac.uk/",
+        "title": "503 Service Unavailable",
+        "publisher": "University of Cambridge",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "503 Service Unavailable No server is available to handle this request.",
+        "relevance": "What the site itself says."
+      },
+      {
+        "url": "https://web.archive.org/web/20261204002258/https://www.repository.cam.ac.uk/",
+        "title": "Archived homepage, HTTP 200",
+        "publisher": "Internet Archive",
+        "kind": "archive",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "(capture index: 20261204002258 200)",
+        "relevance": "Latest capture found; the site answered normally on 2026-12-04."
+      },
+      {
+        "url": "https://www.repository.cam.ac.uk/",
+        "title": "Apollo :: Home (direct requests, 12:34 to 13:23 UTC)",
+        "publisher": "Watchmen",
+        "kind": "observation",
+        "published_at": "2026-12-28T12:37:05Z",
+        "retrieved_at": "2026-12-28T13:23:31Z",
+        "quote": "Apollo is the institutional repository of the University of Cambridge, managed by the Open Research Systems team based in Cambridge University Library.",
+        "relevance": "What the home page says when it answers. 12 of 22 requests got this page; 10 got the 503 quoted above. The page carried no maintenance banner."
+      },
+      {
+        "url": "https://api.repository.cam.ac.uk/server/api",
+        "title": "Apollo REST API root",
+        "publisher": "University of Cambridge",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28T13:34:00Z",
+        "quote": "\"dspaceName\" : \"Apollo - University of Cambridge Repository\"",
+        "relevance": "The API answered 200 in under 1 s on every request while the web pages answered on and off. It also reports \"dspaceVersion\" : \"DSpace 8.1\"."
+      },
+      {
+        "url": "https://www.repository.cam.ac.uk/info/service-level",
+        "title": "Service level",
+        "publisher": "Apollo, University of Cambridge",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28T13:31:50Z",
+        "quote": "There is no regular scheduled maintenance period, with all routine maintenance announced on the service home page in advance.",
+        "relevance": "The operator's standing statement on maintenance and availability, not a statement about this outage. The same page says: 'Target availability is 99% measured over a year, excluding planned maintenance periods.' Our first request for this page also got the 503."
+      },
+      {
+        "url": "https://help.it.cam.ac.uk/portal/servicestatus",
+        "title": "IT service status portal (sign-in page)",
+        "publisher": "University Information Services, University of Cambridge",
+        "kind": "status-page",
+        "published_at": "",
+        "retrieved_at": "2026-12-28T13:32:41Z",
+        "quote": "Sign in Can’t access your account? For help, please contact the UIS Service Desk at servicedesk@uis.cam.ac.uk",
+        "relevance": "The status portal needs a University sign-in, so we could not see whether it lists an incident for Apollo. status.uis.cam.ac.uk redirects to the same portal."
+      }
+    ],
+    "claims": [],
+    "content_availability": "",
+    "open_questions": [
+      "Why the repository's pages fail on and off, and when they will be stable; no operator statement found.",
+      "When the 503s began (between 2026-12-04 and 2026-12-28). The Internet Archive's index lists no capture after 2026-12-04.",
+      "Whether the University IT service status portal lists an incident. help.it.cam.ac.uk answered 403 in the first pass and sent a browser to a University sign-in page in the second, so it was not read.",
+      "Whether the team's accounts (@CamOpenAccess, @CamOpenData on X) have posted anything; X could not be read, and no Bluesky accounts under those names were found. No notice was found on the Open Research or Cambridge University Libraries sites.",
+      "Whether the web front end is timing out while the API behind it is healthy. The steady 10.4 s before each 503 and the fast API suggest that; this is our reading of the timings, not something Cambridge has said."
+    ],
+    "reviewed_at": "2026-12-28T13:38:06Z"
+  },
+  {
+    "slug": "cirad-2026-12",
+    "title": "CIRAD Dataverse reset our connections twice on 28 December, then answered",
+    "operator": "CIRAD",
+    "hosts": [
+      "dataverse.cirad.fr"
+    ],
+    "unaffected_hosts": [],
+    "target_slugs": [
+      "cirad-dataverse"
+    ],
+    "status": "resolved",
+    "started_at": "2026-12-28T02:45:18Z",
+    "ended_at": "2026-12-28T13:25:24Z",
+    "stated_reason": null,
+    "stated_reason_quote": null,
+    "stated_reason_source": null,
+    "reason_basis": "none",
+    "summary": "CIRAD Dataverse reset or timed out TLS connections from our machine twice on 2026-12-28: at about 02:45 to 02:50 UTC, and again in every check from 12:08 to 13:23 UTC. Each time it then answered with a short JavaScript redirect check, and a headless browser rendered the normal repository front page (at about 02:52 and at 13:27 UTC). During the second spell a fetch from another network got a page with no visible text from the home page and no answer from the API address within 30 seconds, so we cannot say whether the site was unreachable for others. No notice about an outage or maintenance was found on the site, on www.cirad.fr or in searches. Whether the cause was the server, the network or bot filtering is not known.",
+    "timeline": [
+      {
+        "at": "2026-12-28T02:45:18Z",
+        "event": "Watchmen check: connection reset during TLS.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2026-12-28T02:52:00Z",
+        "event": "Front page rendered in headless Chromium.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2026-12-28T02:55:20Z",
+        "event": "Watchmen check: answered 200.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2026-12-28T12:08:51Z",
+        "event": "Watchmen check: connection reset during TLS again. The checks at 12:33 and 13:20 UTC got the same.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2026-12-28T12:35:00Z",
+        "event": "Direct requests: the home page connection timed out after 25 s and the API address was reset during TLS, while plain HTTP on port 80 answered 301 at once.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2026-12-28T12:45:00Z",
+        "event": "A fetch from another network (time approximate) got a page with no visible text from the home page and no data from the API address within 30 s. The same network loaded www.cirad.fr normally.",
+        "source": "https://dataverse.cirad.fr/api/info/version"
+      },
+      {
+        "at": "2026-12-28T13:24:45Z",
+        "event": "A request for the home page was reset during TLS; requests made in the following seconds answered 200.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2026-12-28T13:25:24Z",
+        "event": "From here, eight rounds of requests over 40 s all answered 200 (home page and API address) with a 222-byte JavaScript redirect check.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2026-12-28T13:27:10Z",
+        "event": "Front page rendered in headless Chromium, titled 'CIRAD Dataverse' and listing 1,032 datasets.",
+        "source": "https://dataverse.cirad.fr/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://dataverse.cirad.fr/",
+        "title": "CIRAD Dataverse",
+        "publisher": "CIRAD",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "CIRAD Dataverse (L'entrepôt institutionnel des données de la recherche du CIRAD)",
+        "relevance": "Front page rendered in headless Chromium at about 02:52 UTC."
+      },
+      {
+        "url": "https://dataverse.cirad.fr/",
+        "title": "JavaScript redirect check served to plain requests",
+        "publisher": "CIRAD",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28T13:26:05Z",
+        "quote": "This website requires JS enabled and cookies",
+        "relevance": "What a plain request gets when the site answers: a 222-byte page that redirects by script. It is not the repository's own content; the front page appears only in a browser."
+      },
+      {
+        "url": "https://dataverse.cirad.fr/",
+        "title": "CIRAD Dataverse front page in headless Chromium, 13:27 UTC",
+        "publisher": "CIRAD",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28T13:27:10Z",
+        "quote": "CIRAD Dataverse (L'entrepôt institutionnel des données de la recherche du CIRAD) Metrics 330,543 Downloads",
+        "relevance": "The repository's own front page, rendered after the second spell of resets. The page also lists 'Datasets (1,032)'. No maintenance or outage banner."
+      },
+      {
+        "url": "https://dataverse.cirad.fr/api/info/version",
+        "title": "API address fetched from another network",
+        "publisher": "Watchmen (web fetch tool)",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "No data for 30s. The site or this network isn't answering.",
+        "relevance": "The fetch tool's own error text, not a server response. The same tool reported the home page as empty, which is what the script-only redirect check would look like to it; that reading is ours."
+      },
+      {
+        "url": "https://www.cirad.fr/",
+        "title": "CIRAD home page",
+        "publisher": "CIRAD",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28T13:31:50Z",
+        "quote": "CIRAD, la recherche agronomique pour le développement durable des régions tropicales et méditerranéennes.",
+        "relevance": "CIRAD's main site is up and its home page carries no maintenance or closure notice. From our machine it fails a default TLS 1.3 handshake ('tlsv1 alert decode error') but answers 200 when the request is limited to TLS 1.2, and it loaded normally from another network."
+      },
+      {
+        "url": "https://www.cirad.fr/en/work-with-us/open-science/cirad-open-infrastructures/dataverse",
+        "title": "Dataverse",
+        "publisher": "CIRAD",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28T13:31:55Z",
+        "quote": "Institutional repository of research data relating to the life sciences, social sciences and engineering",
+        "relevance": "CIRAD's page about the service describes it as current and carries no notice."
+      }
+    ],
+    "claims": [],
+    "content_availability": "",
+    "open_questions": [
+      "Cause of the reset connections, and whether they reached other visitors or only our address.",
+      "www.cirad.fr failed TLS from our machine at 02:52 UTC (alert decode error). Partly explained at 13:24 UTC: the same request answers 200 when limited to TLS 1.2, so this is a TLS 1.3 handshake problem between our client (OpenSSL 4.1.1) and that server, not an outage. Which side is at fault is not known.",
+      "CIRAD's social accounts were not read. The Internet Archive's index lists no successful capture of the site since 2026-12-05, so it does not show whether others reached it."
+    ],
+    "reviewed_at": "2026-12-28T13:38:06Z"
+  },
+  {
+    "slug": "pennsylvania-state-university-2026-03",
+    "title": "CiteSeerX service ended; addresses redirect to the Wayback Machine",
+    "operator": "Pennsylvania State University",
+    "hosts": [
+      "citeseerx.ist.psu.edu"
+    ],
+    "unaffected_hosts": [],
+    "target_slugs": [
+      "citeseerx"
+    ],
+    "status": "not-an-outage",
+    "started_at": "2026-03-01",
+    "ended_at": null,
+    "stated_reason": null,
+    "stated_reason_quote": null,
+    "stated_reason_source": null,
+    "reason_basis": "none",
+    "summary": "CiteSeerX is no longer running as a search service: citeseerx.ist.psu.edu redirects to a Wayback Machine copy of its own homepage. The redirect was in place by 2026-03-01 (Internet Archive capture) and was reported on the project's GitHub issue tracker on 2026-03-15. On 2026-06-20 an account named lamps-director replied there that CiteSeerX is working with Internet Archive and Amazon to move the full text to permanent locations. No official Penn State announcement of the closure or its reason was found. Treating this as a permanent closure rests on that reply, the standing redirect and Wikipedia.",
+    "timeline": [
+      {
+        "at": "2026-03-01T10:57:07Z",
+        "event": "Internet Archive capture shows the homepage redirecting to the Wayback Machine.",
+        "source": "https://web.archive.org/web/20260301105707/https://citeseerx.ist.psu.edu/"
+      },
+      {
+        "at": "2026-03-15T20:54:49Z",
+        "event": "Redirect reported on GitHub.",
+        "source": "https://github.com/SeerLabs/CiteSeerX/issues/87"
+      },
+      {
+        "at": "2026-06-20T01:01:30Z",
+        "event": "Reply says the full text is being migrated to permanent locations.",
+        "source": "https://github.com/SeerLabs/CiteSeerX/issues/87#issuecomment-4755782904"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://citeseerx.ist.psu.edu/",
+        "title": "Redirect from citeseerx.ist.psu.edu",
+        "publisher": "Pennsylvania State University",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "HTTP 301 Location: https://web.archive.org/web/20251230112235/https://citeseerx.ist.psu.edu//",
+        "relevance": "What the server does now."
+      },
+      {
+        "url": "https://github.com/SeerLabs/CiteSeerX/issues/87",
+        "title": "All CiteSeerX URLs redirect to the Wayback Machine (issue #87)",
+        "publisher": "GitHub user dgelessus",
+        "kind": "social",
+        "published_at": "2026-03-15",
+        "retrieved_at": "2026-12-28",
+        "quote": "apparently all CiteSeerX URLs (under https://citeseerx.ist.psu.edu/ or https://csxstatic.ist.psu.edu/) redirect to a Wayback Machine page",
+        "relevance": "Earliest report found."
+      },
+      {
+        "url": "https://github.com/SeerLabs/CiteSeerX/issues/87#issuecomment-4755782904",
+        "title": "Reply on issue #87",
+        "publisher": "GitHub account lamps-director",
+        "kind": "social",
+        "published_at": "2026-06-20",
+        "retrieved_at": "2026-12-28",
+        "quote": "CiteSeerX is working with Internet Archive and Amazon to migrate the full text to permanent locations. Our process is slow due to limited time and resources, but we plan to make all PDFs available on the Wayback Machine. We thank you all for using our service in the past years.",
+        "relevance": "Appears to speak for the maintainers; the account's role is not verified."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/CiteSeerX",
+        "title": "CiteSeerX",
+        "publisher": "Wikipedia",
+        "kind": "news",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "As of 2026, CiteseerX is closed down due to the lack of funding and support from Penn State.",
+        "relevance": "Third-party statement of closure; no citation attached to this sentence."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "CiteSeerX closed for lack of funding and support from Penn State.",
+        "made_by": "Wikipedia article (unnamed editor)",
+        "url": "https://en.wikipedia.org/wiki/CiteSeerX",
+        "made_at": "2026",
+        "reach": "Wikipedia article",
+        "evidence_offered": "none given",
+        "corroboration": "None found. The maintainer reply mentions limited time and resources for the migration, not a reason for closing."
+      }
+    ],
+    "content_availability": "Partly in the Wayback Machine; reporters say many pages were not saved or do not work there.",
+    "open_questions": [
+      "Whether Penn State or the maintainers ever announced the end of the service and why.",
+      "Exact date the redirect began (by 2026-03-01).",
+      "Whether the PDF migration has finished."
+    ],
+    "reviewed_at": "2026-12-28T02:53:56Z"
+  },
+  {
+    "slug": "dart-europe-ucl-2025-02",
+    "title": "DART-Europe E-theses Portal closed permanently in February 2025",
+    "operator": "DART-Europe / UCL",
+    "hosts": [
+      "www.dart-europe.org"
+    ],
+    "unaffected_hosts": [],
+    "target_slugs": [
+      "dart-europe"
+    ],
+    "status": "not-an-outage",
+    "started_at": "2025-02-03",
+    "ended_at": null,
+    "stated_reason": null,
+    "stated_reason_quote": null,
+    "stated_reason_source": null,
+    "reason_basis": "none",
+    "summary": "The DART-Europe E-theses Portal has closed. UCL's notice says it was closed down permanently on Monday 3 February 2025, and www.dart-europe.org redirects to that notice. The notice gives no reason. The live UCL page showed us a bot check, so the text was read from an Internet Archive capture.",
+    "timeline": [
+      {
+        "at": "2025-02-03",
+        "event": "Portal closed permanently.",
+        "source": "https://www.ucl.ac.uk/library/dart-europe-e-theses-portal-has-closed-down"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ucl.ac.uk/library/dart-europe-e-theses-portal-has-closed-down",
+        "title": "The DART-Europe e-theses portal has closed down",
+        "publisher": "UCL Library Services",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "Please note that the DART-Europe e-theses portal was closed down permanently on Monday 03 February 2025.",
+        "relevance": "Operator's closure notice (text read via the archive capture below)."
+      },
+      {
+        "url": "https://web.archive.org/web/20251231191428/https://www.ucl.ac.uk/library/dart-europe-e-theses-portal-has-closed-down",
+        "title": "Archived closure notice",
+        "publisher": "Internet Archive",
+        "kind": "archive",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "Electronic research theses can be found in several general open access aggregators, below, and in institutions' individual open access repositories.",
+        "relevance": "Capture that was read."
+      }
+    ],
+    "claims": [],
+    "content_availability": "UCL's notice points to BASE, CORE, NDLTD and institutions' own repositories.",
+    "open_questions": [
+      "Why the portal was closed."
+    ],
+    "reviewed_at": "2026-12-28T02:53:56Z"
+  },
+  {
+    "slug": "us-dtic-2026",
+    "title": "DTIC apps.dtic.mil showing a scheduled maintenance page for months",
+    "operator": "US Defense Technical Information Center",
+    "hosts": [
+      "apps.dtic.mil"
+    ],
+    "unaffected_hosts": [
+      "discover.dtic.mil"
+    ],
+    "target_slugs": [
+      "dtic"
+    ],
+    "status": "ongoing",
+    "started_at": null,
+    "ended_at": null,
+    "stated_reason": "Scheduled maintenance to improve services; public search offline while performance is enhanced. No return date.",
+    "stated_reason_quote": "We are currently performing scheduled maintenance to improve our services.",
+    "stated_reason_source": "https://apps.dtic.mil/landingpage/maint.html",
+    "reason_basis": "official",
+    "summary": "apps.dtic.mil, which served DTIC's technical reports, redirects to a page saying DTIC is performing scheduled maintenance and will be back shortly, with no date. The same maintenance page was captured by the Internet Archive as early as 2026-07-24, so the notice has been in use for months. DTIC's main site separately says public search of DoW S&T reports is offline while they enhance performance. Wikipedia dates the loss of public search to late July or early August 2026 and of file access to late August or early September.",
+    "timeline": [
+      {
+        "at": "2026-07-24T16:03:39Z",
+        "event": "Maintenance page first captured.",
+        "source": "https://web.archive.org/web/20260724160339/https://apps.dtic.mil/landingpage/maint.html"
+      },
+      {
+        "at": "2026-12-28T02:45:18Z",
+        "event": "Watchmen sees apps.dtic.mil redirecting to the maintenance page.",
+        "source": "https://apps.dtic.mil/landingpage/maint.html"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://apps.dtic.mil/landingpage/maint.html",
+        "title": "Under Maintenance",
+        "publisher": "Defense Technical Information Center",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "Our Site is Getting an Upgrade We'll be back shortly! We are currently performing scheduled maintenance to improve our services.",
+        "relevance": "Operator's notice."
+      },
+      {
+        "url": "https://discover.dtic.mil/",
+        "title": "DTIC homepage",
+        "publisher": "Defense Technical Information Center",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "DoW S&T Reports Public Search is offline while we enhance performance.",
+        "relevance": "Operator statement about public search."
+      },
+      {
+        "url": "https://web.archive.org/web/20260724160339/https://apps.dtic.mil/landingpage/maint.html",
+        "title": "First capture found of the maintenance page",
+        "publisher": "Internet Archive",
+        "kind": "archive",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "(capture index: 20260724160339 200)",
+        "relevance": "Shows the page existed by 2026-07-24."
+      },
+      {
+        "url": "https://web.archive.org/web/20261224152021/https://apps.dtic.mil/landingpage/maint.html",
+        "title": "Archived maintenance page",
+        "publisher": "Internet Archive",
+        "kind": "archive",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "We'll be back shortly!",
+        "relevance": "Recent capture."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Defense_Technical_Information_Center",
+        "title": "Defense Technical Information Center",
+        "publisher": "Wikipedia",
+        "kind": "news",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "As of early December 2026 both of these remain offline with no public timeline for their restoration.",
+        "relevance": "Third-party timeline; the sentence is marked citation needed."
+      }
+    ],
+    "claims": [],
+    "content_availability": "discover.dtic.mil answers and offers CAC/PIV sign-in to the DTIC Gateway for eligible users.",
+    "open_questions": [
+      "When apps.dtic.mil first began redirecting to the maintenance page.",
+      "Whether public access will be restored, and when."
+    ],
+    "reviewed_at": "2026-12-28T02:53:56Z"
+  },
+  {
+    "slug": "goettingen-eresearch-alliance-2026-12",
+    "title": "GRO.data showing a maintenance page; no end time",
+    "operator": "Goettingen eResearch Alliance",
+    "hosts": [
+      "data.goettingen-research-online.de"
+    ],
+    "unaffected_hosts": [],
+    "target_slugs": [
+      "goettingen-research-online"
+    ],
+    "status": "ongoing",
+    "started_at": "2026-12-28T02:45:18Z",
+    "ended_at": null,
+    "stated_reason": "Maintenance; \"back online shortly\".",
+    "stated_reason_quote": "we’re performing some maintenance at the moment",
+    "stated_reason_source": "https://data.goettingen-research-online.de/api/info/version",
+    "reason_basis": "official",
+    "summary": "GRO.data, the Göttingen research data repository, showed a maintenance page (HTTP 503) on 2026-12-28 UTC, saying it would be back online shortly. Minutes later the homepage showed a bot check instead, while the API address still returned the 503 maintenance page. No planned window or end time was found. The GWDG status page listed GRO.data as online, and its notices about holiday security measures and service shutdowns that we read do not name GRO.data.",
+    "timeline": [
+      {
+        "at": "2026-12-28T02:45:18Z",
+        "event": "Watchmen sees the 503 maintenance page.",
+        "source": "https://data.goettingen-research-online.de/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://data.goettingen-research-online.de/api/info/version",
+        "title": "Site Maintenance",
+        "publisher": "Göttingen eResearch Alliance",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "We’ll be back soon! Sorry for the inconvenience but we’re performing some maintenance at the moment.",
+        "relevance": "Operator's notice."
+      },
+      {
+        "url": "https://status.gwdg.de/",
+        "title": "GWDG Status",
+        "publisher": "GWDG",
+        "kind": "status-page",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "GRO.data Online https://data.goettingen-research-online.de",
+        "relevance": "Status page does not reflect the maintenance page."
+      }
+    ],
+    "claims": [],
+    "content_availability": "",
+    "open_questions": [
+      "When the maintenance started and when it ends.",
+      "Whether it is planned; no announcement found."
+    ],
+    "reviewed_at": "2026-12-28T02:53:56Z"
+  },
+  {
+    "slug": "recherche-data-gouv-2026-12",
+    "title": "Recherche Data Gouv repository down for year-end maintenance until 4 January",
+    "operator": "French Ministry of Higher Education and Research (INRAE operated)",
+    "hosts": [
+      "entrepot.recherche.data.gouv.fr"
+    ],
+    "unaffected_hosts": [],
+    "target_slugs": [
+      "recherche-data-gouv"
+    ],
+    "status": "ongoing",
+    "started_at": "2026-12-28T02:45:18Z",
+    "ended_at": null,
+    "stated_reason": "Year-end maintenance; available again from 4 January 2027.",
+    "stated_reason_quote": "L'Entrepôt Recherche Data Gouv est actuellement indisponible en raison d'une opération de maintenance.",
+    "stated_reason_source": "https://entrepot.recherche.data.gouv.fr/",
+    "reason_basis": "official",
+    "summary": "The Recherche Data Gouv repository answered HTTP 503 with a year-end maintenance notice on 2026-12-28 UTC. The notice says it is unavailable because of a maintenance operation and will be available again from 4 January 2027. The notice gives no start date.",
+    "timeline": [
+      {
+        "at": "2026-12-28T02:45:18Z",
+        "event": "Watchmen sees the maintenance notice.",
+        "source": "https://entrepot.recherche.data.gouv.fr/"
+      },
+      {
+        "at": "2027-01-04",
+        "event": "Announced return date.",
+        "source": "https://entrepot.recherche.data.gouv.fr/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://entrepot.recherche.data.gouv.fr/",
+        "title": "Maintenance en cours / Maintenance in progress",
+        "publisher": "Recherche Data Gouv",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "L'Entrepôt Recherche Data Gouv est actuellement indisponible en raison d'une opération de maintenance. [...] L'Entrepôt sera de nouveau accessible à partir du 4 janvier 2027.",
+        "relevance": "Operator's notice, French."
+      },
+      {
+        "url": "https://entrepot.recherche.data.gouv.fr/",
+        "title": "Year-End Maintenance in Progress",
+        "publisher": "Recherche Data Gouv",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-28",
+        "quote": "The Data Gouv Research repository is currently unavailable due to maintenance. [...] will be available again starting January 4, 2027.",
+        "relevance": "Operator's notice, English."
+      }
+    ],
+    "claims": [],
+    "content_availability": "",
+    "open_questions": [
+      "When the maintenance window began."
+    ],
+    "reviewed_at": "2026-12-28T02:53:56Z"
+  }
+]

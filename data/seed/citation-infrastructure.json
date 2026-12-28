@@ -1,0 +1,1342 @@
+[
+  {
+    "slug": "google-scholar",
+    "name": "Google Scholar",
+    "org": "Google",
+    "category": "citation-index",
+    "homepage": "https://scholar.google.com/",
+    "probe_url": "https://scholar.google.com/",
+    "expect": "Stand on the shoulders",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest free citation index across publishers, books and theses.",
+    "observed": {
+      "at": "2026-12-28T02:05:18Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://scholar.google.com/",
+      "note": "Home page with search form; 'can't perform the operation now' text is in a hidden template."
+    }
+  },
+  {
+    "slug": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "org": "Allen Institute for AI",
+    "category": "citation-index",
+    "homepage": "https://www.semanticscholar.org/",
+    "probe_url": "https://www.semanticscholar.org/",
+    "expect": "AI-Powered Research Tool",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.api.semanticscholar.org/",
+    "why": "Open citation graph and paper search that many tools build on.",
+    "observed": {
+      "at": "2026-12-28T02:05:18Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.semanticscholar.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "openalex",
+    "name": "OpenAlex",
+    "org": "OurResearch",
+    "category": "citation-index",
+    "homepage": "https://openalex.org/",
+    "probe_url": "https://openalex.org/",
+    "expect": "open catalog to the global research",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.openalex.org/",
+    "why": "Open catalog of works, authors and citations; successor to Microsoft Academic Graph.",
+    "observed": {
+      "at": "2026-12-28T02:05:18Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://openalex.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "scopus",
+    "name": "Scopus",
+    "org": "Elsevier",
+    "category": "citation-index",
+    "homepage": "https://www.scopus.com/",
+    "probe_url": "https://www.scopus.com/",
+    "expect": "Scopus - Homepage",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Curated subscription citation index used in research assessment.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "gated",
+      "http": 302,
+      "final_url": "https://id.elsevier.com/as/authorization.oauth2",
+      "note": "Without a cookie jar curl hit 50 redirects (robots.txt too). With cookies enabled: 200 'Scopus - Homepage'."
+    }
+  },
+  {
+    "slug": "web-of-science",
+    "name": "Web of Science",
+    "org": "Clarivate",
+    "category": "citation-index",
+    "homepage": "https://www.webofscience.com/",
+    "probe_url": "https://www.webofscience.com/",
+    "expect": "<app-wos",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.clarivate.com/",
+    "why": "Curated citation index behind Journal Impact Factors.",
+    "observed": {
+      "at": "2026-12-28T02:05:18Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.webofscience.com/wos/",
+      "note": "200 JavaScript app shell titled 'Web of Science'; content needs a browser."
+    }
+  },
+  {
+    "slug": "dimensions",
+    "name": "Dimensions",
+    "org": "Digital Science",
+    "category": "citation-index",
+    "homepage": "https://app.dimensions.ai/discover/publication",
+    "probe_url": "https://app.dimensions.ai/discover/publication",
+    "expect": null,
+    "alt_probe_url": "https://metrics-api.dimensions.ai/doi/10.1038/nature14539",
+    "alt_expect": "\"times_cited\"",
+    "status_page": "https://status.dimensions.ai/",
+    "why": "Linked database of publications, citations, grants and patents.",
+    "observed": {
+      "at": "2026-12-28T02:05:18Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://app.dimensions.ai/discover/publication",
+      "note": "Empty 202 with x-amzn-waf-action: challenge."
+    }
+  },
+  {
+    "slug": "lens",
+    "name": "The Lens",
+    "org": "Cambia",
+    "category": "citation-index",
+    "homepage": "https://www.lens.org/",
+    "probe_url": "https://www.lens.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.lens.org/swagger-ui/index.html",
+    "alt_expect": "Swagger UI",
+    "status_page": null,
+    "why": "Open index linking scholarly works to patent citations.",
+    "observed": {
+      "at": "2026-12-28T02:05:18Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://www.lens.org/",
+      "note": "Empty 202 with x-amzn-waf-action: challenge; robots.txt returned 405 'Human Verification' captcha."
+    }
+  },
+  {
+    "slug": "core",
+    "name": "CORE",
+    "org": "The Open University",
+    "category": "citation-index",
+    "homepage": "https://core.ac.uk/",
+    "probe_url": "https://core.ac.uk/",
+    "expect": "open access research papers",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Largest aggregator of open access full text from repositories.",
+    "observed": {
+      "at": "2026-12-28T02:05:18Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://core.ac.uk/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "base",
+    "name": "BASE (Bielefeld Academic Search Engine)",
+    "org": "Bielefeld University Library",
+    "category": "citation-index",
+    "homepage": "https://www.base-search.net/",
+    "probe_url": "https://www.base-search.net/",
+    "expect": null,
+    "alt_probe_url": "https://www.base-search.net/robots.txt",
+    "alt_expect": "Disallow",
+    "status_page": null,
+    "why": "Search engine over thousands of repository and journal feeds.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://www.base-search.net/",
+      "note": "200 bot check page titled \"Making sure you're not a bot!\"."
+    }
+  },
+  {
+    "slug": "crossref-search",
+    "name": "Crossref Metadata Search",
+    "org": "Crossref",
+    "category": "citation-index",
+    "homepage": "https://search.crossref.org/",
+    "probe_url": "https://search.crossref.org/",
+    "expect": "Search the metadata",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.crossref.org/",
+    "why": "Public search over DOI-registered records.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://search.crossref.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "opencitations",
+    "name": "OpenCitations",
+    "org": "OpenCitations",
+    "category": "citation-index",
+    "homepage": "https://opencitations.net/",
+    "probe_url": "https://opencitations.net/",
+    "expect": "Open Science Research Infrastructure",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.opencitations.net/",
+    "why": "Open DOI-to-DOI citation data free of licence restrictions.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://opencitations.net/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "scite",
+    "name": "Scite",
+    "org": "Scite (Research Solutions)",
+    "category": "citation-index",
+    "homepage": "https://scite.ai/",
+    "probe_url": "https://scite.ai/",
+    "expect": "Smart Citations",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.scite.ai/",
+    "why": "Records whether citing papers support or contrast a claim.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://scite.ai/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "connected-papers",
+    "name": "Connected Papers",
+    "org": "Connected Papers",
+    "category": "citation-index",
+    "homepage": "https://www.connectedpapers.com/",
+    "probe_url": "https://www.connectedpapers.com/",
+    "expect": "Find and explore academic papers",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Visual graph of related literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.connectedpapers.com/",
+      "note": "200 app shell; content needs JavaScript."
+    }
+  },
+  {
+    "slug": "litmaps",
+    "name": "Litmaps",
+    "org": "Litmaps",
+    "category": "citation-index",
+    "homepage": "https://www.litmaps.com/",
+    "probe_url": "https://www.litmaps.com/",
+    "expect": "Literature Review Assistant",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Citation-network discovery tool.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.litmaps.com/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "elicit",
+    "name": "Elicit",
+    "org": "Elicit",
+    "category": "citation-index",
+    "homepage": "https://elicit.com/",
+    "probe_url": "https://elicit.com/",
+    "expect": "AI for research",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.elicit.com/",
+    "why": "AI search and extraction over the literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://elicit.com/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "consensus",
+    "name": "Consensus",
+    "org": "Consensus",
+    "category": "citation-index",
+    "homepage": "https://consensus.app/",
+    "probe_url": "https://consensus.app/",
+    "expect": "AI for Research",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "AI answer engine over peer-reviewed papers.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://consensus.app/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "scilit",
+    "name": "Scilit",
+    "org": "MDPI",
+    "category": "citation-index",
+    "homepage": "https://www.scilit.com/",
+    "probe_url": "https://www.scilit.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Free index of DOI and PubMed records with citation data.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.scilit.com/",
+      "note": "403 'Access Denied' from errors.edgesuite.net; robots.txt also 403."
+    }
+  },
+  {
+    "slug": "internet-archive-scholar",
+    "name": "Internet Archive Scholar",
+    "org": "Internet Archive",
+    "category": "citation-index",
+    "homepage": "https://scholar.archive.org/",
+    "probe_url": "https://scholar.archive.org/",
+    "expect": "Internet Archive Scholar",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Full-text index of preserved research papers, including vanished ones.",
+    "observed": {
+      "at": "2026-12-28T02:06:15Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://scholar.archive.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "pubmed",
+    "name": "PubMed",
+    "org": "US National Library of Medicine",
+    "category": "citation-index",
+    "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
+    "probe_url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "expect": "citations for biomedical literature",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Primary index of biomedical literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "nlm-medline",
+    "name": "MEDLINE (NLM)",
+    "org": "US National Library of Medicine",
+    "category": "citation-index",
+    "homepage": "https://www.nlm.nih.gov/medline/medline_overview.html",
+    "probe_url": "https://www.nlm.nih.gov/medline/medline_overview.html",
+    "expect": "Journal Selection",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Official record of what MEDLINE indexes and which journals are selected.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.nlm.nih.gov/medline/medline_overview.html",
+      "note": "'About MEDLINE' page served."
+    }
+  },
+  {
+    "slug": "europe-pmc",
+    "name": "Europe PMC",
+    "org": "EMBL-EBI",
+    "category": "citation-index",
+    "homepage": "https://europepmc.org/",
+    "probe_url": "https://europepmc.org/",
+    "expect": null,
+    "alt_probe_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:25751813&format=json",
+    "alt_expect": "\"resultList\"",
+    "status_page": null,
+    "why": "European index and full-text archive for life science literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://europepmc.org/",
+      "note": "403 'Just a moment...' with cf-mitigated: challenge."
+    }
+  },
+  {
+    "slug": "cochrane-library",
+    "name": "Cochrane Library",
+    "org": "Cochrane / Wiley",
+    "category": "citation-index",
+    "homepage": "https://www.cochranelibrary.com/",
+    "probe_url": "https://www.cochranelibrary.com/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Record of systematic reviews and controlled trials.",
+    "observed": {
+      "at": "2026-12-28T02:05:19Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://www.cochranelibrary.com/",
+      "note": "403 'Just a moment...' with cf-mitigated: challenge; robots.txt also challenged."
+    }
+  },
+  {
+    "slug": "nasa-ads",
+    "name": "NASA ADS / SciX",
+    "org": "Center for Astrophysics | Harvard & Smithsonian",
+    "category": "citation-index",
+    "homepage": "https://ui.adsabs.harvard.edu/",
+    "probe_url": "https://ui.adsabs.harvard.edu/",
+    "expect": "ADS Compatibility mode",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Citation index for astronomy and physics.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://scixplorer.org/?fromADS=true&ads_compat=1",
+      "note": "ADS address redirects to Science Explorer (scixplorer.org)."
+    }
+  },
+  {
+    "slug": "inspire-hep",
+    "name": "INSPIRE-HEP",
+    "org": "CERN and partner laboratories",
+    "category": "citation-index",
+    "homepage": "https://inspirehep.net/",
+    "probe_url": "https://inspirehep.net/",
+    "expect": "<title>INSPIRE</title>",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Citation database for high energy physics.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://inspirehep.net/",
+      "note": "200 app shell; content needs JavaScript."
+    }
+  },
+  {
+    "slug": "dblp",
+    "name": "dblp",
+    "org": "Schloss Dagstuhl",
+    "category": "citation-index",
+    "homepage": "https://dblp.org/",
+    "probe_url": "https://dblp.org/",
+    "expect": null,
+    "alt_probe_url": "https://dblp.org/robots.txt",
+    "alt_expect": "dagstuhl.de/sitemap",
+    "status_page": null,
+    "why": "Authoritative bibliography of computer science.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "gated",
+      "http": 202,
+      "final_url": "https://dblp.org/",
+      "note": "202 bot check \"Making sure you're not a bot!\"; search API, XML records and dblp.uni-trier.de gave the same."
+    }
+  },
+  {
+    "slug": "mathscinet",
+    "name": "MathSciNet",
+    "org": "American Mathematical Society",
+    "category": "citation-index",
+    "homepage": "https://mathscinet.ams.org/mathscinet/",
+    "probe_url": "https://mathscinet.ams.org/mathscinet/",
+    "expect": "<title>MathSciNet",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Reviewed index of mathematics literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://mathscinet.ams.org/mathscinet/publications-search",
+      "note": "200 app shell; content needs JavaScript."
+    }
+  },
+  {
+    "slug": "zbmath",
+    "name": "zbMATH Open",
+    "org": "FIZ Karlsruhe",
+    "category": "citation-index",
+    "homepage": "https://zbmath.org/",
+    "probe_url": "https://zbmath.org/",
+    "expect": null,
+    "alt_probe_url": "https://oai.zbmath.org/v1/?verb=Identify",
+    "alt_expect": "<repositoryName>",
+    "status_page": null,
+    "why": "Open reviewed index of mathematics literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://zbmath.org/",
+      "note": "403 'Just a moment...' with cf-mitigated: challenge."
+    }
+  },
+  {
+    "slug": "scifinder",
+    "name": "CAS SciFinder",
+    "org": "Chemical Abstracts Service",
+    "category": "citation-index",
+    "homepage": "https://scifinder-n.cas.org/",
+    "probe_url": "https://scifinder-n.cas.org/",
+    "expect": "SciFinder",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Subscription index of chemistry literature and patents.",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "gated",
+      "http": 302,
+      "final_url": "https://sso.cas.org/as/authorization.oauth2",
+      "note": "Without a cookie jar curl hit 50 redirects. With cookies enabled: 200 'SciFinder Login'."
+    }
+  },
+  {
+    "slug": "psycinfo",
+    "name": "APA PsycInfo",
+    "org": "American Psychological Association",
+    "category": "citation-index",
+    "homepage": "https://www.apa.org/pubs/databases/psycinfo",
+    "probe_url": "https://www.apa.org/pubs/databases/psycinfo",
+    "expect": null,
+    "alt_probe_url": "https://www.apa.org/robots.txt",
+    "alt_expect": "Disallow",
+    "status_page": null,
+    "why": "Primary index of psychology literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://www.apa.org/pubs/databases/psycinfo",
+      "note": "200 212-byte Incapsula script page (_Incapsula_Resource), no site content."
+    }
+  },
+  {
+    "slug": "eric",
+    "name": "ERIC",
+    "org": "Institute of Education Sciences, US Department of Education",
+    "category": "citation-index",
+    "homepage": "https://eric.ed.gov/",
+    "probe_url": "https://eric.ed.gov/",
+    "expect": "Peer reviewed only",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Index of education research.",
+    "observed": {
+      "at": "2026-12-28T02:05:21Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://eric.ed.gov/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "agricola",
+    "name": "AGRICOLA",
+    "org": "USDA National Agricultural Library",
+    "category": "citation-index",
+    "homepage": "https://www.nal.usda.gov/agricola",
+    "probe_url": "https://www.nal.usda.gov/agricola",
+    "expect": "National Agricultural Library",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Index of agriculture literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:21Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.nal.usda.gov/agricola",
+      "note": "AGRICOLA page on nal.usda.gov served."
+    }
+  },
+  {
+    "slug": "econlit",
+    "name": "EconLit",
+    "org": "American Economic Association",
+    "category": "citation-index",
+    "homepage": "https://www.aeaweb.org/econlit/",
+    "probe_url": "https://www.aeaweb.org/econlit/",
+    "expect": "economics literature",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Primary index of economics literature.",
+    "observed": {
+      "at": "2026-12-28T02:05:20Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.aeaweb.org/econlit/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "ebscohost",
+    "name": "EBSCOhost",
+    "org": "EBSCO",
+    "category": "citation-index",
+    "homepage": "https://search.ebscohost.com/",
+    "probe_url": "https://search.ebscohost.com/",
+    "expect": "EBSCO Sign In",
+    "alt_probe_url": "https://search.ebscohost.com/robots.txt",
+    "alt_expect": "Disallow",
+    "status_page": "https://status.ebsco.com/",
+    "why": "Platform serving many subject indexes to libraries.",
+    "observed": {
+      "at": "2026-12-28T02:05:21Z",
+      "state": "gated",
+      "http": 400,
+      "final_url": "https://logon.ebsco.zone/api/dispatcher/continue",
+      "note": "Without cookies: 400 'Missing Auth Request on calling continue endpoint'. With cookies enabled: 200 'EBSCO Sign In'."
+    }
+  },
+  {
+    "slug": "proquest",
+    "name": "ProQuest",
+    "org": "Clarivate",
+    "category": "citation-index",
+    "homepage": "https://www.proquest.com/",
+    "probe_url": "https://www.proquest.com/",
+    "expect": "Better research, better learning",
+    "alt_probe_url": "https://www.proquest.com/robots.txt",
+    "alt_expect": "Disallow",
+    "status_page": "https://status.proquest.com/",
+    "why": "Platform for dissertations and many subject indexes.",
+    "observed": {
+      "at": "2026-12-28T02:05:25Z",
+      "state": "gated",
+      "http": 302,
+      "final_url": "https://www.proquest.com/",
+      "note": "Without a cookie jar curl hit 50 redirects. With cookies enabled: 200 real home page."
+    }
+  },
+  {
+    "slug": "embase",
+    "name": "Embase",
+    "org": "Elsevier",
+    "category": "citation-index",
+    "homepage": "https://www.embase.com/",
+    "probe_url": "https://www.embase.com/",
+    "expect": "Go to main navigation",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Biomedical and pharmacological index used in systematic reviews.",
+    "observed": {
+      "at": "2026-12-28T02:05:21Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.embase.com/",
+      "note": "200 landing shell titled 'Embase'."
+    }
+  },
+  {
+    "slug": "doi-resolver",
+    "name": "DOI resolver (doi.org)",
+    "org": "DOI Foundation",
+    "category": "identifier",
+    "homepage": "https://doi.org/",
+    "probe_url": "https://doi.org/api/handles/10.1038/nature14539",
+    "expect": "\"responseCode\":1",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Resolves every DOI; if it fails, citation links break.",
+    "observed": {
+      "at": "2026-12-28T02:05:21Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://doi.org/api/handles/10.1038/nature14539",
+      "note": "Handle API returned JSON for 10.1038/nature14539."
+    }
+  },
+  {
+    "slug": "crossref",
+    "name": "Crossref",
+    "org": "Crossref",
+    "category": "identifier",
+    "homepage": "https://www.crossref.org/",
+    "probe_url": "https://www.crossref.org/",
+    "expect": "Find a service",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.crossref.org/",
+    "why": "Main DOI registration agency for journal articles.",
+    "observed": {
+      "at": "2026-12-28T02:05:21Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.crossref.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "crossref-api",
+    "name": "Crossref REST API",
+    "org": "Crossref",
+    "category": "identifier",
+    "homepage": "https://api.crossref.org/works/10.1038/nature14539",
+    "probe_url": "https://api.crossref.org/works/10.1038/nature14539",
+    "expect": "\"message-type\":\"work\"",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.crossref.org/",
+    "why": "Metadata and reference lists that many indexes harvest.",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://api.crossref.org/works/10.1038/nature14539",
+      "note": "200 JSON in 0.3 s; a retraction filter query took 5.0 s at 02:06Z."
+    }
+  },
+  {
+    "slug": "datacite",
+    "name": "DataCite",
+    "org": "DataCite",
+    "category": "identifier",
+    "homepage": "https://datacite.org/",
+    "probe_url": "https://datacite.org/",
+    "expect": null,
+    "alt_probe_url": "https://support.datacite.org/",
+    "alt_expect": "DataCite Support",
+    "status_page": "https://status.datacite.org/",
+    "why": "DOI registration agency for datasets and other research outputs.",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "gated",
+      "http": 0,
+      "final_url": "https://datacite.org/",
+      "note": "Browser User-Agent: HTTP/2 stream reset (curl 92), TLS EOF on HTTP/1.1. Default curl User-Agent: 200."
+    }
+  },
+  {
+    "slug": "datacite-api",
+    "name": "DataCite REST API",
+    "org": "DataCite",
+    "category": "identifier",
+    "homepage": "https://api.datacite.org/dois/10.14454/3w3z-sa82",
+    "probe_url": "https://api.datacite.org/dois/10.14454/3w3z-sa82",
+    "expect": "\"data\"",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.datacite.org/",
+    "why": "Serves DataCite DOI metadata to indexes.",
+    "observed": {
+      "at": "2026-12-28T02:07:04Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://api.datacite.org/dois/10.14454/3w3z-sa82",
+      "note": "200 JSON; /heartbeat also returned OK."
+    }
+  },
+  {
+    "slug": "orcid",
+    "name": "ORCID",
+    "org": "ORCID",
+    "category": "identifier",
+    "homepage": "https://orcid.org/",
+    "probe_url": "https://orcid.org/",
+    "expect": "<app-root",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.orcid.org/",
+    "why": "Researcher identifiers linking people to their works.",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://orcid.org/",
+      "note": "200 app shell."
+    }
+  },
+  {
+    "slug": "orcid-api",
+    "name": "ORCID Public API",
+    "org": "ORCID",
+    "category": "identifier",
+    "homepage": "https://pub.orcid.org/v3.0/0000-0002-1825-0097/person",
+    "probe_url": "https://pub.orcid.org/v3.0/0000-0002-1825-0097/person",
+    "expect": "person:person",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.orcid.org/",
+    "why": "Machine access to researcher records.",
+    "observed": {
+      "at": "2026-12-28T02:06:13Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://pub.orcid.org/v3.0/0000-0002-1825-0097/person",
+      "note": "200 XML. /v3.0/status returned 406 to curl's default Accept header."
+    }
+  },
+  {
+    "slug": "ror",
+    "name": "ROR",
+    "org": "Research Organization Registry",
+    "category": "identifier",
+    "homepage": "https://ror.org/",
+    "probe_url": "https://ror.org/",
+    "expect": null,
+    "alt_probe_url": "https://api.ror.org/v2/organizations/03yrm5c26",
+    "alt_expect": "\"names\"",
+    "status_page": null,
+    "why": "Identifiers for research institutions used in affiliations.",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "gated",
+      "http": 429,
+      "final_url": "https://ror.org/",
+      "note": "429 'Vercel Security Checkpoint'; robots.txt the same."
+    }
+  },
+  {
+    "slug": "issn-portal",
+    "name": "ISSN Portal",
+    "org": "ISSN International Centre",
+    "category": "identifier",
+    "homepage": "https://portal.issn.org/",
+    "probe_url": "https://portal.issn.org/",
+    "expect": null,
+    "alt_probe_url": "https://portal.issn.org/robots.txt",
+    "alt_expect": "Disallow",
+    "status_page": null,
+    "why": "Registry identifying serial publications.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "gated",
+      "http": 200,
+      "final_url": "https://portal.issn.org/",
+      "note": "200 Anubis bot check \"Making sure you're not a bot!\"."
+    }
+  },
+  {
+    "slug": "unpaywall-api",
+    "name": "Unpaywall API",
+    "org": "OurResearch",
+    "category": "identifier",
+    "homepage": "https://unpaywall.org/",
+    "probe_url": "https://api.unpaywall.org/v2/10.1038/nature14539?email=test@example.org",
+    "expect": "\"is_oa\"",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Maps DOIs to legal open access copies.",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://api.unpaywall.org/v2/10.1038/nature14539?email=test@example.org",
+      "note": "200 JSON."
+    }
+  },
+  {
+    "slug": "doaj",
+    "name": "DOAJ",
+    "org": "DOAJ Foundation",
+    "category": "identifier",
+    "homepage": "https://doaj.org/",
+    "probe_url": "https://doaj.org/",
+    "expect": null,
+    "alt_probe_url": "https://doaj.org/api/search/articles/doi%3A10.1371%2Fjournal.pone.0000308",
+    "alt_expect": "\"bibjson\"",
+    "status_page": null,
+    "why": "Vetted directory of open access journals and articles.",
+    "observed": {
+      "at": "2026-12-28T02:05:22Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://doaj.org/",
+      "note": "403 'Just a moment...' with cf-mitigated: challenge."
+    }
+  },
+  {
+    "slug": "sherpa-romeo",
+    "name": "Sherpa Romeo (Open policy finder)",
+    "org": "Jisc",
+    "category": "identifier",
+    "homepage": "https://openpolicyfinder.jisc.ac.uk/",
+    "probe_url": "https://openpolicyfinder.jisc.ac.uk/",
+    "expect": "Open policy finder",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Record of publisher self-archiving policies.",
+    "observed": {
+      "at": "2026-12-28T02:05:55Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://openpolicyfinder.jisc.ac.uk/",
+      "note": "Open policy finder served. Old https://v2.sherpa.ac.uk/romeo/ returned 403 'Web Page Blocked' naming the client IP."
+    }
+  },
+  {
+    "slug": "openaire",
+    "name": "OpenAIRE Explore",
+    "org": "OpenAIRE",
+    "category": "identifier",
+    "homepage": "https://explore.openaire.eu/",
+    "probe_url": "https://explore.openaire.eu/",
+    "expect": "Find and Share research",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "European open research graph linking publications, data and funding.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://explore.openaire.eu/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "worldcat",
+    "name": "WorldCat",
+    "org": "OCLC",
+    "category": "identifier",
+    "homepage": "https://search.worldcat.org/",
+    "probe_url": "https://search.worldcat.org/",
+    "expect": "largest library catalog",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Union catalog of library holdings worldwide.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://search.worldcat.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "loc-catalog",
+    "name": "Library of Congress Catalog",
+    "org": "Library of Congress",
+    "category": "identifier",
+    "homepage": "https://catalog.loc.gov/",
+    "probe_url": "https://catalog.loc.gov/",
+    "expect": "Library of Congress Catalog",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "National bibliographic record of the US.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "degraded",
+      "http": 200,
+      "final_url": "https://catalog.loc.gov/",
+      "note": "Notice: 'The Library's websites are currently experiencing slower-than-normal performance. We are working to resolve the issue.'"
+    }
+  },
+  {
+    "slug": "handle-net",
+    "name": "Handle.Net Registry",
+    "org": "CNRI",
+    "category": "identifier",
+    "homepage": "https://www.handle.net/",
+    "probe_url": "https://www.handle.net/",
+    "expect": "Handle.Net Registry",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Runs the Handle System underlying DOIs.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.handle.net/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "retraction-watch",
+    "name": "Retraction Watch",
+    "org": "Center for Scientific Integrity",
+    "category": "integrity",
+    "homepage": "https://retractionwatch.com/",
+    "probe_url": "https://retractionwatch.com/",
+    "expect": "Tracking retractions as a window",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Reporting on retractions and misconduct.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://retractionwatch.com/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "retraction-watch-database",
+    "name": "Retraction Watch Database",
+    "org": "Center for Scientific Integrity",
+    "category": "integrity",
+    "homepage": "https://retractiondatabase.org/",
+    "probe_url": "https://retractiondatabase.org/",
+    "expect": "RetractionSearch.aspx",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Searchable record of retracted papers and reasons.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://retractiondatabase.org/?AspxAutoDetectCookieSupport=1",
+      "note": "Root returns a script stub to RetractionSearch.aspx; that page loops without cookies and served the database search form with them."
+    }
+  },
+  {
+    "slug": "crossref-retraction-data",
+    "name": "Crossref retraction data (Crossmark / Retraction Watch)",
+    "org": "Crossref",
+    "category": "integrity",
+    "homepage": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+    "probe_url": "https://api.crossref.org/works?filter=update-type:retraction&rows=1",
+    "expect": "\"message-type\":\"work-list\"",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.crossref.org/",
+    "why": "Open machine-readable retraction notices attached to DOIs.",
+    "observed": {
+      "at": "2026-12-28T02:06:15Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://api.crossref.org/works?filter=update-type:retraction&rows=1",
+      "note": "200 JSON, total-results 82974, 5.0 s."
+    }
+  },
+  {
+    "slug": "pubpeer",
+    "name": "PubPeer",
+    "org": "PubPeer Foundation",
+    "category": "integrity",
+    "homepage": "https://pubpeer.com/",
+    "probe_url": "https://pubpeer.com/",
+    "expect": "online journal club",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Main record of post-publication comments on papers.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://pubpeer.com/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "cope",
+    "name": "COPE",
+    "org": "Committee on Publication Ethics",
+    "category": "integrity",
+    "homepage": "https://publicationethics.org/",
+    "probe_url": "https://publicationethics.org/",
+    "expect": null,
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Publication ethics guidance journals follow on retractions.",
+    "observed": {
+      "at": "2026-12-28T02:05:23Z",
+      "state": "gated",
+      "http": 403,
+      "final_url": "https://publicationethics.org/",
+      "note": "403 'Just a moment...' with cf-mitigated: challenge; RSS and sitemap also challenged."
+    }
+  },
+  {
+    "slug": "problematic-paper-screener",
+    "name": "Problematic Paper Screener",
+    "org": "Guillaume Cabanac, IRIT",
+    "category": "integrity",
+    "homepage": "https://dbrech.irit.fr/pls/apex/f?p=9999:1",
+    "probe_url": "https://dbrech.irit.fr/pls/apex/f?p=9999:1",
+    "expect": "Problematic Paper Screener",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Daily flags of suspect papers (tortured phrases, generated text).",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://dbrech.irit.fr/pls/apex/f?p=9999:1",
+      "note": "Screener app served."
+    }
+  },
+  {
+    "slug": "data-colada",
+    "name": "Data Colada",
+    "org": "Data Colada authors",
+    "category": "integrity",
+    "homepage": "https://datacolada.org/",
+    "probe_url": "https://datacolada.org/",
+    "expect": "Thinking about evidence",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Investigations of data fabrication.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://datacolada.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "for-better-science",
+    "name": "For Better Science",
+    "org": "Leonid Schneider",
+    "category": "integrity",
+    "homepage": "https://forbetterscience.com/",
+    "probe_url": "https://forbetterscience.com/",
+    "expect": "By Leonid Schneider",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Independent research-integrity reporting.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://forbetterscience.com/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "science-integrity-digest",
+    "name": "Science Integrity Digest",
+    "org": "Elisabeth Bik",
+    "category": "integrity",
+    "homepage": "https://scienceintegritydigest.com/",
+    "probe_url": "https://scienceintegritydigest.com/",
+    "expect": "A blog about science integrity",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Image duplication and integrity reporting.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://scienceintegritydigest.com/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "wikipedia",
+    "name": "Wikipedia (English)",
+    "org": "Wikimedia Foundation",
+    "category": "reference",
+    "homepage": "https://en.wikipedia.org/wiki/Main_Page",
+    "probe_url": "https://en.wikipedia.org/wiki/Main_Page",
+    "expect": "From today's featured article",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://www.wikimediastatus.net/",
+    "why": "Cites research at very large scale.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Main_Page",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "wikidata",
+    "name": "Wikidata",
+    "org": "Wikimedia Foundation",
+    "category": "reference",
+    "homepage": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+    "probe_url": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+    "expect": "Welcome to Wikidata",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://www.wikimediastatus.net/",
+    "why": "Open graph holding article items and WikiCite citation data.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "scholia",
+    "name": "Scholia (WikiCite)",
+    "org": "Scholia project on Wikimedia Toolforge",
+    "category": "reference",
+    "homepage": "https://scholia.toolforge.org/",
+    "probe_url": "https://scholia.toolforge.org/",
+    "expect": "Scholia",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://www.wikimediastatus.net/",
+    "why": "Scholarly profiles generated from WikiCite data.",
+    "observed": {
+      "at": "2026-12-28T02:05:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://scholia.toolforge.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "altmetric",
+    "name": "Altmetric",
+    "org": "Digital Science",
+    "category": "reference",
+    "homepage": "https://www.altmetric.com/",
+    "probe_url": "https://www.altmetric.com/",
+    "expect": "online attention to research",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": "https://status.altmetric.com/",
+    "why": "Tracks mentions of articles in news, policy and social media.",
+    "observed": {
+      "at": "2026-12-28T02:05:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.altmetric.com/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "plumx",
+    "name": "PlumX",
+    "org": "Elsevier",
+    "category": "reference",
+    "homepage": "https://plu.mx/",
+    "probe_url": "https://plu.mx/",
+    "expect": "PlumX is a product of",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Article-level usage and mention metrics.",
+    "observed": {
+      "at": "2026-12-28T02:05:25Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "http://plu.mx/sign_in",
+      "note": "Redirects to a sign-in page over plain http."
+    }
+  },
+  {
+    "slug": "zotero",
+    "name": "Zotero",
+    "org": "Corporation for Digital Scholarship",
+    "category": "reference",
+    "homepage": "https://www.zotero.org/",
+    "probe_url": "https://www.zotero.org/",
+    "expect": "personal research assistant",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Reference manager holding researchers' shared libraries.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://www.zotero.org/",
+      "note": "Real site content served."
+    }
+  },
+  {
+    "slug": "zotero-api",
+    "name": "Zotero Web API",
+    "org": "Corporation for Digital Scholarship",
+    "category": "reference",
+    "homepage": "https://api.zotero.org/",
+    "probe_url": "https://api.zotero.org/",
+    "expect": "Nothing to see here",
+    "alt_probe_url": null,
+    "alt_expect": null,
+    "status_page": null,
+    "why": "Sync and library API behind the Zotero clients.",
+    "observed": {
+      "at": "2026-12-28T02:05:24Z",
+      "state": "up",
+      "http": 200,
+      "final_url": "https://api.zotero.org/",
+      "note": "200 'Nothing to see here.'"
+    }
+  }
+]

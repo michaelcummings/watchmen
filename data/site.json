@@ -1,0 +1,11 @@
+{
+  "name": "Watchmen",
+  "url": "https://watchmen-research.michaelcummings.co",
+  "repo": "https://github.com/michaelcummings/watchmen",
+  "contact": "https://github.com/michaelcummings/watchmen/issues/new/choose",
+  "x": "michaelcummings",
+  "operator": null,
+  "check_time_utc": "12:00",
+  "stale_after_hours": 30,
+  "publish": true
+}

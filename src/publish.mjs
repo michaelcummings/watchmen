@@ -60,7 +60,7 @@ export async function publishSite(outDir, { dryRun = false, waitSeconds = 90 } =
   if (dryRun) args.push('--dry-run');
   const run = spawnSync(process.execPath, args, {
     cwd: ROOT,
-    env: { ...process.env, ...readEnvFile(TOKEN_FILE), CI: 'true', WRANGLER_SEND_METRICS: 'false', FORCE_COLOR: '0' },
+    env: { ...process.env, ...readEnvFile(TOKEN_FILE), CI: 'true', WRANGLER_SEND_METRICS: 'false', WRANGLER_HIDE_BANNER: 'true', FORCE_COLOR: '0' },
     stdio: 'inherit',
     timeout: 10 * 60 * 1000,
   });

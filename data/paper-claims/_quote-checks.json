@@ -144,15 +144,6 @@
   "http": "200 text/html; charset=UTF-8",
   "source": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
  },
- "griep-2025-jbusres-abusive-supervision": {
-  "key": "6d54096498cd4a3b",
-  "checked_at": "2026-12-31T14:57:59.720Z",
-  "fetched": true,
-  "ok": true,
-  "how": "the whole quote is on the page",
-  "http": "200 application/pdf",
-  "source": "https://www.ru.nl/sites/default/files/2026-03/2026-ru-datafabricatie-manipulatie-gegrond-def-en-gb.pdf"
- },
  "jin-2024-nature-hdac6-valine": {
   "key": "329e642f0ffb4371",
   "checked_at": "2026-12-31T14:58:30.947Z",
@@ -325,15 +316,6 @@
   "how": "the whole quote is on the page",
   "http": "200 text/html; charset=UTF-8",
   "source": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
- },
- "xavier-2014-2017-nims-corrosion-figures": {
-  "key": "c16bc8fd9099a4b2",
-  "checked_at": "2026-12-31T14:58:01.939Z",
-  "fetched": true,
-  "ok": true,
-  "how": "the whole quote is on the page",
-  "http": "200 application/pdf",
-  "source": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf"
  },
  "yan-2019-elife-biofilm-morphogenesis": {
   "key": "05c6b7f7c4708631",

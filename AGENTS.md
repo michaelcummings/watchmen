@@ -14,6 +14,7 @@ not decide who is right.
 | `data/seed/*.json` | The sites we watch. **Source of truth.** Edit these, then `bin/watchmen import`. |
 | `data/incidents/*.json` | Sourced records of outages, plus background files. **Source of truth.** |
 | `data/paper-claims/*.json` | Fabrication claims about papers, each with a status. **Source of truth.** Files starting with `_` are not loaded: `_leads.json`, `_out-of-scope.json`, `_drafts.json` (records written but not public, not in git), `_quote-checks.json` (what the quote checker found), `_read.json` (which records a person has read), `_review-notes.json` (what that person wrote, not in git), `_drafts-state.json` (the checker's results and read marks for drafts, not in git). |
+| `LICENSE`, `data/LICENSE`, `LICENSES.md` | MIT for the code, CC BY 4.0 for the records and the site's text (Michael, 2026-12-31). `LICENSES.md` says which covers what. |
 | `data/site.json` | Settings for the public site: its address, the contact for corrections, the daily check time. |
 | `data/org-aliases.json` | The different ways an institution's name is written, mapped to one, so its page gathers everything. |
 | `data/watchmen.db` | SQLite. Checks, runs and the outage ledger live only here; sites and records are loaded from the JSON. Not in git. |

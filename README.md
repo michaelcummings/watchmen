@@ -43,3 +43,9 @@ status rests on is really at its source, and a person reads the records on a pri
 reading list. Neither check makes a record right, which is why corrections are welcome.
 
 How it works, the record formats, the status rules and the daily routine are in [AGENTS.md](AGENTS.md).
+
+## Licence
+
+The code is MIT; the records and the text of the site are CC BY 4.0, so you can reuse
+them with credit. Details, and what the records licence does not cover, are in
+[LICENSES.md](LICENSES.md).

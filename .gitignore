@@ -2,6 +2,12 @@ data/*.db
 data/*.db-*
 data/snapshots/
 node_modules/
+# drafts name people before anyone has checked them; they stay off the public repo
+data/paper-claims/_drafts.json
+data/incidents/_drafts.json
+# set aside by `watchmen restore`
+data/*.db.before-restore-*
+data/*.db.restoring
 # the exported public site; rebuilt after every check
 site/
 site.building/
@@ -11,3 +17,6 @@ site.building/
 *.env
 .dev.vars
 .wrangler/
+# a reader's notes on records, and anything about a draft, stay off the public repo
+data/paper-claims/_review-notes.json
+data/paper-claims/_drafts-state.json

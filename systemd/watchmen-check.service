@@ -8,9 +8,13 @@ Description=Watchmen: daily check that research sites are online
 Type=oneshot
 WorkingDirectory=%h/.t3/projects/watchmen
 ExecStart=%h/.local/share/mise/shims/node bin/watchmen check --scheduled
-# Rebuild ./site and upload it, so the public copy never shows yesterday's check. If a
-# page would leak something private, or the upload fails, the unit fails and the public
-# site keeps the last good copy. The API token is read from
+# First keep a copy of the check database outside the project (the history of checks
+# and outages exists nowhere else). The leading "-" means a failed copy does not stop
+# the upload; `bin/watchmen status` says when the last copy is old.
+ExecStartPost=-%h/.local/share/mise/shims/node bin/watchmen backup
+# Then rebuild ./site and upload it, so the public copy never shows yesterday's check.
+# If a page would leak something private, or the upload fails, the unit fails and the
+# public site keeps the last good copy. The API token is read from
 # ~/.config/watchmen/cloudflare.env, which is not in the repo.
 ExecStartPost=%h/.local/share/mise/shims/node bin/watchmen publish
 TimeoutStartSec=45min

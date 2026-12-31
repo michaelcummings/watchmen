@@ -34,6 +34,21 @@ export function publishBlocker(outDir) {
   return null;
 }
 
+/**
+ * A line to print when the token is close to its end, or null. The date is the optional
+ * WATCHMEN_TOKEN_EXPIRES=yyyy-mm-dd line in the token file, written when the token was made.
+ */
+export function tokenExpiryNote(now = new Date()) {
+  let expires;
+  try { expires = readEnvFile(TOKEN_FILE).WATCHMEN_TOKEN_EXPIRES; } catch { return null; }
+  const end = expires ? Date.parse(`${expires}T00:00:00Z`) : NaN;
+  if (Number.isNaN(end)) return null;
+  const days = Math.floor((end - now.getTime()) / 86400000);
+  if (days < 0) return `the Cloudflare token expired on ${expires}; a new one is needed before the site can be updated`;
+  if (days <= 30) return `the Cloudflare token expires on ${expires} (${days} day${days === 1 ? '' : 's'} left); make a new one before then or the daily update stops`;
+  return null;
+}
+
 /** Ask the public address which build it is serving. */
 async function servedBuild(url) {
   try {

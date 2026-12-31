@@ -21,7 +21,7 @@ function fileFor(path) {
  * and private or tailnet addresses. A site that echoes our address back in an error
  * page is the usual way one slips in.
  */
-function leaks(text) {
+export function leaks(text) {
   const found = [];
   const host = hostname();
   if (host && new RegExp(`\\b${host.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(text)) found.push(`this machine's name (${host})`);

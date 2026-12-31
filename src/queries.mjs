@@ -1,4 +1,5 @@
 // Read-side queries shared by the command line and the dashboard.
+import { reviewTodo } from './review.mjs';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './db.mjs';
@@ -198,5 +199,5 @@ export function todo(db, staleHours = 20) {
   const claims_due = listPaperClaims(db).filter((c) => ['claimed', 'acknowledged', 'likely'].includes(c.status) && (!c.reviewed_at || c.reviewed_at < weekAgo))
     .sort((x, y) => String(x.reviewed_at || '').localeCompare(String(y.reviewed_at || '')))
     .map((c) => ({ claim: c.slug, file: `data/paper-claims/${c.file}`, title: c.title, status: c.status, reviewed_at: c.reviewed_at }));
-  return { unexplained, stale, recovered, claims_due };
+  return { unexplained, stale, recovered, claims_due, ...reviewTodo() };
 }

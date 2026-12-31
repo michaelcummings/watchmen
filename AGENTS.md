@@ -13,11 +13,11 @@ not decide who is right.
 |---|---|
 | `data/seed/*.json` | The sites we watch. **Source of truth.** Edit these, then `bin/watchmen import`. |
 | `data/incidents/*.json` | Sourced records of outages, plus background files. **Source of truth.** |
-| `data/paper-claims/*.json` | Fabrication claims about papers, each with a status. **Source of truth.** Files starting with `_` are not loaded. |
+| `data/paper-claims/*.json` | Fabrication claims about papers, each with a status. **Source of truth.** Files starting with `_` are not loaded: `_leads.json`, `_out-of-scope.json`, `_drafts.json` (records written but not public, not in git), `_quote-checks.json` (what the quote checker found), `_read.json` (which records a person has read), `_review-notes.json` (what that person wrote, not in git), `_drafts-state.json` (the checker's results and read marks for drafts, not in git). |
 | `data/site.json` | Settings for the public site: its address, the contact for corrections, the daily check time. |
 | `data/org-aliases.json` | The different ways an institution's name is written, mapped to one, so its page gathers everything. |
 | `data/watchmen.db` | SQLite. Checks, runs and the outage ledger live only here; sites and records are loaded from the JSON. Not in git. |
-| `bin/watchmen` | The command line: `import`, `check`, `status`, `todo`, `export`, `serve`, `render`. |
+| `bin/watchmen` | The command line: `import`, `check`, `status`, `todo`, `export`, `publish`, `verify-claims`, `review`, `mark-read`, `note`, `commit-records`, `backup`, `restore`, `serve`, `render`. `bin/watchmen help` describes each. |
 | `src/probe.mjs` | One HTTP observation and the rules that turn it into a state. |
 | `src/browser.mjs` | Headless Chromium for pages hidden behind a bot challenge. |
 | `src/check.mjs` | A run: probe, retry, browser pass, API fallback, outage ledger. |
@@ -25,7 +25,12 @@ not decide who is right.
 | `src/web.mjs` | The routes, and the live preview server. |
 | `src/export.mjs` | The whole public site written as static files into `site/` (not in git). |
 | `src/publish.mjs`, `wrangler.jsonc` | The upload of `site/` to the public host (Cloudflare Workers static assets) and the check that the public address serves the new build. |
-| `systemd/` | `watchmen-check.timer` (12:00 UTC daily; the check, then the export) and `watchmen-web.service` (live preview on the tailnet, port 8790; the address comes from `~/.config/watchmen/web.env`, which is not in the repo). |
+| `src/verify.mjs` | The quote checker: fetches the page each claim status rests on and looks for the quoted words. |
+| `src/review.mjs` | A person's read of the claim records: the reading list (`/review` on the live preview, never exported), read marks and notes. |
+| `src/drafts.mjs` | Keeps everything about an unpublished draft out of the committed files. |
+| `src/repo.mjs` | `commit-records`: commits the record files that changed and pushes them. Records only, never code. |
+| `src/backup.mjs` | Dated copies of the check database, kept outside the project. |
+| `systemd/` | `watchmen-check.timer` (12:00 UTC daily; the check, a copy of the database, then the export and upload) and `watchmen-web.service` (live preview on the tailnet, port 8790; the address comes from `~/.config/watchmen/web.env`, which is not in the repo). |
 
 The checker and the pages have no dependencies: Node's built-in `node:sqlite`, `fetch`, `WebSocket`, plus system `curl` and `chromium`. The one package is `wrangler` (a dev dependency, pinned to an exact version in `package.json`), used only by `bin/watchmen publish`; `pnpm install --frozen-lockfile` installs it.
 
@@ -41,16 +46,21 @@ The checker does not solve captchas or disguise itself beyond a normal browser u
 ## Daily pass (the scheduled T3 task runs this)
 
 1. `bin/watchmen status`. The timer runs the check at 12:00 UTC. If the last check is more than 6 hours old, run `bin/watchmen check --scheduled` (about 10 minutes).
-2. `bin/watchmen todo --json`. It lists four things:
+2. `bin/watchmen todo --json`. It lists seven things:
    - `unexplained`: sites in trouble that no live record covers. Re-check each first with `bin/watchmen check --only <slug>,<slug>`: one that answers again was a blip, drops off the list and needs no record. Research the rest.
    - `stale`: live records not reviewed in 20 hours. Look for new statements, restorations and new claims.
    - `recovered`: live records whose sites are all back. Confirm, then set `status: "resolved"` and `ended_at`.
    - `claims_due`: open fabrication claims not looked at for a week, oldest first. Take up to ten a day: has the journal posted a notice, have the authors replied in their own words, has an institution or regulator ruled, has the claimant corrected the listing? Change the status only as the rules below allow, and set `reviewed_at` either way.
+   - `person_notes`: a person read a record and wrote what is wrong with it. Do these first. Check the note against the sources: if they support the change, make it and run `bin/watchmen note <slug> --done`; if they do not, leave the record and the note as they are and say so in the report.
+   - `drafts_to_load`: records in `data/paper-claims/_drafts.json` that may now be published (see "Drafts"). Do what each `draft_note` asks, move the record into today's file, and delete it from the drafts file.
+   - `drafts_waiting_for_a_person`: drafts held until a person reads them. Leave them alone and name them in the report.
 3. Research. For more than three items, fan out research subagents (Sonnet for a single site's notice, Opus where sources conflict or claims need weighing) and give each the record format below. Look first at what the site itself says (its error page, status page, the operator's own accounts), then filings, then press, then posts.
-4. Look for new fabrication claims and rulings: first the leads in `data/paper-claims/_leads.json`, then the last day's news: Retraction Watch, the US Office of Research Integrity's case summaries, the update logs of the audit groups already on record, and news search. Add at most five new records a day, and only ones in scope (see "Fabrication claims about papers").
+4. Look for new fabrication claims and rulings: first the leads in `data/paper-claims/_leads.json`, then the last day's news: Retraction Watch, the US Office of Research Integrity's case summaries, the update logs of the audit groups already on record, and news search. Add at most five new records a day, and only ones in scope (see "Fabrication claims about papers"). A draft loaded from `drafts_to_load` counts as one of the five unless a person has read it.
 5. Write or update the JSON in `data/incidents/` and `data/paper-claims/`, set `reviewed_at` to now, and run `bin/watchmen import`. Fix anything it refuses; a refused record is not shown.
-6. Run `bin/watchmen publish`. It rebuilds `site/`, stops if a page would leak something private, uploads the folder to the public host and confirms the public address serves the new build. If it stops or the upload fails, the public site keeps yesterday's copy: say so in the report with the message it printed.
-7. Report in a few lines: what went offline since yesterday and its stated reason with the source, what came back, what is still unexplained, and any fabrication claim that is new or changed status, with what the change rests on.
+6. Run `bin/watchmen verify-claims`. It fetches the page behind each new or changed status above `claimed` and looks for the quoted words. For each quote it does not find, open the source yourself: if the quote is wrong, correct it from the page and import again; if the page is behind a login or refuses the checker, leave the record, add the fact to its `open_questions`, and name the record in the report. Never keep a status above `claimed` on a quote you could not find anywhere.
+7. Run `bin/watchmen publish`. It rebuilds `site/`, stops if a page would leak something private, uploads the folder to the public host and confirms the public address serves the new build. If it stops or the upload fails, the public site keeps yesterday's copy: say so in the report with the message it printed.
+8. Run `bin/watchmen commit-records --trailer "<your Co-Authored-By line>"`. It commits the record files that changed (`data/seed`, `data/incidents`, `data/paper-claims`, `data/org-aliases.json`) and pushes them to GitHub, so the public repo matches the public site. It touches nothing else: do not commit or push code, and do not use `git` directly for this. If it reports that it could not push, say so in the report with its message; the next run pushes what is waiting.
+9. Report in a few lines: what went offline since yesterday and its stated reason with the source, what came back, what is still unexplained, any fabrication claim that is new or changed status with what the change rests on, any quote the checker could not find, any note from a person and what was done about it, drafts waiting for a person, and whether the site and the repo were both updated.
 
 A one-day blip (a site down in one check and back in the next) needs no record. A site whose own notice gives the reason (for example "maintenance until 4 January") gets a short record that quotes the notice.
 
@@ -167,6 +177,26 @@ Dates may be given to the month (`2025-05`) or the year when that is all the sou
 
 `data/paper-claims/_leads.json` is a list of cases someone noticed and nobody has written up. The daily pass takes from it first and removes a lead once its record exists or it is judged out of scope.
 
+### Drafts
+
+`data/paper-claims/_drafts.json` holds records that are written but not public. It is not loaded and not in git. A record goes there for one of two reasons, and `draft_note` says which:
+
+- The day's limit of five new records was reached. The next daily pass loads it first.
+- It should not be published before a person has read it, because it names someone on evidence that needs a human judgement (an anonymised report, a single outlet's identification, a translation the status depends on). Set `"hold_for_person": true`. It stays a draft until a person marks it read on the reading list; the daily pass never marks a record read itself.
+
+A draft is not public, and nothing that names it may be: the repo is public too. Do not write a draft's slug, its subject's name or its source into any other file under `data/`. The checker's results and read marks for drafts are kept in `_drafts-state.json`, outside git, and move to the committed files by themselves once the record is published. `bin/watchmen commit-records` refuses to commit a file that names a draft.
+
+When in doubt whether a new record that names a person is safe to publish, make it a draft with `hold_for_person`. A day's delay costs nothing; a wrong public statement about a named person does.
+
+### A person's read
+
+Records are written by AI research agents, so two checks sit on top of them:
+
+- **The quote checker** (`bin/watchmen verify-claims`) confirms that the words a status rests on are at the address given. It says nothing about whether the status is right. Results are in `data/paper-claims/_quote-checks.json`. Where a page refuses a plain fetch it tries the journal's own API (eLife) and the Internet Archive's copy, and says which it read.
+- **The reading list** is the `/review` page of the live preview (`bin/watchmen review` prints the same list). It shows every record with what it claims, whom it names, the quote its status rests on and the checker's result, drafts first, then records the checker or a wording check flagged, then the rest. A person presses a button to record that they read a record as it is worded now (`_read.json`), or writes a sentence saying what is wrong (`_review-notes.json`, not published), which reaches the next daily pass as `person_notes`. A record whose wording changes after it was read comes back onto the list.
+
+Only a person marks a record read. An agent never runs `bin/watchmen mark-read` on its own.
+
 `scope: "set"` is for many papers flagged together (an audit that lists 500 papers): `paper` is `null`, `papers_count` and `papers_list_url` are filled, and `institutions` may be empty. A paper from such a set gets its own record once someone has answered for it specifically (an author statement, a journal notice, a correction of the listing).
 
 ## Adding a site
@@ -179,7 +209,9 @@ The public site is https://watchmen-research.michaelcummings.co. It is static fi
 `bin/watchmen export` renders every page into `site/`, and `bin/watchmen publish` does
 that and then uploads the folder to Cloudflare (a Worker named `watchmen-research` that
 serves static assets and runs no code; settings in `wrangler.jsonc`). Publish runs
-after each check (the systemd unit) and at the end of the daily pass. Nothing on this
+after each check (the systemd unit) and near the end of the daily pass, which then
+pushes the day's record changes to the public repo (`bin/watchmen commit-records`), so
+the site and the repo move together without anyone in the middle. Nothing on this
 machine is reachable from the internet, and the site stays up when this machine is off
 (the pages then say the check is late). `bin/watchmen serve --static site` shows exactly
 what the host will serve.
@@ -187,10 +219,24 @@ what the host will serve.
 - The Cloudflare API token and account ID live in `~/.config/watchmen/cloudflare.env`
   (mode 600, outside the repo). Never print the token, commit it, or put it in a report.
   `bin/watchmen publish` refuses to run if that file is readable by other users.
+  The token is named `watchmen-` plus this machine's name on Michael's personal Cloudflare account, made
+  2026-12-31, and **expires on 2028-01-01** (the `WATCHMEN_TOKEN_EXPIRES` line in that
+  file). Publish prints a warning from 30 days before. Only Michael can make a new one.
+- Two things about the public address come from the `michaelcummings.co` zone, not from
+  this repo: Cloudflare puts its managed block in front of our `robots.txt` (search
+  engines allowed, AI-training crawlers disallowed), and a redirect rule named
+  "Watchmen: http to https" (made 2026-12-31) sends `http://` requests for this one
+  hostname to `https://`. The publish token cannot change either.
 - `"publish": false` in `data/site.json` stops all uploads without touching the timer.
 - The repo is public (https://github.com/michaelcummings/watchmen), so everything in
   it is published too: the same "nothing private" rule applies to code, comments and
   commit messages as to pages.
+- `commit-records` commits only the record paths, only on `master`, and never forces a
+  push. It refuses a file that contains this machine's name, a home path, a private
+  address or the slug of an unpublished draft. If GitHub has commits this machine lacks it rebases onto them first; if that
+  conflicts it stops, keeps the local commit and says so. Code changes are not its job:
+  they go through a branch and a pull request when Michael asks for them. Commits use
+  the address in `commit_email` in `data/site.json`.
 - Corrections, replies and comments arrive as GitHub issues (the floating card on every
   page links there, beside the X account in `data/site.json`). The daily pass does not
   read issues yet; a person does.
@@ -202,9 +248,25 @@ Rules for anything that ends up on a page:
 - **Nothing private.** No hostnames of this machine, home-folder paths or private addresses. The checker scrubs addresses from what sites echo back, and the export refuses to finish if one gets through.
 - **The check time is fixed in UTC** in `systemd/watchmen-check.timer` and `data/site.json`; change both together.
 
-Fabrication-claim records name real people. Every status above `claimed` was checked
-against its quoted source on 2026-12-28 (the quote was found at the URL for all 29), but
-no person has read every record; a new record should be read by one when it can be.
+Fabrication-claim records name real people. The quote checker runs on every new or
+changed status (see "A person's read"); on 2026-12-31 it found the quote at the source
+for 37 of the 38 public records above `claimed`, the other being a news article behind
+a login. That is a check of the words, not of the judgement: `bin/watchmen review` says
+how many records a person has read, and the reading list is where they do it.
+
+## Backups
+
+`data/watchmen.db` is the only copy of the history of checks and outages; everything
+else is in git. `bin/watchmen backup` writes a compressed, verified copy to
+`~/.local/state/watchmen/backups/` (outside the project, so deleting or re-cloning the
+project folder does not take the copies with it) and keeps the newest of each of the
+last 14 days and of each of the last 24 months. The daily unit runs it before each
+upload, and `bin/watchmen status` warns when the newest copy is more than 36 hours old.
+To go back: `systemctl --user stop watchmen-web`, `bin/watchmen backup --list`,
+`bin/watchmen restore <file|latest> --yes` (the current database is moved aside, not
+deleted), then start the preview again. These copies sit on the same disk as the
+original: they protect against a damaged or deleted database, not against losing the
+machine. That is the job of the host's own backup of this machine.
 
 ## Direction
 

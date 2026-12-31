@@ -227,7 +227,7 @@ export function renderSite(s, hist) {
 
 // ---- About and method -----------------------------------------------------------------
 
-export function renderAbout({ sites, claims, records, sources }) {
+export function renderAbout({ sites, claims, records, sources, quotes = null }) {
   const { site, run } = getContext();
   const at = site.check_time_utc || '12:00';
   const gated = sites.filter((t) => t.state === 'gated').length;
@@ -284,7 +284,7 @@ export function renderAbout({ sites, claims, records, sources }) {
     <p>Every factual line in a record has a source with a link, the date we read it and a quoted passage, so you can check it yourself. Sources are labelled as official statements, filings, news reports, posts or our own observations. <a href="/sources">All ${num(sources)} sources</a>.</p>
 
     <h2 id="how-written">Who writes the records</h2>
-    <p>The checks are automatic. The records are researched and drafted by AI research agents working to the rules on this page. That is why every line carries a source and a quote: you should not have to take the record's word for anything.</p>
+    <p>The checks are automatic. The records are researched and drafted by AI research agents working to the rules on this page. That is why every line carries a source and a quote: you should not have to take the record's word for anything.${quotes && quotes.checked ? ` A script then fetches the page each claim status rests on and looks for the quoted words: at the last check it found them for ${num(quotes.found)} of ${num(quotes.checked)} records${quotes.checked > quotes.found ? ' (a page behind a login or a bot challenge cannot be checked this way)' : ''}. That confirms the words are at the source, not that the status is right.` : ''}</p>
 
     <h2 id="corrections">Corrections and replies</h2>
     <p>If a record is wrong or incomplete, or it concerns you, your paper or your institution and you want your reply on it, ${contact ? (onGithub ? contact : `write to ${contact}`) : 'tell us'}.${onGithub ? ' Issues are public, so anyone can see what was raised and what changed because of it.' : ''} We fix errors, add replies with their source, and change a status on the day the record supports the change. We do not remove a sourced record because it is unwelcome.${contact ? '' : ' <span class="muted">A contact address will be listed here before this site is made public.</span>'}</p>

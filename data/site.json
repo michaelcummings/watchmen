@@ -7,5 +7,6 @@
   "operator": null,
   "check_time_utc": "12:00",
   "stale_after_hours": 30,
-  "publish": true
+  "publish": true,
+  "commit_email": "46293+michaelcummings@users.noreply.github.com"
 }

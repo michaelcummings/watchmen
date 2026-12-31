@@ -7,6 +7,7 @@ import { openDb } from './db.mjs';
 import { siteConfig } from './site.mjs';
 import { currentState, history, lastRun, listIncidents, incidentDetail, openOutages, listPaperClaims, paperClaimDetail, orgIndex, siteDetail } from './queries.mjs';
 import { renderDashboard, renderIncident, renderIncidents, renderSources, renderNotFound, setContext, STATE, STATUS_LABEL } from './render.mjs';
+import { renderReview, markRead, markUnread, setNote, reviewCounts } from './review.mjs';
 import { renderClaims, renderClaimsEmbed, renderClaim, renderInstitutions, renderOrg, renderSite, renderAbout, renderFeed } from './render-more.mjs';
 
 export const CSP = "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'";
@@ -68,7 +69,8 @@ export function buildPage(db, path, cache = null) {
   }
   if (path === '/about') {
     return html(renderAbout({ sites: sites(), claims: claims(), records: listIncidents(db).length,
-      sources: db.prepare('SELECT count(*) AS n FROM sources').get().n }));
+      sources: db.prepare('SELECT count(*) AS n FROM sources').get().n,
+      quotes: (({ quotes_checked: checked, quotes_found: found }) => ({ checked, found }))(reviewCounts()) }));
   }
   if (path === '/feed.xml') return { status: 200, type: 'application/atom+xml; charset=utf-8', body: renderFeed(feedItems(db)) };
   if (path === '/api/status.json') return json({ updated: 'once a day; see run.finished_at', run, sites: sites(), open_outages: openOutages(db) });
@@ -91,12 +93,48 @@ export function allPaths(db) {
 
 const HEADERS = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'Content-Security-Policy': CSP };
 
+// The reading list (src/review.mjs) is the one part of the preview that takes input:
+// three small forms, accepted only from the page itself.
+const REVIEW_HEADERS = { ...HEADERS, 'Content-Security-Policy': CSP.replace("form-action 'none'", "form-action 'self'"), 'X-Robots-Tag': 'noindex' };
+const REVIEW_POSTS = {
+  '/review/read': (f) => markRead([f.get('slug') || '']).unknown.length === 0,
+  '/review/unread': (f) => markUnread(f.get('slug') || ''),
+  '/review/note': (f) => setNote(f.get('slug') || '', f.get('note') || ''),
+};
+
+function reviewPost(req, res, pathname) {
+  const origin = req.headers.origin, site = req.headers['sec-fetch-site'];
+  let sameOrigin = !site || site === 'same-origin';
+  if (origin) { try { sameOrigin &&= new URL(origin).host === req.headers.host; } catch { sameOrigin = false; } }
+  if (!sameOrigin || !/^application\/x-www-form-urlencoded/i.test(req.headers['content-type'] || '')) { res.writeHead(403, { 'Content-Type': 'text/plain' }).end('refused\n'); return; }
+  let body = '';
+  req.on('data', (d) => { body += d; if (body.length > 16_384) req.destroy(); });
+  req.on('end', () => {
+    try {
+      const form = new URLSearchParams(body);
+      REVIEW_POSTS[pathname](form);
+      res.writeHead(303, { Location: `/review#${encodeURIComponent(form.get('slug') || '')}`, ...REVIEW_HEADERS }).end();
+    } catch (e) {
+      console.error(e);
+      res.writeHead(500, { 'Content-Type': 'text/plain' }).end('error\n');
+    }
+  });
+}
+
 export function serve({ host = '127.0.0.1', port = 8790 } = {}) {
   const db = openDb();
   const server = createServer((req, res) => {
+    const { pathname: rawPath } = new URL(req.url, 'http://x');
+    if (req.method === 'POST' && rawPath in REVIEW_POSTS) { reviewPost(req, res, rawPath); return; }
     if (req.method !== 'GET' && req.method !== 'HEAD') { res.writeHead(405, { Allow: 'GET, HEAD' }).end(); return; }
     try {
       const { pathname } = new URL(req.url, 'http://x');
+      if (pathname === '/review' || pathname === '/review/') {
+        setContext({ site: siteConfig(), run: lastRun(db) });
+        res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', ...REVIEW_HEADERS });
+        res.end(req.method === 'HEAD' ? undefined : renderReview());
+        return;
+      }
       const page = buildPage(db, pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname);
       res.writeHead(page.status, { 'Content-Type': page.type, ...HEADERS });
       res.end(req.method === 'HEAD' ? undefined : page.body);

@@ -26,6 +26,15 @@ const HELP = `watchmen <command>
                          (refuses to finish if a page contains this machine's name, a home path or a private address)
   publish                export, then upload ./site to the public host and confirm it is being served
       --no-export        upload ./site as it is     --dry-run   go through the upload without sending anything
+  verify-claims          fetch the source behind each claim status above "claimed" and check the quote is there
+      --all              recheck every record (default: only new or changed ones)   --only a,b
+  review                 the claim records a person has not read yet, and what the last quote check found
+  mark-read <slug,...>   record that a person has read these records as they are worded now   --all
+  note <slug> "<text>"   leave a note on a record for the daily pass   --done   remove it once it is dealt with
+  commit-records         commit the record files that changed and push them to GitHub (records only, never code)
+      --no-push          commit without pushing     --trailer "<line>"   a last line for the commit message
+  backup                 write a compressed copy of the check database outside the project   --list   show the copies
+  restore <file|latest>  put a copy back as the live database (the current one is moved aside)   --yes
   serve                  run the live preview   --host 127.0.0.1   --port 8790
       --static <dir>     serve an exported folder instead, exactly as a static host would
   render <path>          print one page as HTML (/, /claims, /claim/<slug>, /incident/<slug>, /site/<slug>, /about, /embed ...)
@@ -34,7 +43,9 @@ const HELP = `watchmen <command>
 const ICON = { up: 'ok  ', gated: 'gate', degraded: 'warn', down: 'DOWN' };
 
 async function main() {
-  if (cmd === 'help' || cmd === '--help' || cmd === '-h') return console.log(HELP);
+  // Asking any command for help prints the help and does nothing else: several commands
+  // upload, push or overwrite, and none of them may run by accident.
+  if (cmd === 'help' || cmd === '--help' || cmd === '-h' || rest.includes('--help') || rest.includes('-h')) return console.log(HELP);
 
   if (cmd === 'serve') {
     const { serve, serveStatic } = await import('../src/web.mjs');
@@ -70,8 +81,10 @@ async function main() {
       for (const p of res.todo) console.log(`  before going public: ${p}`);
     }
     if (cmd === 'export') return;
-    const { publishSite } = await import('../src/publish.mjs');
+    const { publishSite, tokenExpiryNote } = await import('../src/publish.mjs');
     const pub = await publishSite(out, { dryRun: flag('dry-run') });
+    const expiry = tokenExpiryNote();
+    if (expiry) console.error(`warning: ${expiry}`);
     if (!pub.ok) {
       console.error(`not published: ${pub.note}`);
       process.exitCode = 1;
@@ -109,6 +122,95 @@ async function main() {
     return;
   }
 
+  if (cmd === 'verify-claims') {
+    const { verifyClaims } = await import('../src/verify.mjs');
+    const only = opt('only') ? opt('only').split(',') : null;
+    const rows = verifyClaims({ all: flag('all'), only, log: (l) => console.log(l) });
+    const found = rows.filter((r) => r.ok).length;
+    const missing = rows.filter((r) => r.fetched && !r.ok);
+    const unread = rows.filter((r) => !r.fetched);
+    console.log(rows.length ? `${rows.length} checked: quote found for ${found}, not found for ${missing.length}, page unreadable for ${unread.length}` : 'nothing new to check (use --all to recheck every record)');
+    if (missing.length) process.exitCode = 3;
+    return;
+  }
+
+  if (cmd === 'review') {
+    const { reviewItems, reviewOrder, reviewCounts } = await import('../src/review.mjs');
+    const items = reviewOrder(reviewItems()), n = reviewCounts(items);
+    if (flag('json')) return console.log(JSON.stringify({ counts: n, records: items.map((i) => ({ slug: i.r.slug, status: i.r.status, file: i.file, draft: i.draft, read: i.current, changed_since_read: i.changed, note: i.note?.note || null, flags: i.flags })) }, null, 2));
+    console.log(`${n.read} of ${n.records} public records read by a person in their present wording; ${n.changed} changed since they were read; ${n.drafts} drafts (${n.drafts_waiting} waiting for a person); ${n.notes} notes waiting`);
+    console.log(`quote found at the source for ${n.quotes_found} of ${n.quotes_checked} checked records`);
+    for (const i of items.filter((x) => !x.current || x.note)) {
+      console.log(`  ${(i.draft ? 'draft' : i.changed ? 'changed' : 'unread').padEnd(8)} ${i.r.status.padEnd(12)} ${i.r.slug}${i.note ? `  NOTE: ${i.note.note}` : ''}${i.flags.length ? `  [${i.flags.join(' ')}]` : ''}`.slice(0, 260));
+    }
+    console.log('The reading list with each record laid out is the /review page of the live preview.');
+    return;
+  }
+
+  if (cmd === 'mark-read') {
+    const { markRead } = await import('../src/review.mjs');
+    const slugs = rest.filter((x) => !x.startsWith('--')).flatMap((x) => x.split(',')).filter(Boolean);
+    if (!slugs.length && !flag('all')) { console.error('usage: watchmen mark-read <slug,...> | --all\nThis records that a person read the record. An agent does not run it on its own.'); process.exitCode = 2; return; }
+    const { done, unknown } = markRead(slugs, { all: flag('all') });
+    console.log(`marked as read: ${done.length ? done.join(', ') : 'nothing new'}`);
+    if (unknown.length) { console.error(`no such record: ${unknown.join(', ')}`); process.exitCode = 1; }
+    return;
+  }
+
+  if (cmd === 'note') {
+    const { setNote } = await import('../src/review.mjs');
+    const words = rest.filter((x) => !x.startsWith('--'));
+    const [slug, ...text] = words;
+    if (!slug || (!text.length && !flag('done'))) { console.error('usage: watchmen note <slug> "<what is wrong>" | watchmen note <slug> --done'); process.exitCode = 2; return; }
+    if (!setNote(slug, flag('done') ? '' : text.join(' '))) { console.error(`no such record: ${slug}`); process.exitCode = 1; return; }
+    console.log(flag('done') ? `note removed from ${slug}` : `note saved on ${slug}; the next daily pass will see it in "todo"`);
+    return;
+  }
+
+  if (cmd === 'backup') {
+    const { backupDb, listBackups, BACKUP_DIR } = await import('../src/backup.mjs');
+    if (flag('list')) {
+      const all = listBackups();
+      console.log(`${all.length} copies in ${BACKUP_DIR}`);
+      for (const b of all) console.log(`  ${b.name}  ${(b.bytes / 1024).toFixed(0)} KB`);
+      return;
+    }
+    db.close();
+    const b = backupDb();
+    console.log(`backup written: ${b.file} (${(b.bytes / 1024).toFixed(0)} KB; ${b.checks} checks, ${b.runs} runs, ${b.outages} outages, last run ${b.last_check || "never"}); ${b.kept} copies kept${b.removed.length ? `, ${b.removed.length} old removed` : ''}`);
+    return;
+  }
+
+  if (cmd === 'restore') {
+    const { restoreDb } = await import('../src/backup.mjs');
+    const which = rest.find((a) => !a.startsWith('--'));
+    if (!which || !flag('yes')) {
+      console.error('usage: watchmen restore <file|latest> --yes\nStop the preview first (systemctl --user stop watchmen-web). The current database is moved aside, not deleted.');
+      process.exitCode = 2;
+      return;
+    }
+    db.close();
+    const r = restoreDb(which);
+    console.log(`restored from ${r.from}: ${r.checks} checks, ${r.runs} runs, ${r.outages} outages, last run ${r.last_check || "never"}`);
+    for (const m of r.moved) console.log(`  the previous file is now ${m}`);
+    console.log('next: bin/watchmen import, then systemctl --user start watchmen-web');
+    return;
+  }
+
+  if (cmd === 'commit-records') {
+    const { commitRecords } = await import('../src/repo.mjs');
+    const r = commitRecords({ push: !flag('no-push'), trailer: opt('trailer') });
+    const what = r.sha ? `records committed: ${r.sha} (${r.files} file${r.files === 1 ? '' : 's'})` : r.pushed ? 'no new record changes; earlier commits' : 'no record changes to commit';
+    if (!r.ok) {
+      console.error(`${r.sha ? `${what}; ` : ''}not pushed: ${r.note}`);
+      process.exitCode = 1;
+      return;
+    }
+    console.log(`${what}${r.pushed ? ', pushed to GitHub' : r.note ? `; ${r.note}` : ''}`);
+    if (r.leftover) console.log(`  ${r.leftover} other file(s) in the checkout have changes that are not records and were left alone`);
+    return;
+  }
+
   if (cmd === 'status') {
     const rows = currentState(db);
     const run = lastRun(db);
@@ -116,6 +218,13 @@ async function main() {
     const count = (s) => rows.filter((r) => r.state === s).length;
     console.log(`last check: ${run ? run.finished_at : 'never'}`);
     console.log(`${rows.length} sites: ${count('up')} up, ${count('down')} down, ${count('degraded')} degraded, ${count('gated')} not visible`);
+    const { lastBackup } = await import('../src/backup.mjs');
+    const kept = lastBackup();
+    console.log(!kept ? 'last database backup: NONE (run bin/watchmen backup)'
+      : `last database backup: ${kept.at}${kept.hours > 36 ? ` (WARNING: ${Math.round(kept.hours)} hours old; the daily backup is not running)` : ''}, ${kept.kept} copies kept`);
+    const { reviewCounts } = await import('../src/review.mjs');
+    const rv = reviewCounts();
+    console.log(`claim records: a person has read ${rv.read} of ${rv.records} as now worded${rv.changed ? ` (${rv.changed} changed since)` : ''}; ${rv.drafts_waiting} drafts waiting for a person; quote found at the source for ${rv.quotes_found} of ${rv.quotes_checked}`);
     for (const o of openOutages(db)) {
       const why = o.incidents.length ? `[${o.incidents.map((i) => i.slug).join(', ')}]` : '[no record yet]';
       console.log(`${ICON[o.worst_state]}  ${o.slug.padEnd(30)} since ${o.opened_at.slice(0, 16)}Z  ${why}  ${o.last_note || ''}`.slice(0, 220));
@@ -134,6 +243,11 @@ async function main() {
     for (const r of t.recovered) console.log(`  ${r.incident}`);
     console.log(`open fabrication claims not looked at for a week: ${t.claims_due.length}`);
     for (const c of t.claims_due.slice(0, 15)) console.log(`  ${c.claim} (${c.status}), last reviewed ${c.reviewed_at}`);
+    console.log(`notes a person left on a record: ${t.person_notes.length}`);
+    for (const n of t.person_notes) console.log(`  ${n.claim}: ${n.note}`.slice(0, 300));
+    console.log(`drafts ready to load: ${t.drafts_to_load.length}`);
+    for (const d of t.drafts_to_load) console.log(`  ${d.claim} (${d.status}): ${d.why}`);
+    if (t.drafts_waiting_for_a_person.length) console.log(`drafts waiting for a person to read them: ${t.drafts_waiting_for_a_person.join(', ')}`);
     return;
   }
 

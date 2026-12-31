@@ -31,8 +31,8 @@
     "evidence_offered": "Videos and a description of fixed numerical relationships between columns, for example in Figure 4c.",
     "status": "likely",
     "status_basis": "Nature retracted the paper after a Tongji University investigation; the note questions the authenticity of the data but does not use the word fabrication.",
-    "status_basis_quote": "the concerns regarding the authenticity of these data are extensive and persistent",
-    "status_basis_source": "https://web.archive.org/web/20260802155230/https://www.nature.com/articles/s41586-026-10942-5",
+    "status_basis_quote": "the Editors determined that the explanation for the similarities found in the γH2AX quantification data was not satisfactory, that the concerns regarding the authenticity of these data are extensive and persistent, and that the independent confirmation of the paper’s conclusions, as reported to the Journal by the institution, was incomplete.",
+    "status_basis_source": "https://www.nature.com/articles/s41586-026-10942-5",
     "status_changed_at": "2026-07-29",
     "paper_status": "retracted",
     "response": "Tongji University found academic misconduct in how cell counts were obtained, attributed the data to first author Jin, and found that corresponding author Wang failed to supervise. Wang agreed to the retraction; Jin and four other authors disagreed.",
@@ -64,6 +64,11 @@
         "at": "2026-07-29",
         "event": "Nature retracts the paper.",
         "source": "https://web.archive.org/web/20260802155230/https://www.nature.com/articles/s41586-026-10942-5"
+      },
+      {
+        "at": "2026-04-23",
+        "event": "Nature added an editor's note saying concerns had been raised about the reliability of the data.",
+        "source": "https://www.nature.com/articles/s41586-024-08248-5"
       }
     ],
     "sources": [
@@ -106,17 +111,48 @@
         "retrieved_at": "2026-12-28",
         "quote": "after an investigation confirmed intentional data fabrication",
         "relevance": "A news report describes the finding as fabrication."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-026-10942-5",
+        "title": "Retraction Note: Human HDAC6 senses valine abundancy to regulate DNA damage",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-07-29",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "the Editors determined that the explanation for the similarities found in the γH2AX quantification data was not satisfactory, that the concerns regarding the authenticity of these data are extensive and persistent, and that the independent confirmation of the paper’s conclusions, as reported to the Journal by the institution, was incomplete.",
+        "relevance": "The journal's reason for retracting, read first-hand."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-026-10942-5",
+        "title": "Retraction Note: Human HDAC6 senses valine abundancy to regulate DNA damage",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-07-29",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Ping Wang, Yihua Chen, and Jian Yuan agree with this retraction. Jiali Jin, Tong Meng, Ya-Xu Li, Cong Jiang, and Cizhong Jiang disagree with this retraction.",
+        "relevance": "Which authors agree and which disagree."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-024-08248-5",
+        "title": "RETRACTED ARTICLE: Human HDAC6 senses valine abundancy to regulate DNA damage (article page)",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-04-23",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Editor's note: Readers are alerted that concerns have been raised regarding the reliability of data presented in this article.",
+        "relevance": "The editor's note before the retraction."
       }
     ],
     "open_questions": [
-      "The university's own web page for the 6 May notice was not opened. Caixin calls the finding intentional data fabrication; the notice as reprinted says academic misconduct, so the status is held at likely.",
+      "The university's own web page for the 6 May notice was not opened. Caixin calls the finding intentional data fabrication; the notice as reprinted says academic misconduct, and Nature's retraction notice (read 30 December 2026) speaks of authenticity concerns without the words fabrication or falsification, so the status is held at likely.",
       "The exact date of the blogger's first video was not sourced."
     ],
     "papers_count": null,
     "papers_list_url": null,
     "publishers": [],
     "ai_assisted": false,
-    "reviewed_at": "2026-12-28T15:08:26Z"
+    "reviewed_at": "2026-12-30T14:25:23Z",
+    "status_limits": "Nature's notice questions the authenticity of the data and withdraws the editors' confidence in it, but does not use the words fabrication or falsification or say who produced the data. Ping Wang, Yihua Chen and Jian Yuan agreed with the retraction; Jiali Jin, Tong Meng, Ya-Xu Li, Cong Jiang and Cizhong Jiang disagreed."
   },
   {
     "slug": "lu-2026-indiana-breast-cancer-images",
@@ -337,7 +373,7 @@
     "method": "Forensic analysis of posted datasets",
     "evidence_offered": "A report on four studies sent to Harvard, later a four-part public series.",
     "status": "proven",
-    "status_basis": "A Harvard Business School investigation committee found that Gino committed research misconduct on all five allegations (one determination was not unanimous).",
+    "status_basis": "A Harvard Business School investigation committee found that Gino committed research misconduct on all five allegations (one determination was not unanimous). The report words each of the five as an allegation that she falsified and/or fabricated data; the first reads: “Dr. Gino falsified and/or fabricated the dataset for Study 3a in the 2020 JPSP Paper by altering observations to affect the significance of findings of the study in the hypothesized direction.”",
     "status_basis_quote": "committed research misconduct intentionally, knowingly, or recklessly, with regard to all five allegations examined",
     "status_basis_source": "https://datacolada.org/wp-content/uploads/Harvard-Report-on-Gino.pdf",
     "status_changed_at": "2023-03-07",
@@ -393,6 +429,16 @@
         "retrieved_at": "2026-12-28",
         "quote": "the Investigation Committee has determined, by a preponderance of the evidence, that Professor Gino",
         "relevance": "The finding."
+      },
+      {
+        "url": "https://datacolada.org/wp-content/uploads/Harvard-Report-on-Gino.pdf",
+        "title": "Final Report of Investigation Committee Concerning Allegations against Professor Francesca Gino, Case RI21-001: the allegations (report page 2; page 3 of the court exhibit)",
+        "publisher": "Harvard Business School, filed in US District Court",
+        "kind": "filing",
+        "published_at": "2023-03-07",
+        "retrieved_at": "2026-12-31",
+        "quote": "Dr. Gino falsified and/or fabricated the dataset for Study 3a in the 2020 JPSP Paper by altering observations to affect the significance of findings of the study in the hypothesized direction.",
+        "relevance": "Shows that the five allegations the committee upheld are allegations of falsifying and/or fabricating data. The text of this page of the PDF cannot be read by a script; it was read from the page image."
       },
       {
         "url": "https://www.thecrimson.com/article/2026/11/5/gino-case-summary-judgment/",
@@ -1349,5 +1395,742 @@
     "publishers": [],
     "ai_assisted": false,
     "reviewed_at": "2026-12-28T15:08:26Z"
+  },
+  {
+    "slug": "arshad-2022-chemengj-nanocarbon-spectra",
+    "title": "Electrocatalyst paper in Chemical Engineering Journal (2022): Swedish board finds data in figures 2b and 2c fabricated or falsified, and clears co-author Anders Hagfeldt",
+    "scope": "paper",
+    "paper": {
+      "title": "N-coordinated bimetallic defect-rich nanocarbons as highly efficient electrocatalysts in advanced energy conversion applications",
+      "authors": [
+        "Asim Arshad",
+        "Sining Yun",
+        "Jing Shi",
+        "Menglong Sun",
+        "Nosheen Zafar",
+        "Anders Hagfeldt"
+      ],
+      "journal": "Chemical Engineering Journal",
+      "publisher": "Elsevier",
+      "year": 2022,
+      "doi": "10.1016/j.cej.2022.134913",
+      "url": "https://doi.org/10.1016/j.cej.2022.134913"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Xi'an University of Architecture and Technology",
+      "Xi'an Jiaotong University City College",
+      "École Polytechnique Fédérale de Lausanne"
+    ],
+    "field": "materials chemistry (electrocatalysis)",
+    "claim": "The noise in the Raman spectra of figure 2c repeats in patterns a real measurement would not produce, and two XPS spectra in figure 2b share an identical stretch of noise; a complaint to Sweden's misconduct board then alleged falsification or fabrication of these figures.",
+    "claim_quote": "The Raman spectra in Fig. 2c of this paper show repetitive patterns in their noise, some of which are annotated below",
+    "claimed_by": "Anonymous PubPeer users posting as Orchestes Quercus (figure 2c) and Hoya Camphorifolia (figure 2b); then Leonid Schneider, in a complaint to Npof",
+    "claimed_at": "2022-08-24",
+    "claim_url": "https://pubpeer.com/publications/F2F0B552612E6448FD7BB63215B505",
+    "method": "Visual comparison of the noise in published spectra (Raman, figure 2c; XPS, figure 2b)",
+    "ai_assisted": false,
+    "evidence_offered": "Annotated enlargements of figure 2c showing repeated noise fragments, and of figure 2b showing a duplicated stretch of noise at the higher-energy end of two spectra.",
+    "status": "proven",
+    "status_basis": "Sweden's National Board for Assessment of Research Misconduct (Npof) decided on 1 September 2023 that the data in figures 2b and 2c had either been fabricated or falsified, a serious deviation from good research practice, while clearing Anders Hagfeldt of research misconduct.",
+    "status_basis_quote": "Nämnden ansåg att de två figurerna antingen hade hittats på, det vill säga fabricerats, eller hade ändrats utan att det var berättigat, det vill säga förfalskats.",
+    "status_basis_source": "https://npof.se/beslut/32220101/",
+    "status_changed_at": "2023-09-01",
+    "status_limits": "Npof examined only Anders Hagfeldt, the one author it had jurisdiction over (through his post at Uppsala University). It found him careless (\"oaktsam\") but not grossly negligent and so not guilty of research misconduct. The decision does not say who fabricated or falsified the data and finds none of the other five authors (Asim Arshad, Sining Yun, Jing Shi, Menglong Sun, Nosheen Zafar) responsible; it did not examine them. It could not say whether the data were fabricated or falsified because the raw data were never produced. A second paper in the same complaint (Nano Energy, 2020) was not examined.",
+    "paper_status": "published",
+    "response": "Corresponding author Sining Yun replied on PubPeer that the repeated patterns in figure 2c were a glitch of the Raman instrument. Anders Hagfeldt told Npof that he had no part in the measurements, saw only the finished figures, now sees identical noise in figure 2b that he cannot explain without the raw data, could not obtain those data from the co-authors, and had taken the initiative to withdraw the paper. After the decision Uppsala University quoted him as relieved.",
+    "response_quote": "We are also noticing the repeated patterns in the noise signals of the samples tested by the same spectrometer lately (Raman Microscope, InVia, Renishaw), which is a machine-generated glitch and unavoidable.",
+    "response_source": "https://web.archive.org/web/20240911104709/https://pubpeer.com/publications/F2F0B552612E6448FD7BB63215B505",
+    "summary": "On PubPeer in August 2022, anonymous users pointed to repeating patterns in the noise of the Raman spectra in figure 2c and a duplicated stretch of noise in two XPS spectra in figure 2b. Leonid Schneider reported the paper to Sweden's National Board for Assessment of Research Misconduct (Npof) on 1 September 2022, because co-author Anders Hagfeldt had become vice-chancellor of Uppsala University. In its decision of 1 September 2023 the board found that the noise in two spectra of figure 2b is identical and must have been copied, and that the data in figures 2b and 2c were either made up (fabricated) or altered without justification (falsified); its summary on its own site says the same of the two figures (\"antingen hade hittats på, det vill säga fabricerats, eller hade ändrats utan att det var berättigat, det vill säga förfalskats\": either made up, that is fabricated, or altered without justification, that is falsified). It held that Hagfeldt had been careless but not grossly negligent and so was not guilty of research misconduct. Neither the board nor Hagfeldt obtained the raw data from the co-authors who ran the experiments. As of 29 December 2026 Crossref lists no retraction or correction notice for the paper.",
+    "timeline": [
+      {
+        "at": "2022-01-29",
+        "event": "Paper published online.",
+        "source": "https://api.openalex.org/works/doi:10.1016/j.cej.2022.134913"
+      },
+      {
+        "at": "2022-08-24",
+        "event": "PubPeer comment points to repeated patterns in the noise of figure 2c.",
+        "source": "https://web.archive.org/web/20240911104709/https://pubpeer.com/publications/F2F0B552612E6448FD7BB63215B505"
+      },
+      {
+        "at": "2022-08-27",
+        "event": "Corresponding author Sining Yun replies that it is an instrument glitch; another PubPeer user reports duplicated noise in figure 2b.",
+        "source": "https://web.archive.org/web/20240911104709/https://pubpeer.com/publications/F2F0B552612E6448FD7BB63215B505"
+      },
+      {
+        "at": "2022-09-01",
+        "event": "Leonid Schneider's complaint reaches Npof.",
+        "source": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf"
+      },
+      {
+        "at": "2023-09-01",
+        "event": "Npof decision: data in figures 2b and 2c fabricated or falsified; Hagfeldt not guilty of research misconduct.",
+        "source": "https://npof.se/beslut/32220101/"
+      },
+      {
+        "at": "2023-09-11",
+        "event": "Uppsala University announces that Hagfeldt has been cleared.",
+        "source": "https://www.uu.se/en/staff/news/2023/2023-09-11-vice-chancellor-anders-hagfeldt-cleared-in-research-misconduct-case"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://npof.se/beslut/32220101/",
+        "title": "Beslut i ärende 3.2-22/0101",
+        "publisher": "Nämnden för prövning av oredlighet i forskning (Npof)",
+        "kind": "official",
+        "published_at": "2023-09-01",
+        "retrieved_at": "2026-12-29T13:40:00Z",
+        "quote": "Forskaren ansågs inte ha agerat grovt oaktsamt och friades därför från misstankar om oredlighet i forskning.",
+        "relevance": "The board's own summary of the decision: figures fabricated or falsified, the researcher cleared because not grossly negligent. Lists the decision date as 2023-09-01 and the suspected misconduct as fabrication and falsification."
+      },
+      {
+        "url": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf",
+        "title": "Beslut i fråga om oredlighet i forskning, Dnr 3.2-22/0101 (signed decision, copy posted by the complainant)",
+        "publisher": "Npof, via For Better Science",
+        "kind": "official",
+        "published_at": "2023-09-01",
+        "retrieved_at": "2026-12-29T13:35:00Z",
+        "quote": "Nämnden bedömer sammanfattningsvis att data i figur 2b antingen har hittats på, det vill säga fabricerats, eller har ändrats utan att det är berättigat, det vill säga förfalskats.",
+        "relevance": "The full decision, PDF page 7. Page 8 says the same of figure 2c (\"antingen hittats på, det vill säga fabricerats, eller att data har ändrats utan att det är berättigat och därmed innehåller förfalskning\"); page 1 records the complaint from Leonid Schneider on 1 September 2022."
+      },
+      {
+        "url": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf",
+        "title": "Beslut i fråga om oredlighet i forskning, Dnr 3.2-22/0101 (signed decision, copy posted by the complainant)",
+        "publisher": "Npof, via For Better Science",
+        "kind": "official",
+        "published_at": "2023-09-01",
+        "retrieved_at": "2026-12-29T13:35:00Z",
+        "quote": "Nämnden anser att Anders Hagfeldt varit oaktsam när han inte fäst större uppmärksamhet vid figurerna. Det rör sig dock om två enstaka fel i en artikel, vilket inte kan anses vara så klandervärt att det utgör grov oaktsamhet.",
+        "relevance": "PDF page 10 (scanned page, read as an image): why Hagfeldt is cleared. Gloss: the board finds Hagfeldt was careless in not paying more attention to the figures, but two isolated errors in one article are not so blameworthy as to be gross negligence."
+      },
+      {
+        "url": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf",
+        "title": "Beslut i fråga om oredlighet i forskning, Dnr 3.2-22/0101 (signed decision, copy posted by the complainant)",
+        "publisher": "Npof, via For Better Science",
+        "kind": "official",
+        "published_at": "2023-09-01",
+        "retrieved_at": "2026-12-29T13:35:00Z",
+        "quote": "Nämnden och Anders Hagfeldt har var för sig begärt att få ta del av rådata",
+        "relevance": "PDF page 7: the board and Hagfeldt each asked the co-authors who ran and stored the experiments for the raw data; the next sentence says the board received neither the raw data nor answers (its text layer reads \"Nämnden har inte tätt del av rådata och inte fått svar på frågorna\", \"tätt\" being a scan error for \"fått\")."
+      },
+      {
+        "url": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf",
+        "title": "Beslut i fråga om oredlighet i forskning, Dnr 3.2-22/0101 (signed decision, copy posted by the complainant)",
+        "publisher": "Npof, via For Better Science",
+        "kind": "official",
+        "published_at": "2023-09-01",
+        "retrieved_at": "2026-12-29T13:35:00Z",
+        "quote": "Efter att felen uppdagades har han ilirsökt få tillgång till rådatan från de författare som arbetat med den, men han anger att det inte har varit möjligt. Han har därför tagit initiativ till att dra tillbaka artikeln.",
+        "relevance": "PDF page 3: Hagfeldt's account to the board (\"ilirsökt\" is the PDF's text layer for \"försökt\", tried). Gloss: after the errors came to light he tried to get the raw data from the authors who worked on it, without success, and so took the initiative to withdraw the article."
+      },
+      {
+        "url": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf",
+        "title": "Beslut i fråga om oredlighet i forskning, Dnr 3.2-22/0101 (signed decision, copy posted by the complainant)",
+        "publisher": "Npof, via For Better Science",
+        "kind": "official",
+        "published_at": "2023-09-01",
+        "retrieved_at": "2026-12-29T13:35:00Z",
+        "quote": "Hans bedömning är att det inte är fråga om fabricering eller förfalskning.",
+        "relevance": "PDF page 5: one of the board's two experts, Thomas Wågberg, judged that it was not fabrication or falsification; the other, Anna Martinelli, judged the data manipulated. The board reached its own conclusion."
+      },
+      {
+        "url": "https://web.archive.org/web/20240911104709/https://pubpeer.com/publications/F2F0B552612E6448FD7BB63215B505",
+        "title": "PubPeer thread on the paper (Internet Archive copy of 11 September 2024)",
+        "publisher": "PubPeer",
+        "kind": "archive",
+        "published_at": "2022-08-24",
+        "retrieved_at": "2026-12-29T13:39:00Z",
+        "quote": "The XPS spectroscope also seems to be malfunctioning (FIg 2b), with two spectra showing a duplicated stretch of noise at the higher-energy end.",
+        "relevance": "Comment #4, Hoya Camphorifolia, 27 August 2022. The thread also holds the first comment (24 August 2022) and Sining Yun's reply (27 August 2022). The live PubPeer page answered with a bot challenge."
+      },
+      {
+        "url": "https://www.uu.se/en/staff/news/2023/2023-09-11-vice-chancellor-anders-hagfeldt-cleared-in-research-misconduct-case",
+        "title": "Vice-Chancellor Anders Hagfeldt cleared in research misconduct case",
+        "publisher": "Uppsala University",
+        "kind": "official",
+        "published_at": "2023-09-11",
+        "retrieved_at": "2026-12-29T13:40:00Z",
+        "quote": "“I’m relieved; any other outcome would have been remarkable. It has taken a year, but it’s a great feeling to know this issue has been laid to rest,” comments Hagfeldt.",
+        "relevance": "Hagfeldt's response to the decision, on his university's site."
+      },
+      {
+        "url": "https://forbetterscience.com/2023/09/12/swedish-rector-anders-hagfeldt-pronounced-innocent-of-papermilling/",
+        "title": "Swedish rector Anders Hagfeldt pronounced innocent of papermilling",
+        "publisher": "For Better Science (Leonid Schneider)",
+        "kind": "claim",
+        "published_at": "2023-09-12",
+        "retrieved_at": "2026-12-29T13:41:00Z",
+        "quote": "The investigation took place upon my notification of suspected research misconduct based on PubPeer findings made by my colleagues",
+        "relevance": "The complainant says his report rested on the PubPeer findings; he also writes that he expected the paper to be retracted."
+      },
+      {
+        "url": "https://api.openalex.org/works/doi:10.1016/j.cej.2022.134913",
+        "title": "OpenAlex record for the paper",
+        "publisher": "OpenAlex",
+        "kind": "official",
+        "published_at": "2022-01-29",
+        "retrieved_at": "2026-12-29T13:43:00Z",
+        "quote": "Functional Materials Laboratory (FML), School of Materials Science & Engineering, Xi’an University of Architecture and Technology, Xi’an, Shaanxi 710055, China",
+        "relevance": "Author affiliations as printed in the paper (also Xi'an Jiaotong University City College for Jing Shi and EPFL for Hagfeldt); OpenAlex lists is_retracted false. Crossref's record (api.crossref.org/works/10.1016/j.cej.2022.134913) lists no update notice."
+      }
+    ],
+    "open_questions": [
+      "Hagfeldt told the board in 2023 that he had taken the initiative to withdraw the paper, but Crossref and OpenAlex list no retraction or correction notice as of 29 December 2026, and ScienceDirect refused automated access, so the article page itself was not seen. Has Elsevier acted, and if not, why not?",
+      "No response from the five other authors to the board's finding has been found. The board says it asked them for the raw data and got no answer. Sining Yun's 2022 PubPeer reply predates the finding.",
+      "Npof's decision text is in Swedish; Uppsala University said an English version was \"coming soon\". The English glosses here are ours.",
+      "The decision PDF read here is the complainant's copy on For Better Science; Npof's own page gives the same finding in summary but no download link was found on it."
+    ],
+    "reviewed_at": "2026-12-29T13:57:40Z"
+  },
+  {
+    "slug": "yu-2025-jasn-pak4-kidney-injury",
+    "title": "PAK4 and acute kidney injury paper (JASN, 2025): retracted after KAIST committee determined falsification",
+    "scope": "paper",
+    "paper": {
+      "title": "p21-Activated Kinase 4 and Ischemic Acute Kidney Injury in Mice and Humans",
+      "authors": [
+        "Hwang Chan Yu",
+        "Byeoung Hoon Chung",
+        "Yoejin Kim",
+        "Yoonji Lee",
+        "Seung-Yong Seo",
+        "Eun Ju Bae",
+        "Byung-Hyun Park"
+      ],
+      "journal": "Journal of the American Society of Nephrology",
+      "publisher": "Wolters Kluwer Health, for the American Society of Nephrology",
+      "year": 2025,
+      "doi": "10.1681/ASN.0000000649",
+      "url": "https://doi.org/10.1681/ASN.0000000649"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Korea Advanced Institute of Science and Technology",
+      "Jeonbuk National University",
+      "Chung-Ang University",
+      "Sungkyunkwan University",
+      "Gachon University"
+    ],
+    "field": "nephrology",
+    "claim": "Images in several figures appear duplicated or spliced, and some phosphoprotein blots appear to come from different blots than their matching total-protein blots.",
+    "claim_quote": "Through image evaluation tools, following receipt of an anonymous email from a reader, potential image manipulation was detected.",
+    "claimed_by": "An anonymous reader, by email to the journal (as the journal describes it); the first public statement is the journal's expression of concern",
+    "claimed_at": null,
+    "claim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065205/",
+    "method": "Image comparison: the reader's email, then the journal's own image evaluation tools and an independent expert",
+    "ai_assisted": false,
+    "evidence_offered": "The journal's expression of concern lists the panels: duplications in Figures 1C, 2C, 7C and Supplemental Figures 2C and 10B, a splice in Figure 2D, and phospho/total protein pairs apparently from different blots in Figures 2D and 8A and Supplemental Figures 2D, 8D and 9E.",
+    "status": "proven",
+    "status_basis": "The journal's retraction notice of 18 May 2026 states that the Research Integrity Committee of the Korea Advanced Institute of Science and Technology reviewed the data and images and made a determination of falsification.",
+    "status_basis_quote": "In addition, the data and images were reviewed by the Korea Advanced Institute of Science and Technology Research Integrity Committee, which made a determination of falsification.",
+    "status_basis_source": "https://doi.org/10.1681/ASN.0000001155",
+    "status_changed_at": "2026-05-18",
+    "status_limits": "The notice names no person: it does not say whom the KAIST committee found responsible, and it names none of the fifteen authors. The committee's own report has not been found, so the finding is known only as the journal states it.",
+    "paper_status": "retracted",
+    "response": "Before the expression of concern, the authors published a correction saying that images in Figures 5C and 7C had been inadvertently duplicated and supplying replacements. No statement from the authors after the retraction has been found, and the notice does not say whether they agreed to it.",
+    "response_quote": "The authors note that images in Figures 5 C and 7 C were inadvertently duplicated.",
+    "response_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12499618/",
+    "summary": "The paper, from groups at KAIST and four other Korean universities, was published online on 28 February 2025. In July 2025 the authors corrected Figures 5C and 7C, saying images had been duplicated by mistake. After an anonymous reader emailed the journal, JASN's editors found further possible image manipulation and posted an expression of concern on 20 February 2026 listing duplications, a splice, and blots that appear mismatched. The editors retracted the paper on 18 May 2026, saying their own image analysis and an independent expert gave sufficient evidence of image manipulation. The notice adds that KAIST's Research Integrity Committee reviewed the data and images and made a determination of falsification.",
+    "timeline": [
+      {
+        "at": "2025-02-28",
+        "event": "Paper published online.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12187246/"
+      },
+      {
+        "at": "2025-07-11",
+        "event": "Authors' correction for duplicated images in Figures 5C and 7C.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12499618/"
+      },
+      {
+        "at": "2026-02-20",
+        "event": "JASN posts an expression of concern listing possible image manipulation.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065205/"
+      },
+      {
+        "at": "2026-05-18",
+        "event": "JASN retracts the paper, citing image manipulation and KAIST's determination of falsification.",
+        "source": "https://doi.org/10.1681/ASN.0000001155"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://doi.org/10.1681/ASN.0000001155",
+        "title": "Retraction for: p21-Activated Kinase 4 and Ischemic Acute Kidney Injury in Mice and Humans",
+        "publisher": "Journal of the American Society of Nephrology (Wolters Kluwer, served at ovid.com)",
+        "kind": "official",
+        "published_at": "2026-05-18",
+        "retrieved_at": "2026-12-29T13:38:00Z",
+        "quote": "Through JASN 's own use of image evaluation tools and feedback from an independent expert, the JASN editors determined that there is sufficient evidence of image manipulation to warrant retraction.",
+        "relevance": "The journal's notice on the publisher's site (the DOI resolves to https://www.ovid.com/jnls/jasn/fulltext/10.1681/asn.0000001155~retraction-for-p21-activated-kinase-4-and-ischemic-acute)."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13441088/",
+        "title": "Retraction for: p21-Activated Kinase 4 and Ischemic Acute Kidney Injury in Mice and Humans (PubMed Central copy)",
+        "publisher": "PubMed Central",
+        "kind": "official",
+        "published_at": "2026-05-18",
+        "retrieved_at": "2026-12-29T13:36:00Z",
+        "quote": "Questions about the integrity of the image data in several figures were raised following an anonymous email from a reader.",
+        "relevance": "Same notice; gives the origin of the concerns. Same wording as the publisher's copy, including the KAIST sentence."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065205/",
+        "title": "Expression of Concern for: p21-Activated Kinase 4 and Ischemic Acute Kidney Injury in Mice and Humans",
+        "publisher": "Journal of the American Society of Nephrology, via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-02-20",
+        "retrieved_at": "2026-12-29T13:37:00Z",
+        "quote": "Splice: Figure 2D, Nuclear p65 panel, between lanes 2 and 3",
+        "relevance": "The list of concerns."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12499618/",
+        "title": "Correction to: p21-Activated Kinase 4 and Ischemic Acute Kidney Injury in Mice and Humans",
+        "publisher": "Journal of the American Society of Nephrology, via PubMed Central",
+        "kind": "official",
+        "published_at": "2025-07-11",
+        "retrieved_at": "2026-12-29T13:37:00Z",
+        "quote": "The authors note that images in Figures 5 C and 7 C were inadvertently duplicated.",
+        "relevance": "The authors' earlier correction."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12187246/",
+        "title": "p21-Activated Kinase 4 and Ischemic Acute Kidney Injury in Mice and Humans",
+        "publisher": "Journal of the American Society of Nephrology, via PubMed Central",
+        "kind": "official",
+        "published_at": "2025-02-28",
+        "retrieved_at": "2026-12-29T13:38:00Z",
+        "quote": "Correspondence: Dr. Seung-Yong Seo or Prof. Byung-Hyun Park",
+        "relevance": "Corresponding authors and affiliations (Byung-Hyun Park: Graduate School of Medical Science and Engineering, Korea Advanced Institute of Science and Technology)."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1681/ASN.0000000649",
+        "title": "Crossref record for the paper",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2025-02-28",
+        "retrieved_at": "2026-12-29T13:35:00Z",
+        "quote": "\"type\":\"retraction\",\"label\":\"Retraction\"",
+        "relevance": "Lists the correction (10.1681/asn.0000000818), the expression of concern (10.1681/asn.0000001030) and the retraction (10.1681/asn.0000001155)."
+      }
+    ],
+    "open_questions": [
+      "PubPeer's API lists a thread with four comments, from users shown as Campylopus carolinae, Byung-Hyun Park, Homalonychus theologus and Gaertnera bieleri (last comment 29 August 2026). The live page answered with a bot challenge and the archived copy (January 2026) did not include the comment text, so it is not known when the concerns were first posted publicly or what the comment under the corresponding author's name says.",
+      "KAIST's committee report has not been found. Whom did it find responsible, and did it examine the parts of the work done at the other four universities?",
+      "No statement by the authors on the retraction has been found, and the notice does not say whether they agreed with it."
+    ],
+    "reviewed_at": "2026-12-29T13:57:40Z"
+  },
+  {
+    "slug": "stanford-panel-2023-tessier-lavigne-four-papers",
+    "title": "Four papers from Marc Tessier-Lavigne's labs (Cell 1999, Science 2001 x2, Nature 2004): Stanford panel found manipulation of research data",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 4,
+    "papers_list_url": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf",
+    "institutions": [
+      "University of California, San Francisco",
+      "Stanford University"
+    ],
+    "field": "neuroscience",
+    "claim": "Western blot and other images in these papers were altered, spliced or reused across what are presented as separate experiments.",
+    "claim_quote": "There appear to be a lot of visible errors in these papers, and some duplications are suggestive [of] an intention to mislead",
+    "claimed_by": "Anonymous PubPeer users (from October 2015); then Elisabeth Bik, quoted by The Stanford Daily (Theo Baker)",
+    "claimed_at": "2015-10",
+    "claim_url": "https://stanforddaily.com/2022/11/29/stanford-presidents-research-under-investigation-for-scientific-misconduct-university-admits-mistakes/",
+    "method": "Image comparison (PubPeer comments; review by Elisabeth Bik and two other misconduct researchers for The Stanford Daily); later forensic image analysis for the panel",
+    "ai_assisted": false,
+    "evidence_offered": "Annotated figures on PubPeer and in The Stanford Daily, for example a blot in Figure 3B of Science 2001 (Binding) said to be duplicated in Figure 3D.",
+    "status": "likely",
+    "status_basis": "A scientific panel reporting to Stanford's trustees found manipulation of research data in these four papers, which it called misconduct without using the words fabrication or falsification; Cell and Science then retracted three of them and Nature posted an expression of concern on the fourth.",
+    "status_basis_quote": "However, several of these papers do exhibit manipulation of research data.",
+    "status_basis_source": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf",
+    "status_changed_at": "2023-07-17",
+    "status_limits": "The panel found that Tessier-Lavigne \"did not personally engage in research misconduct for any of the twelve papers\" and \"did not find evidence to conclude that Dr. Tessier-Lavigne engaged in, directed, or knew of the misconduct when it occurred\". It did not name who manipulated the data, and its conclusions were limited to Tessier-Lavigne's own conduct. It found manipulation in these four of the five papers on which he was a principal author; the fifth, Nature 2009, and the seven papers on which he was not a principal author are not part of this record (Nature 2009 has its own record, nikolaev-2009-nature-app-dr6).",
+    "paper_status": "mixed",
+    "response": "Tessier-Lavigne said the panel had found no misconduct by him, that the images in the three older papers were all generated by one scientist in his lab, whom he did not name, who, the investigation revealed, had engaged in serious data manipulation, and that he would retract those papers and correct Nature 2004. He signed the retraction notices. The notices record that author Elke Stein disagreed with both Science retractions and declined to sign the Cell one.",
+    "response_quote": "The Panel’s investigation has further revealed that the scientist who generated the images engaged in serious data manipulation at the time these papers were published more than twenty years ago.",
+    "response_source": "https://tessier-lavigne-lab.stanford.edu/issues-five-papers-and-planned-actions",
+    "summary": "The set is four papers on which Marc Tessier-Lavigne is a corresponding author: Cell (1999), \"A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion\" (Hong et al.); Science (2001), \"Binding of DCC by Netrin-1 to Mediate Axon Guidance Independent of Adenosine A2B Receptor Activation\" (Stein et al.); Science (2001), \"Hierarchical Organization of Guidance Receptors: Silencing of Netrin Attraction by Slit Through a Robo/DCC Receptor Complex\" (Stein and Tessier-Lavigne); and Nature (2004), \"The netrin receptor UNC5B mediates guidance events controlling morphogenesis of the vascular system\" (Lu et al.). Anonymous PubPeer users raised image problems in the three older papers from October 2015, and The Stanford Daily reported the allegations on 29 November 2022. For the three older papers the Stanford trustees' scientific panel wrote that \"these papers contain evidence of manipulation of research data\", much of it \"clearly impermissible both then and now\"; for the 2004 paper it wrote that it \"reflects evidence of manipulation of research data\". Science retracted both 2001 papers on 31 August 2023 and Cell retracted the 1999 paper in September 2023, each notice citing \"manipulation of data-containing portions\" of Western blot images found by the institutional investigation. Nature posted an expression of concern on the 2004 paper in December 2023, saying a duplication in Supplementary Figure 2E could not be conclusively explained given the paper's age.",
+    "timeline": [
+      {
+        "at": "2015-10",
+        "event": "Anonymous PubPeer comments raise image problems in Cell 1999 and both Science 2001 papers.",
+        "source": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf"
+      },
+      {
+        "at": "2022-11-29",
+        "event": "The Stanford Daily reports the allegations, with Elisabeth Bik's assessment.",
+        "source": "https://stanforddaily.com/2022/11/29/stanford-presidents-research-under-investigation-for-scientific-misconduct-university-admits-mistakes/"
+      },
+      {
+        "at": "2022-12",
+        "event": "Science and Cell post expressions of concern on the three older papers; a PubPeer user raises the Nature 2004 figure later cited by Nature.",
+        "source": "https://retractionwatch.com/2023/12/18/former-stanford-president-retracts-nature-paper-as-another-gets-expression-of-concern/"
+      },
+      {
+        "at": "2023-07-17",
+        "event": "Date of the scientific panel's report; it is released with Tessier-Lavigne's statement on 19 July.",
+        "source": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf"
+      },
+      {
+        "at": "2023-08-31",
+        "event": "Science retracts both 2001 papers.",
+        "source": "https://retractionwatch.com/2023/08/31/stanford-president-retracts-two-science-papers-following-investigation/"
+      },
+      {
+        "at": "2023-09-04",
+        "event": "Cell retraction notice for the 1999 paper posted online.",
+        "source": "https://retractionwatch.com/2023/09/05/former-stanford-president-retracts-1999-cell-paper/"
+      },
+      {
+        "at": "2023-12-18",
+        "event": "Nature posts an editorial expression of concern on the 2004 paper.",
+        "source": "https://retractionwatch.com/2023/12/18/former-stanford-president-retracts-nature-paper-as-another-gets-expression-of-concern/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf",
+        "title": "Report of the Scientific Panel of the Special Committee of the Stanford University Board of Trustees",
+        "publisher": "Stanford University Board of Trustees",
+        "kind": "official",
+        "published_at": "2023-07-17",
+        "retrieved_at": "2026-12-29T13:45:00Z",
+        "quote": "Regarding the group of three papers Cell ’99, Science ’01 Binding, and Science ’01 Silencing, the Panel finds that these papers contain evidence of manipulation of research data.",
+        "relevance": "PDF page 15: the finding for the three older papers. A copy is also at https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf (same text and page numbers)."
+      },
+      {
+        "url": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf",
+        "title": "Report of the Scientific Panel of the Special Committee of the Stanford University Board of Trustees",
+        "publisher": "Stanford University Board of Trustees",
+        "kind": "official",
+        "published_at": "2023-07-17",
+        "retrieved_at": "2026-12-29T13:45:00Z",
+        "quote": "The Panel finds that the Nature ’04 paper reflects evidence of manipulation of research data.",
+        "relevance": "PDF page 18: the finding for the 2004 paper."
+      },
+      {
+        "url": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf",
+        "title": "Report of the Scientific Panel of the Special Committee of the Stanford University Board of Trustees",
+        "publisher": "Stanford University Board of Trustees",
+        "kind": "official",
+        "published_at": "2023-07-17",
+        "retrieved_at": "2026-12-29T13:45:00Z",
+        "quote": "The Scientific Panel has concluded that Dr. Tessier-Lavigne did not personally engage in research misconduct for any of the twelve papers about which allegations have been raised, based on the evidence currently available to the Scientific Panel.",
+        "relevance": "PDF page 8: what the panel found about Tessier-Lavigne himself."
+      },
+      {
+        "url": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf",
+        "title": "Report of the Scientific Panel of the Special Committee of the Stanford University Board of Trustees",
+        "publisher": "Stanford University Board of Trustees",
+        "kind": "official",
+        "published_at": "2023-07-17",
+        "retrieved_at": "2026-12-29T13:45:00Z",
+        "quote": "The misconduct and/or substandard practices in these papers occurred in Dr. Tessier-Lavigne’s lab, but the Panel did not find evidence to conclude that Dr. Tessier-Lavigne engaged in, directed, or knew of the misconduct when it occurred",
+        "relevance": "PDF page 8: the panel calls the manipulation misconduct but does not say fabrication or falsification, and does not name who did it."
+      },
+      {
+        "url": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf",
+        "title": "Report of the Scientific Panel of the Special Committee of the Stanford University Board of Trustees",
+        "publisher": "Stanford University Board of Trustees",
+        "kind": "official",
+        "published_at": "2023-07-17",
+        "retrieved_at": "2026-12-29T13:45:00Z",
+        "quote": "In 2015, allegations of research data manipulation concerning the three papers first appeared on PubPeer.",
+        "relevance": "PDF page 16: when the claims were first made; footnote 25 dates the anonymous PubPeer comments to October 2015."
+      },
+      {
+        "url": "https://stanforddaily.com/2022/11/29/stanford-presidents-research-under-investigation-for-scientific-misconduct-university-admits-mistakes/",
+        "title": "Stanford president’s research under investigation for scientific misconduct, University admits ‘mistakes’",
+        "publisher": "The Stanford Daily (Theo Baker)",
+        "kind": "news",
+        "published_at": "2022-11-29",
+        "retrieved_at": "2026-12-29T13:47:00Z",
+        "quote": "Bik’s suspicions of manipulated imagery were corroborated independently in interviews by The Daily with two other misconduct researchers who reviewed the papers.",
+        "relevance": "The press report that brought the claims to wide attention."
+      },
+      {
+        "url": "https://retractionwatch.com/2023/08/31/stanford-president-retracts-two-science-papers-following-investigation/",
+        "title": "Stanford president retracts two Science papers following investigation",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2023-08-31",
+        "retrieved_at": "2026-12-29T13:46:00Z",
+        "quote": "Both notices state that an institutional investigation “is complete and has identified further issues, including manipulation of data-containing portions” in multiple figures, “undermining confidence in the paper’s conclusions.”",
+        "relevance": "Quotes the two Science retraction notices (10.1126/science.adk1517, 10.1126/science.adk1521); also reports that Elke Stein did not agree with either retraction."
+      },
+      {
+        "url": "https://web.archive.org/web/20231229130244/https://www.science.org/doi/10.1126/science.adk1517",
+        "title": "Retraction (Science 381, issue 6661), for Stein and Tessier-Lavigne, Science 2001 (Silencing) (Internet Archive copy)",
+        "publisher": "Science (AAAS)",
+        "kind": "archive",
+        "published_at": "2023-08-31",
+        "retrieved_at": "2026-12-29T13:48:00Z",
+        "quote": "The investigation is complete and has identified further issues, including manipulation of data-containing portions of Western blot images in Figure 4E and an additional panel duplication in Figure 5C, undermining confidence in the paper’s conclusions ( 3 ). As a result, I am retracting the paper.",
+        "relevance": "The notice for Science 2001 (Silencing), signed by Tessier-Lavigne; it ends \"Author Elke Stein disagrees with the decision to retract the paper.\" science.org itself refused automated access."
+      },
+      {
+        "url": "https://retractionwatch.com/2023/09/05/former-stanford-president-retracts-1999-cell-paper/",
+        "title": "Former Stanford president retracts 1999 Cell paper",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2023-09-05",
+        "retrieved_at": "2026-12-29T13:46:00Z",
+        "quote": "The investigation is complete and has revealed further issues including manipulation of data-containing portions of Western blot images in Figures 3A–3C, 7A, 7B, and 7D, undermining confidence in the paper’s conclusions",
+        "relevance": "Quotes the Cell retraction notice (10.1016/j.cell.2023.08.024), which also says Hong and Nishiyama could not be contacted and Stein declined to sign."
+      },
+      {
+        "url": "https://retractionwatch.com/2023/12/18/former-stanford-president-retracts-nature-paper-as-another-gets-expression-of-concern/",
+        "title": "Former Stanford president retracts Nature paper as another gets expression of concern",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2023-12-18",
+        "retrieved_at": "2026-12-29T13:47:00Z",
+        "quote": "Given the age of the article there is insufficient information to conclusively assess how the duplication occurred. However, the authors have provided contemporaneous replicates that confirm the validity of the data presented in Supplementary Figure 2E.",
+        "relevance": "Quotes Nature's expression of concern on the 2004 paper (10.1038/s41586-023-06944-2)."
+      },
+      {
+        "url": "https://tessier-lavigne-lab.stanford.edu/issues-five-papers-and-planned-actions",
+        "title": "Issues with Five Papers and Planned Actions",
+        "publisher": "Tessier-Lavigne Lab, Stanford University",
+        "kind": "official",
+        "published_at": "2023-07-19",
+        "retrieved_at": "2026-12-29T13:46:00Z",
+        "quote": "Two of the figures that have been questioned were generated in my laboratory. At least one of them shows evidence of manipulation of research data.",
+        "relevance": "Tessier-Lavigne's own statement on Nature 2004; the same page covers the three older papers."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1038/nature03080",
+        "title": "Crossref record for Lu et al., Nature 2004",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2004-10-27",
+        "retrieved_at": "2026-12-29T13:44:00Z",
+        "quote": "\"type\":\"expression_of_concern\"",
+        "relevance": "Lists only expressions of concern, no retraction or correction, for the 2004 paper. The Crossref records for 10.1126/science.1058445, 10.1126/science.1059391 and 10.1016/s0092-8674(00)80804-1 list their retractions."
+      }
+    ],
+    "open_questions": [
+      "The panel's words are \"manipulation of research data\", which it defines to include splicing, background manipulation, importing blots from another research record and altering blots; it calls this misconduct but never says fabrication or falsification, so the status is held at likely. Some of the conduct it describes (blots \"not actually associated with the research record\") may amount to fabrication or falsification under the federal definition it cites, but no body has said so in those words.",
+      "Tessier-Lavigne's statement attributes the images in the three older papers to one unnamed scientist in his lab; the panel names no one. Has any institution (UCSF, where the 1999 and 2001 work was done) or the US Office of Research Integrity made a finding about that person?",
+      "The Science (Binding) retraction notice and the Cell and Nature notices could not be opened on the journals' sites (bot protection) or, today, in the Internet Archive; their wording is taken from Retraction Watch's quotations. Only the Science (Silencing) notice was read in full, in an Internet Archive copy.",
+      "Nature's 2004 paper carries an expression of concern; Tessier-Lavigne said in July 2023 he was seeking a thorough correction. Crossref lists no correction or retraction as of 29 December 2026.",
+      "The individual PubPeer threads from 2015 were not opened (bot challenge); the October 2015 date rests on the panel report's footnote 25."
+    ],
+    "reviewed_at": "2026-12-29T13:57:40Z"
+  },
+  {
+    "slug": "prasad-2016-jeccr-wnt5a-blot",
+    "title": "WNT5A and breast cancer cell migration (Journal of Experimental & Clinical Cancer Research, 2016): Swedish board finds a western blot figure falsified",
+    "scope": "paper",
+    "paper": {
+      "title": "WNT5A signaling impairs breast cancer cell migration and invasion via mechanisms independent of the epithelial-mesenchymal transition",
+      "authors": [
+        "Chandra Prakash Prasad",
+        "Shivendra Kumar Chaurasiya",
+        "William Guilmain",
+        "Tommy Andersson"
+      ],
+      "journal": "Journal of Experimental & Clinical Cancer Research",
+      "publisher": "Springer Nature (BMC)",
+      "year": 2016,
+      "doi": "10.1186/s13046-016-0421-0",
+      "url": "https://doi.org/10.1186/s13046-016-0421-0"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Lund University"
+    ],
+    "field": "cancer biology",
+    "claim": "That data in some of the western blots in the paper had been falsified.",
+    "claim_quote": null,
+    "claimed_by": "Claire Francis (report to Sweden's National Board for Assessment of Research Misconduct, Npof), as reported by Retraction Watch",
+    "claimed_at": null,
+    "claim_url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+    "method": "Image comparison (western blot bands); not otherwise stated",
+    "ai_assisted": false,
+    "evidence_offered": "Not published; the report to the board was not found.",
+    "status": "proven",
+    "status_basis": "Sweden's research misconduct board (Npof) found Chandra Prakash Prasad guilty of research misconduct for falsifying data in a figure of the paper, as reported by Retraction Watch, which also reports Prasad's intention to appeal.",
+    "status_basis_quote": "The board ultimately concluded that the image had been incorrectly duplicated, manipulated and falsified.",
+    "status_basis_source": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+    "status_changed_at": "2026",
+    "status_limits": "The finding names Chandra Prakash Prasad, the first author. The board cleared his three colleagues, including the principal investigator Tommy Andersson. Prasad says he will appeal, so the finding may not be final. The finding concerns one figure; it is known here only from Retraction Watch's report, not from the board's own decision text.",
+    "paper_status": "published",
+    "response": "Prasad told the board the bands came from independent experiments and that, if they were identical, the only conceivable explanation was that he mixed up the blots, with no malicious intent. He said he will appeal and has contacted the journal with the other authors about a correction. Andersson told the board it was most likely the same image but clearly a mistake, and told Retraction Watch he agrees with the board's findings. Springer Nature said it is aware of the concerns and investigating.",
+    "response_quote": "There was “no malicious intent” behind generating or copying the blot, he said.",
+    "response_source": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+    "summary": "A 2016 paper in the Journal of Experimental & Clinical Cancer Research, from Tommy Andersson's group at Lund University, studied how the protein WNT5A might stop breast cancer cells from moving and invading tissue. Acting on a report from Claire Francis, Sweden's national research misconduct board (Npof) found the first author, Chandra Prakash Prasad, guilty of research misconduct for falsifying data in a western blot figure, according to Retraction Watch. The board compared images Prasad submitted from four repetitions of the experiment and found none matched the published figure; they matched lanes from a different figure. The board cleared the three other authors. Prasad says he will appeal; Andersson says he agrees with the findings. Springer Nature says it is investigating, and no notice on the paper was registered with Crossref on 29 December 2026.",
+    "timeline": [
+      {
+        "at": "2016-09-13",
+        "event": "The paper was published.",
+        "source": "https://api.crossref.org/works/10.1186/s13046-016-0421-0"
+      },
+      {
+        "at": "2026-06-18",
+        "event": "A comment on the paper was posted on PubPeer (its content could not be read).",
+        "source": "https://pubpeer.com/publications/31C825C5252159B00926EDCB4D1C1F"
+      },
+      {
+        "at": "2026-09",
+        "event": "Prasad heard from the board, by his account to Retraction Watch.",
+        "source": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/"
+      },
+      {
+        "at": "2026-12-21",
+        "event": "Retraction Watch reported the board's finding, Prasad's planned appeal and a second paper reported to the board.",
+        "source": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "The board ultimately found Prasad guilty of research misconduct for falsifying data and acting with gross negligence by failing to check the correct image went into the figure — a decision which Prasad said he will appeal.",
+        "relevance": "The finding, whom it names, and the appeal."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "The board ultimately concluded that the image had been incorrectly duplicated, manipulated and falsified.",
+        "relevance": "The board's conclusion on the figure."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "The board compared images Prasad submitted from four repetitions of the experiment, but none of them matched the published figure. Instead, they matched lanes from a different figure representing a different experiment.",
+        "relevance": "What the board compared."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "The board cleared his three colleagues, including his supervisor whose research is linked to a company that made drugs to treat cancer.",
+        "relevance": "Whom the finding does not name."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "The board, known as Npof, was acting on a report from sleuth Claire Francis, who suspected that data in some of the western blots had been falsified in a 2016 paper in the Journal of Experimental & Clinical Cancer Research ( JECCR ).",
+        "relevance": "Who made the claim and what it was."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "There was “no malicious intent” behind generating or copying the blot, he said.",
+        "relevance": "Prasad's reply to the board."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "He accepted that the images are “most likely” the same, but said it was “[clearly] a mistake.”",
+        "relevance": "Andersson's reply to the board."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "Andersson told us he agrees with the board’s findings.",
+        "relevance": "Andersson's reply to the outlet."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "Since the misconduct finding, Prasad found additional data relevant to the problematic figure and intends to appeal on that basis, he told us. He and the other authors have also contacted JECCR about issuing a correction.",
+        "relevance": "Appeal and correction request."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-29T13:25:00Z",
+        "quote": "A spokesperson of Springer Nature, which publishes JECCR , said they are aware of the concerns and are investigating. The Npof report had not been formally provided to the journal, according to the spokesperson.",
+        "relevance": "The publisher's response."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1186/s13046-016-0421-0",
+        "title": "Crossref metadata for 10.1186/s13046-016-0421-0",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2016-09-13",
+        "retrieved_at": "2026-12-29T13:40:00Z",
+        "quote": "WNT5A signaling impairs breast cancer cell migration and invasion via mechanisms independent of the epithelial-mesenchymal transition",
+        "relevance": "Paper title, authors and date. The record has no updated-by entry (no correction, expression of concern or retraction registered)."
+      },
+      {
+        "url": "https://npof.se/beslut/",
+        "title": "Beslut",
+        "publisher": "Nämnden för prövning av oredlighet i forskning (Npof)",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-29T13:35:00Z",
+        "quote": "Beslut i ärende 3.2-26/0072 Två forskare friades från misstanke om oredlighet i forskning.",
+        "relevance": "The board's decisions list, read today. Its newest entry is dated 2026-10-22; no entry naming this case or this paper was found."
+      },
+      {
+        "url": "https://link.springer.com/article/10.1186/s13046-016-0421-0",
+        "title": "WNT5A signaling impairs breast cancer cell migration and invasion via mechanisms independent of the epithelial-mesenchymal transition (article page)",
+        "publisher": "Journal of Experimental & Clinical Cancer Research (Springer Nature)",
+        "kind": "official",
+        "published_at": "2016-09-13",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Published: 13 September 2016 Volume 35, article number 144 (2016)",
+        "relevance": "Article page read in full on 30 December 2026; no notice of any kind on it."
+      }
+    ],
+    "open_questions": [
+      "The board's own decision was not found: npof.se's list of decisions, read on 29 December 2026, has no entry identifiable as this case. The finding is known from Retraction Watch, which read the case documents. A person should read the decision when the board posts it.",
+      "The date of the board's decision is not given in the report. Prasad says he heard from the board in September 2026; status_changed_at is therefore given only as the year.",
+      "Prasad says he will appeal. If the finding is overturned, the status must change.",
+      "Claire Francis's report to the board was not found, so there is no verbatim claim quote. A PubPeer comment dated 18 June 2026 (by the user named Epibryon bryophilum) exists on the paper, but its text could not be read.",
+      "No correction, expression of concern or retraction was on the article page on 30 December 2026 (Springer Nature says it is investigating).",
+      "A second paper by Prasad and Andersson (Oncotarget) has been reported to the board; it is a separate case and is not covered here.",
+      "The Internet Archive lists a snapshot of the Retraction Watch report (https://web.archive.org/web/20261223132047/https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/), but the copy could not be read (the Archive refused automated requests on 30 December 2026); add it as a source once checked."
+    ],
+    "reviewed_at": "2026-12-30T14:25:23Z"
   }
 ]

@@ -112,14 +112,14 @@
     },
     {
       "at": "2026-12-17",
-      "event": "Nature’s news team reported that Springer Nature, PLOS, Frontiers and Taylor & Francis were starting to look into the flagged papers. The original is offline, so this rests on later reports of it.",
+      "event": "Nature’s news team reported that Springer Nature, PLOS, Frontiers and Taylor & Francis were starting to look into the flagged papers. The original was offline when this file was written, so this first rested on later reports of it; it was read on 30 December 2026 and says so.",
       "actors": [
         "Springer Nature",
         "PLOS",
         "Frontiers",
         "Taylor & Francis"
       ],
-      "source": "https://news.sulat.com/2026/12/27/ai-science-paper-audits",
+      "source": "https://www.nature.com/articles/d41586-026-04116-6",
       "kind": "news"
     },
     {
@@ -201,7 +201,7 @@
     },
     {
       "at": "2026-12-27T02:01:55Z",
-      "event": "A Hacker News comment described \"rampant speculation\" that the Harvard Dataverse outage was linked to AI fraud searches. This is the earliest text making the link that was found.",
+      "event": "A Hacker News comment described \"rampant speculation\" that the Harvard Dataverse outage was linked to AI fraud searches. This is the earliest text making the link that was found. (An earlier post, of 26 December, was found on 30 December; see that entry.)",
       "actors": [
         "Hacker News user A_D_E_P_T"
       ],
@@ -234,6 +234,51 @@
       ],
       "source": "https://x.com/Cernovich/status/2137350149227925830",
       "kind": "social"
+    },
+    {
+      "at": "2026-12-26T14:03:31Z",
+      "kind": "social",
+      "actors": [
+        "@disasterforthem"
+      ],
+      "event": "An X account posted that papers were “being exposed as outright fraud every day, and now Harvard deletes its data website”. It gave no evidence of deletion. Found on 30 December, this is the earliest text found that ties an outage to the audits.",
+      "source": "https://x.com/disasterforthem/status/2136825236586668347"
+    },
+    {
+      "at": "2026-12-28T20:54:57Z",
+      "kind": "primary",
+      "actors": [
+        "NIH Director Jay Bhattacharya"
+      ],
+      "event": "The director of the US National Institutes of Health posted that allegations of fraud would be referred to the HHS Office of Research Integrity for investigation. The post does not mention Harvard, Dataverse, Springer Nature or the outages.",
+      "source": "https://x.com/NIHDirector_Jay/status/2137653554777096649"
+    },
+    {
+      "at": "2026-12-29T12:50:39Z",
+      "kind": "social",
+      "actors": [
+        "Rep. Thomas Massie"
+      ],
+      "event": "US Representative Thomas Massie posted that three major repositories of scientific research had gone offline “on the heels of AI assisted discoveries of widespread fraud in the datasets”. He did not name them and gave no evidence of a link beyond the timing.",
+      "source": "https://x.com/RepThomasMassie/status/2137894062149763138"
+    },
+    {
+      "at": "2026-12-29T20:12:00Z",
+      "kind": "primary",
+      "actors": [
+        "Springer Nature"
+      ],
+      "event": "Springer Nature announced that nature.com and Springer Nature Link were back online and repeated that there was no evidence that research records had been impacted. It did not say what kind of incident it was.",
+      "source": "https://ir.springernature.com/news/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b"
+    },
+    {
+      "at": "2026-12-30T13:41:13Z",
+      "kind": "observation",
+      "actors": [
+        "Watchmen"
+      ],
+      "event": "Our check: of 25 Springer Nature papers sampled from Blacklight’s list of 500, all 25 loaded. One carries an editor’s note dated 21 December 2026 saying concerns about the integrity of the data are being investigated. The method is in the Springer Nature outage record.",
+      "source": "https://blacklight.science/posts/papers-report-rng-data/"
     }
   ],
   "claims": [
@@ -317,6 +362,33 @@
       "reach": "1,448,340 followers; 25,347 views, 1,448 likes at 2026-12-28T02:13Z",
       "evidence_offered": "A quoted Springer Nature statement. No other evidence.",
       "corroboration": "None found. Springer Nature attributes the outage to a cybersecurity incident (https://x.com/SpringerNature/status/2137283649468846143). No report found links it to the audits. Papers in Nature-branded journals were flagged before the outage (https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/), and Baker acknowledged abnormal data in one Nature paper (https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/). The Blacklight list was still online on 28 December UTC (https://blacklight.science/posts/papers-report-rng-data/)."
+    },
+    {
+      "claim": "Harvard deleted its data website while research papers were being exposed as fraud.",
+      "made_by": "@disasterforthem ('Millerist Zoomer') on X; quote-posted by Bill Ackman ('Not a good look @Harvard') and, as reported by Primetimer, answered by Kari Lake ('Harvard is a joke')",
+      "url": "https://x.com/disasterforthem/status/2136825236586668347",
+      "made_at": "2026-12-26T14:03:31Z",
+      "reach": "About 2.3 million views, 8,100 reposts and 48,500 likes at 13:43 UTC on 30 December (fxtwitter mirror). Ackman's quote-post about 526,000 views. Made before yesterday's pass but not recorded until now.",
+      "evidence_offered": "None given for deletion; per Primetimer it reposts the Metascience Observatory's 24 December post about the outage.",
+      "corroboration": "None found for deletion. The site is readable again in read-only mode, and Harvard says 'We have no indication that any data was lost' (https://dataverse.harvard.edu/) and 'No data was lost during our service outage' (https://support.dataverse.harvard.edu/status); these are the operator's statements, not checked independently. The same account posted on 29 December 'Also the article states they weren’t even hacked. None of this adds up.' (https://x.com/disasterforthem/status/2137751313723302034). The Crimson reports a spokesperson citing cybersecurity risk and the Globe reports no evidence offered for the cover-up accusations (https://www.bostonglobe.com/2026/12/30/business/harvard-springer-cyberattack-research-data/)."
+    },
+    {
+      "claim": "Three major research repositories went offline right after AI-assisted discoveries of widespread fraud, implying the two are linked; in a follow-up, that someone is 'doing this'.",
+      "made_by": "US Representative Thomas Massie (@RepThomasMassie) on X",
+      "url": "https://x.com/RepThomasMassie/status/2137894062149763138",
+      "made_at": "2026-12-29T12:50:39Z",
+      "reach": "About 1.2 million views, 4,300 reposts and 24,300 likes at 13:43 UTC on 30 December (fxtwitter mirror); covered by IBTimes UK and Soap Central. The follow-up reply ('Wow, it's worse than I knew. Who do you think is doing this?') was not read first-hand; its wording comes from Soap Central.",
+      "evidence_offered": "None given beyond the timing; the post links a Grok conversation, which we did not read. It does not name the three repositories; Soap Central names them as Springer Nature, Harvard Dataverse and Anna's Archive.",
+      "corroboration": "None found for a link. IBTimes UK reports he 'offered no evidence that the outages were connected' (https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771). Springer Nature attributes its outage to a cybersecurity incident and says published content is back (https://ir.springernature.com/news/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b); Harvard's spokesperson attributes the Dataverse shutdown to cybersecurity risk during the winter recess. In our sample of 25 flagged Springer Nature papers, all 25 load on 30 December (see the observation source)."
+    },
+    {
+      "claim": "Universities are pulling their data repositories so that fraud researchers cannot check their data.",
+      "made_by": "@politicalmath (PoliMath) on X, quote-posting @cremieuxrecueil ('CMU's DataShop is also down.')",
+      "url": "https://x.com/politicalmath/status/2137958753571913749",
+      "made_at": "2026-12-29T17:07:42Z",
+      "reach": "About 335,000 views, 3,100 reposts and 14,700 likes at 13:44 UTC on 30 December (fxtwitter mirror); embedded by Hot Air.",
+      "evidence_offered": "None given for the motive; the quoted post reports that another repository (Carnegie Mellon's DataShop) was down.",
+      "corroboration": "None found for the motive. Harvard Dataverse content was viewable again in read-only mode by 13:34 UTC on 29 December by our checks, between three and four hours before the post (https://support.dataverse.harvard.edu/status). Harvard's spokesperson gave cybersecurity risk during the winter recess as the reason (The Harvard Crimson). We did not research the DataShop outage."
     }
   ],
   "sources": [
@@ -639,14 +711,85 @@
       "retrieved_at": "2026-12-28T02:08:07Z",
       "quote": "AI is being used to audit millions of scientific papers for errors and potential fraud.",
       "relevance": "Widely viewed summary (1,031,299 views) that does not mention the outages."
+    },
+    {
+      "url": "https://x.com/disasterforthem/status/2136825236586668347",
+      "title": "Post by @disasterforthem ('Millerist Zoomer')",
+      "publisher": "X (read through the fxtwitter mirror)",
+      "kind": "claim",
+      "published_at": "2026-12-26T14:03:31Z",
+      "retrieved_at": "2026-12-30T13:43:30Z",
+      "quote": "Just so we’re clear, thousands of research papers are being exposed as outright fraud every day, and now Harvard deletes its data website.",
+      "relevance": "Earliest Harvard deletion claim found; about 2.3 million views at 13:43 UTC on 30 December. Quote-posted by Bill Ackman and, as reported, answered by Kari Lake."
+    },
+    {
+      "url": "https://x.com/NIHDirector_Jay/status/2137653554777096649",
+      "title": "Post by NIH Director Jay Bhattacharya",
+      "publisher": "X (read through the fxtwitter mirror)",
+      "kind": "official",
+      "published_at": "2026-12-28T20:54:57Z",
+      "retrieved_at": "2026-12-30T13:43:26Z",
+      "quote": "under @SecKennedy’s leadership, we will be referring any allegations of fraud to the HHS Office of Research Integrity for investigation.",
+      "relevance": "The NIH Director post quoted by Calley Means and cited by Nemos News Network and the Globe. It concerns AI-found allegations of fraud in general and does not mention Harvard, Dataverse, Springer Nature or the outages. About 1.8 million views."
+    },
+    {
+      "url": "https://x.com/RepThomasMassie/status/2137894062149763138",
+      "title": "Post by Rep. Thomas Massie",
+      "publisher": "Thomas Massie on X (read through the fxtwitter mirror)",
+      "kind": "claim",
+      "published_at": "2026-12-29T12:50:39Z",
+      "retrieved_at": "2026-12-30T13:43:41Z",
+      "quote": "🚨Three major repositories of scientific research have gone offline in the past few days. This comes on the heels of AI assisted discoveries of widespread fraud in the datasets. My first question is: who stands to lose the most if & when this temple falls?",
+      "relevance": "A claim by a sitting member of the US House of Representatives implying a link between the outages and AI fraud findings. About 1.2 million views at 13:43 UTC on 30 December."
+    },
+    {
+      "url": "https://ir.springernature.com/news/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b",
+      "title": "Springer Nature restores research content access following cybersecurity incident",
+      "publisher": "Springer Nature (EQS News, investor relations)",
+      "kind": "official",
+      "published_at": "2026-12-29T20:12:00Z",
+      "retrieved_at": "2026-12-30T13:40:00Z",
+      "quote": "Following the recent cybersecurity incident, Springer Nature can confirm that its platforms, nature.com and Springer Nature Link, are back online. All of Springer Nature’s published research content is now accessible again to read and download with further functionality being reintroduced on a rolling basis as final checks are completed. In addition, the publishing of research papers will resume this week. An update on new submissions will be provided in the coming days.",
+      "relevance": "The company's own announcement of the restoration, with what is back and what is not. The release header reads \"29.12.2026 / 21:12 CET/CEST\"."
+    },
+    {
+      "url": "https://ir.springernature.com/news/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b",
+      "title": "Springer Nature restores research content access following cybersecurity incident",
+      "publisher": "Springer Nature (EQS News, investor relations)",
+      "kind": "official",
+      "published_at": "2026-12-29T20:12:00Z",
+      "retrieved_at": "2026-12-30T13:40:00Z",
+      "quote": "The company’s cybersecurity teams, supported by external experts, continue to investigate the incident, which led Springer Nature to shut down its systems and platforms as a precautionary measure to protect data and research information. There is no evidence that research records have been impacted.",
+      "relevance": "Investigation still open; repeats the research-records assurance; says nothing on the kind of incident, data taken, customer data, manuscripts or regulators."
+    },
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "title": "Sample check: are Springer Nature papers on Blacklight's flagged list still online?",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": "2026-12-30T13:41:13Z",
+      "retrieved_at": "2026-12-30T13:41:13Z",
+      "quote": "",
+      "relevance": "Method: we took the 275 entries on Blacklight Science's list of 500 flagged papers (https://blacklight.science/posts/papers-report-rng-data/, read 2026-12-30) whose DOIs are Springer Nature prefixes (10.1038, 10.1007, 10.1186), sorted them, took every 15th (19 DOIs), and added the six other Springer Nature papers that have Watchmen paper-claim records (all six are also on the list): 25 DOIs. Between 13:39 and 13:41 UTC on 30 December we requested each through doi.org; 22 resolved to nature.com and returned HTTP 200 with the article's title and abstract; 3 resolved to link.springer.com, which answered a plain request with a 'Client Challenge' page, and loaded in full (HTTP 200, title and abstract) in a headless browser at 13:41 UTC. We searched each page for retraction, expression of concern, editor's note and correction notices. Result: 25 of 25 sampled flagged papers load today. 2 carry a notice: 10.1038/s41586-026-10464-0 (Nature, 'De novo design of quasisymmetric two-component protein cages') carries an Editor's Note dated 21 December 2026 saying concerns about the integrity of the data are being investigated, and 10.1038/s41586-025-09257-8 (Nature) carries an author correction dated 30 July 2025. None carries a retraction or expression of concern. This shows the pages are present; it does not show that nothing in them was changed. We did not compare text or supplementary files against archived copies. DOIs checked: 10.1007/s10072-025-08348-8, 10.1038/s41467-021-22021-6, 10.1038/s41467-021-23224-7, 10.1038/s41467-022-33157-4, 10.1038/s41467-022-33727-6, 10.1038/s41467-024-49645-8, 10.1038/s41467-024-53692-6, 10.1038/s41467-025-57453-x, 10.1038/s41467-025-62132-y, 10.1038/s41467-025-63957-3, 10.1038/s41467-025-65358-y, 10.1038/s41467-026-69353-9, 10.1038/s41467-026-72203-3, 10.1038/s41467-026-74463-5, 10.1038/s41467-026-75340-x, 10.1038/s41467-026-77250-4, 10.1038/s41557-023-01363-2, 10.1038/s41586-025-09257-8, 10.1038/s41586-026-10464-0, 10.1038/s41598-018-30680-7, 10.1038/s42003-023-04784-4, 10.1038/s42003-025-09220-3, 10.1038/s43587-026-01121-2, 10.1186/s12891-026-09855-1, 10.1186/s13040-024-00368-y."
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "publisher": "Nature (news)",
+      "kind": "news",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-30T13:53:25Z",
+      "quote": "The publishers Springer Nature, PLOS, Frontiers and Taylor & Francis told Nature’s news team that they are beginning to investigate the flagged papers in their titles.",
+      "relevance": "The original report of the publishers’ response, read once nature.com was back."
     }
   ],
-  "summary": "AI-assisted audits did flag hundreds of published papers before the outages. Blacklight Science listed 500 on 10 December 2026 and the Metascience Observatory listed 380 the same day, with 147 in common. Papers in Springer Nature journals were prominent, and Nobel laureate David Baker acknowledged abnormal data in one Nature paper on 12 December. Both groups said a flag is not proof of fraud, few flags had been checked by a person, and some scientists disputed specific cases. Harvard Dataverse began failing on 22 December and Springer Nature went offline on 24 December, so the outages came after the audits were public. The earliest text found that ties an outage to the audits is from 27 December, and the claims found rest on timing. No document, official statement or news report found shows that either outage was caused by, or meant to hide, fraud findings. Springer Nature blames a cybersecurity incident without giving details, and Harvard’s page gives no cause, so the full reasons are not public.",
+  "summary": "AI-assisted audits did flag hundreds of published papers before the outages. Blacklight Science listed 500 on 10 December 2026 and the Metascience Observatory listed 380 the same day, with 147 in common. Papers in Springer Nature journals were prominent, and Nobel laureate David Baker acknowledged abnormal data in one Nature paper on 12 December. Both groups said a flag is not proof of fraud, few flags had been checked by a person, and some scientists disputed specific cases. Harvard Dataverse began failing on 22 December and Springer Nature went offline on 24 December, so the outages came after the audits were public. The earliest text found that ties an outage to the audits is an X post of 26 December (found on 30 December; this file first gave a Hacker News comment of 27 December as the earliest), and the claims found rest on timing. No document, official statement or news report found shows that either outage was caused by, or meant to hide, fraud findings. Springer Nature blames a cybersecurity incident without giving details; it brought nature.com and SpringerLink back on 29 December and says there is no evidence that research records have been impacted. On 30 December all 25 flagged Springer Nature papers in our sample could be read again. Harvard’s page gives no cause, so the full reasons are not public.",
   "searched": [
     "Web search: Springer Nature offline AI fraud cover story; AI tool audits published papers December 2026; Blacklight Science; Metascience Observatory; Great AI Audit; Retraction Watch weekend reads; Elsevier retractions December 2026; Frontiers retraction; Nature fake citations study; denials or debunks of the cover-up claim; prominent X accounts on the outages",
     "Pages read: Blacklight Science, Metascience Observatory, UW Institute for Protein Design, Frontiers, Science Audit, Retraction Watch (31 October, 5, 19 and 26 December), STAT (openings only for the 14 and 17 December stories, which are paywalled), The Scientist, GeekWire, Futurism, Smithsonian, CASRAI, The Next Web",
     "X: 29 posts read as JSON through api.fxtwitter.com. X search was unavailable, so earlier or larger posts may exist.",
     "Hacker News through its public search API, for Springer Nature, nature.com, Dataverse, Blacklight and other terms",
-    "Not readable: Science’s 15 December story (HTTP 403), Nature’s own news stories (site offline, and the Internet Archive returned an error), Forbes (403), Reddit and Bluesky search, X trending pages"
+    "Not readable: Science’s 15 December story (HTTP 403), Nature’s own news stories (site offline, and the Internet Archive returned an error), Forbes (403), Reddit and Bluesky search, X trending pages",
+    "30 December 2026: nature.com was readable again, so Nature’s 17 December news story was read first-hand. X posts were read as JSON through api.fxtwitter.com. The Internet Archive refused every request (HTTP 429), so no new archive copies were made."
   ]
 }

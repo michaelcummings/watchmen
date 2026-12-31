@@ -1,0 +1,367 @@
+{
+ "aguzzi-1996-2023-prion-papers-misconduct": {
+  "key": "30c5d3ddc6118913",
+  "checked_at": "2026-12-31T14:58:10.062Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://www.thetransmitter.org/ethics/neuropathologist-not-guilty-of-research-misconduct-says-university-probe-aguzzi/"
+ },
+ "allodi-2021-natcommun-als-locomotor": {
+  "key": "708a68246dc32fab",
+  "checked_at": "2026-12-31T14:58:09.332Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "source": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html"
+ },
+ "ariely-2002-psychsci-deadlines": {
+  "key": "8be5086c66897f9c",
+  "checked_at": "2026-12-31T14:58:29.785Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/"
+ },
+ "armstead-2023-penn-brain-injury-piglets": {
+  "key": "f432703ab71f26a6",
+  "checked_at": "2026-12-31T14:58:42.434Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://ori.hhs.gov/content/case-summary-armstead-william-m"
+ },
+ "arora-2019-immunity-abcf1-blots": {
+  "key": "b96df16005a3a579",
+  "checked_at": "2026-12-31T14:58:10.585Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/json",
+  "source": "https://api.crossref.org/works/10.1016/j.immuni.2025.03.015"
+ },
+ "arshad-2022-chemengj-nanocarbon-spectra": {
+  "key": "fba624fd8a1ac676",
+  "checked_at": "2026-12-31T14:58:44.287Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://npof.se/beslut/32220101/"
+ },
+ "bang-2019-emm-sirtuin6-blot": {
+  "key": "1a9e3a36d2c0d393",
+  "checked_at": "2026-12-31T14:58:10.399Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://retractionwatch.com/2026/01/23/fabricated-allegations-of-image-manipulation-baffle-expert/"
+ },
+ "brigidi-2019-cell-npas4": {
+  "key": "f2f5226977ee041e",
+  "checked_at": "2026-12-31T14:58:41.909Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://ori.hhs.gov/content/case-summary-brigidi-gian-stefano"
+ },
+ "dannenberg-subbaramaiah-2023-weill-cornell": {
+  "key": "2e8b6be958ae28c1",
+  "checked_at": "2026-12-31T14:58:41.657Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://ori.hhs.gov/content/case-summary-subbaramaiah-kotha"
+ },
+ "david-2024-dana-farber-images": {
+  "key": "623b8ad3ecd956d8",
+  "checked_at": "2026-12-31T14:58:43.269Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://www.justice.gov/opa/pr/dana-farber-cancer-institute-agrees-pay-15m-settle-fraud-allegations-related-scientific"
+ },
+ "depalma-2021-scirep-chicxulub-season": {
+  "key": "ebb549b6d3eac7c5",
+  "checked_at": "2026-12-31T14:58:24.467Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://www.manchester.ac.uk/about/news/palaeontologist-cleared-of-fabricating-data-in-dino-killing-asteroid-paper/"
+ },
+ "dias-2024-rochester-superconductivity": {
+  "key": "defc3569d4ef96ea",
+  "checked_at": "2026-12-31T14:58:40.872Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=\"UTF-8\"",
+  "source": "https://web.archive.org/web/20260215000003/https://www.nature.com/articles/d41586-024-00976-y"
+ },
+ "eckert-2024-maryland-skin-cancer-blots": {
+  "key": "3f2c5073caf5be03",
+  "checked_at": "2026-12-31T14:58:41.356Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://ori.hhs.gov/content/case-summary-eckert-richard-l"
+ },
+ "fernandez-2026-ori-rice-kinase": {
+  "key": "c1d74b32112272f7",
+  "checked_at": "2026-12-31T14:58:31.538Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://ori.hhs.gov/content/case-summary-fernandez-ariel"
+ },
+ "gino-2023-harvard-behavioral-data": {
+  "key": "fae94d5d1a0a6807",
+  "checked_at": "2026-12-31T15:02:27.346Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/pdf",
+  "via": "the page itself",
+  "source": "https://datacolada.org/wp-content/uploads/Harvard-Report-on-Gino.pdf"
+ },
+ "giorcelli-2019-aer-management-transfers": {
+  "key": "919b665d183b9cbd",
+  "checked_at": "2026-12-31T14:58:27.172Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
+ },
+ "griep-2025-jbusres-abusive-supervision": {
+  "key": "6d54096498cd4a3b",
+  "checked_at": "2026-12-31T14:57:59.720Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/pdf",
+  "source": "https://www.ru.nl/sites/default/files/2026-03/2026-ru-datafabricatie-manipulatie-gegrond-def-en-gb.pdf"
+ },
+ "jin-2024-nature-hdac6-valine": {
+  "key": "329e642f0ffb4371",
+  "checked_at": "2026-12-31T14:58:30.947Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "source": "https://www.nature.com/articles/s41586-026-10942-5"
+ },
+ "kim-2026-natcommun-optical-puf": {
+  "key": "ae372277c62fa155",
+  "checked_at": "2026-12-31T14:58:09.068Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html",
+  "source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13438844/"
+ },
+ "lesne-2006-nature-amyloid-beta-56": {
+  "key": "59da69446048bcfb",
+  "checked_at": "2026-12-31T14:58:12.660Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "source": "https://www.nature.com/articles/s41586-024-07691-8"
+ },
+ "li-2018-scirep-regret-risk": {
+  "key": "6b12bf8c6ef3fe2d",
+  "checked_at": "2026-12-31T14:58:08.962Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html",
+  "source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC6138714/"
+ },
+ "lin-2026-frontnuclmed-tare-meta-analysis": {
+  "key": "5ebada104bc35b11",
+  "checked_at": "2026-12-31T14:58:08.789Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html;charset=utf-8",
+  "source": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full"
+ },
+ "lu-2026-indiana-breast-cancer-images": {
+  "key": "f06af94f6dc3fd78",
+  "checked_at": "2026-12-31T14:58:31.153Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807460/"
+ },
+ "mann-1998-nature-hockey-stick": {
+  "key": "5e5a2dd1e2e2cf74",
+  "checked_at": "2026-12-31T14:58:11.634Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/pdf",
+  "source": "https://medialaw.org/wp-content/uploads/2025/03/03.04.25mann.pdf"
+ },
+ "masliah-2024-nih-neuroscience-figures": {
+  "key": "d1b2a63ff56c77ba",
+  "checked_at": "2026-12-31T14:58:41.064Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "source": "https://www.nih.gov/news-events/news-releases/statement-nih-research-misconduct-findings"
+ },
+ "nhc-china-2026-paper-mill-fabrication-findings": {
+  "key": "5b42ac4dfd936831",
+  "checked_at": "2026-12-31T15:02:21.701Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html",
+  "via": "the page itself",
+  "source": "https://www.orichina.cn/contents/6/3619.html"
+ },
+ "nikolaev-2009-nature-app-dr6": {
+  "key": "781460f5659056bf",
+  "checked_at": "2026-12-31T14:58:24.971Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/pdf",
+  "source": "https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf"
+ },
+ "prasad-2016-jeccr-wnt5a-blot": {
+  "key": "522ed91265ad23a7",
+  "checked_at": "2026-12-31T14:58:45.566Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/"
+ },
+ "pruitt-2023-mcmaster-spider-behaviour": {
+  "key": "78b8f6962267e29f",
+  "checked_at": "2026-12-31T14:58:42.875Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/pdf",
+  "source": "https://secretariat.mcmaster.ca/app/uploads/RI-Pruitt-summary-of-findings.pdf"
+ },
+ "rutherford-2024-nyspi-depression-trials": {
+  "key": "7f8ba12d47bade24",
+  "checked_at": "2026-12-31T14:58:42.146Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://ori.hhs.gov/content/case-summary-rutherford-bret"
+ },
+ "sasisekharan-2015-2018-designed-antibodies": {
+  "key": "7fe9814f2fa1dce1",
+  "checked_at": "2026-12-31T14:58:25.472Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://orgchart.mit.edu/node/1151"
+ },
+ "spirli-2023-yale-liver-blots": {
+  "key": "a6dadf3c2ce33d48",
+  "checked_at": "2026-12-31T14:58:43.158Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://ori.hhs.gov/content/case-summary-spirli-carlo"
+ },
+ "stanford-panel-2023-tessier-lavigne-four-papers": {
+  "key": "2a8a359abed5fafd",
+  "checked_at": "2026-12-31T14:58:45.466Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/pdf",
+  "source": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf"
+ },
+ "vaitiekenas-2020-science-full-shell-nanowires": {
+  "key": "12073ebb304f4d95",
+  "checked_at": "2026-12-31T14:58:23.777Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/octet-stream",
+  "source": "https://zenodo.org/records/10647080/files/Report_final_July15_2023_and%20protocol%20by%20CM%20and%20SV.pdf"
+ },
+ "wang-2026-natbiomedeng-fmri-foundation-model": {
+  "key": "6ced73197578bedd",
+  "checked_at": "2026-12-31T15:02:24.345Z",
+  "fetched": true,
+  "ok": false,
+  "how": "the quote was not found (longest run 2 of 12 words). The page may show only its opening without a login; a person should open it",
+  "http": "200 text/html; charset=utf-8",
+  "via": "the page itself",
+  "source": "https://www.nature.com/articles/d41586-026-04116-6"
+ },
+ "wang-2026-nature-protein-cages": {
+  "key": "80691bdf16f9ec8c",
+  "checked_at": "2026-12-31T14:58:07.922Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
+ },
+ "xavier-2014-2017-nims-corrosion-figures": {
+  "key": "c16bc8fd9099a4b2",
+  "checked_at": "2026-12-31T14:58:01.939Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 application/pdf",
+  "source": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf"
+ },
+ "yan-2019-elife-biofilm-morphogenesis": {
+  "key": "05c6b7f7c4708631",
+  "checked_at": "2026-12-31T15:02:25.231Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is in the journal's own API",
+  "http": "406",
+  "via": "the journal's own API",
+  "source": "https://elifesciences.org/articles/114117",
+  "read_at": "https://api.elifesciences.org/articles/114117"
+ },
+ "yu-2025-jasn-pak4-kidney-injury": {
+  "key": "f21dd16045dbda43",
+  "checked_at": "2026-12-31T14:58:44.871Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "source": "https://doi.org/10.1681/ASN.0000001155"
+ },
+ "zhang-2018-nature-quantized-majorana": {
+  "key": "af6c982aa4403f8e",
+  "checked_at": "2026-12-31T14:58:26.939Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=UTF-8",
+  "source": "https://qutech.nl/research-engineering/qubit-research/retracted-majorana-papers/"
+ }
+}

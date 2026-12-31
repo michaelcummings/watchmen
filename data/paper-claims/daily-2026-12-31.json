@@ -1,0 +1,1189 @@
+[
+  {
+    "slug": "handmer-2026-parkinsons-skin-cancer-als-image-reuse",
+    "title": "Parkinson’s, skin cancer and ALS papers: 174, 201 and 36 listed with the same image under different labels (Casey Handmer, 28 December)",
+    "scope": "set",
+    "paper": null,
+    "papers_count": null,
+    "papers_list_url": "https://science.caseyhandmer.com/",
+    "institutions": [],
+    "field": "Parkinson’s disease, skin cancer and ALS research",
+    "claim": "On three pages published on 28 December 2026, Casey Handmer lists papers in which the same micrograph, blot or other picture appears twice under different labels (a different treatment, dose, stain, cell line, genotype, patient group or experiment), within one paper or across two: 174 in Parkinson’s research, 201 in skin cancer research and 36 in ALS research. Forty of the Parkinson’s cases were first published by Marcus Buffett’s Audit Science.",
+    "claim_quote": "174 papers with re-used images (4 with the same image in two different papers, 170 with the same image twice within one paper): the same micrograph or blot shown under two different labels – different treatments, doses, genotypes, brain regions or experiments.",
+    "claimed_by": "Casey Handmer; 40 of the Parkinson’s image findings were first published by Marcus Buffett’s Audit Science",
+    "claimed_at": "2026-12-28",
+    "claim_url": "https://science.caseyhandmer.com/parkinsons/",
+    "method": "Each page says every open full text the team could legally get (61,224 Parkinson’s, 65,051 skin cancer and 17,285 ALS papers) was run through the same automated screens; image matches came from a screen of every figure, including a keypoint search, and were checked by hand against the captions, the methods and the publisher’s PDF, with shared controls, a channel beside its merge and zooms set aside. The cards name the screen as “ScienceAudit’s image screen”. The index describes the work as language models and deterministic checks; on the Parkinson’s page, AI models (Gemini, Claude, GPT) are named for the table, statistics and spreadsheet screens.",
+    "ai_assisted": true,
+    "evidence_offered": "A card for each paper naming the figure panels, with the two copies cropped from the journal’s figure files, an alignment and difference image, a correlation score, and the date Crossref was checked for corrections.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": "Each count is the number of image cases on that page as read on 31 December 2026, while the screen was still running; a case where one image appears in two papers is counted once, so the pages’ own totals of affected papers are higher (207 for skin cancer). Cases already corrected by the journal, set aside, or classed as other problems (tables, spreadsheets, formulas) are not counted. Handmer says the pages say nothing about why the images were re-used or who did it.",
+    "paper_status": "mixed",
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "summary": "On 28 December 2026 Casey Handmer published three pages that run the screen he first used on Alzheimer’s papers over Parkinson’s, skin cancer and ALS research. As read on 31 December, the Parkinson’s page lists 174 papers with the same image under two different labels, the skin cancer page 201 and the ALS page 36; no total is given here because one paper appears on both the Parkinson’s and the ALS page. Forty of the Parkinson’s cases were first published by Audit Science and served as the screen’s benchmark. Each page calls itself work in progress, says only 9% of flagged image pairs have been checked, and counts separately the cases set aside or already corrected; the Parkinson’s page also lists 36 papers with other problems such as tables that contradict themselves, which are not counted here. Handmer says the pages make statements about published documents and nothing about why it happened or who did it, and that re-used images can come from mislabelled files, a shared folder, a control used twice or careless figure assembly as well as from misconduct.",
+    "timeline": [
+      {
+        "at": "2026-12-28",
+        "event": "Handmer published the Parkinson’s, skin cancer and ALS pages, each dated 28 December 2026.",
+        "source": "https://science.caseyhandmer.com/"
+      },
+      {
+        "at": "2026-12-30",
+        "event": "Our first read of the Parkinson’s page: 174 papers with re-used images.",
+        "source": "https://science.caseyhandmer.com/parkinsons/"
+      },
+      {
+        "at": "2026-12-31",
+        "event": "Our read of all three pages: 174 Parkinson’s, 201 skin cancer and 36 ALS papers with re-used images; the Parkinson’s count had not changed since 30 December.",
+        "source": "https://science.caseyhandmer.com/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://science.caseyhandmer.com/",
+        "title": "Science — Casey Handmer",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Parkinson's: the same pictures, again",
+        "relevance": "The index lists the three pages, each dated Dec 28, 2026, and links to them."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/",
+        "title": "Science — Casey Handmer",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "These pages report on automated peer review: language models and deterministic checks used to re-read published science, re-run its analyses and audit its claims.",
+        "relevance": "The pages describe the work as AI-assisted."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/",
+        "title": "Science — Casey Handmer",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "An automated flag is a lead to be checked by hand, not a finding about any paper or person.",
+        "relevance": "The author’s caveat on the index page."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "174 papers with re-used images (4 with the same image in two different papers, 170 with the same image twice within one paper): the same micrograph or blot shown under two different labels – different treatments, doses, genotypes, brain regions or experiments.",
+        "relevance": "The Parkinson’s count."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Audit Science's 40 published image findings were our development benchmark: we tuned the screen against them, so this is a reproduction test, not independent discovery.",
+        "relevance": "Forty Parkinson’s findings are Audit Science’s, reproduced rather than found independently."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "36 papers with other problems: tables whose numbers contradict themselves, spreadsheet replicates that are copies of each other, formulas that compute the wrong thing, one study published twice, and a handful of reporting errors.",
+        "relevance": "Other problems on the Parkinson’s page, not counted here."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Neon (Gemini, ScienceAudit)",
+        "relevance": "The Parkinson’s page names AI models among the finders: this table cell labels the screen for numbers that contradict each other in tables and spreadsheets."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "A further 113 set aside or already corrected (listed lower down, not counted).",
+        "relevance": "Cases set aside or already corrected are not counted (Parkinson’s)."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Work in progress. The list below represents verified duplicates from 9% of currently flagged candidates",
+        "relevance": "The list is incomplete and still growing."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "We say nothing about why it happened or who did it.",
+        "relevance": "The author’s caveat, repeated on all three pages."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/parkinsons/",
+        "title": "Parkinson's: the same pictures, again",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Re-used images and copied columns can come from mislabelled files, a shared folder, a control used twice without saying so, or careless figure assembly, as well as from misconduct.",
+        "relevance": "The innocent explanations the author names (Parkinson’s wording)."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/skin-cancer/",
+        "title": "Skin cancer: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "201 papers with re-used images (6 with the same image in two different papers, 195 with the same image twice within one paper): the same picture shown under two different labels – a different treatment, stain, cell line, patient group or analysis – found by our screen of every figure and confirmed by hand.",
+        "relevance": "The skin cancer count."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/skin-cancer/",
+        "title": "Skin cancer: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "207 with a confirmed problem, counting both papers where one image appears in two, published 2006–2026, in 106 journals. A further 215 set aside or already corrected (listed lower down, not counted).",
+        "relevance": "Counting both papers of a cross-paper pair gives 207 affected papers; set-aside and corrected cases are not counted."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/skin-cancer/",
+        "title": "Skin cancer: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "No other problems confirmed yet.",
+        "relevance": "The skin cancer page lists no other problems."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/skin-cancer/",
+        "title": "Skin cancer: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Re-used images can come from mislabelled files, a shared folder, a control used twice without saying so, or careless figure assembly, as well as from misconduct. We checked each journal's published version and Crossref for corrections before listing a case.",
+        "relevance": "The author’s caveat on the skin cancer and ALS pages."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/als/",
+        "title": "ALS: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "36 papers with re-used images (all 36: the same image twice within one paper): the same picture shown under two different labels – a different treatment, stain, cell line, patient group or analysis – found by our screen of every figure and confirmed by hand",
+        "relevance": "The ALS count."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/als/",
+        "title": "ALS: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Context: A frenetic effort is underway to use the latest AI models to scour the scientific literature for errors.",
+        "relevance": "The ALS page places the screen among AI-model audits."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/als/",
+        "title": "ALS: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Each was flagged by our screen of every figure in the corpus and then checked by hand against the captions and methods; matches explained by a shared control, a channel shown beside its merge, or a zoom were set aside.",
+        "relevance": "How the image cases were checked (same wording on the skin cancer and ALS pages)."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/als/",
+        "title": "ALS: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Microglia-containing cerebral organoids derived from induced pluripotent stem cells for the study of neurological diseases. iScience 2023. doi:10.1016/j.isci.2023.106267",
+        "relevance": "The same paper is listed on the ALS page (card I1) and the Parkinson’s page (card I18), so the three counts cannot be added."
+      },
+      {
+        "url": "https://science.caseyhandmer.com/als/",
+        "title": "ALS: what the figures and tables show",
+        "publisher": "Casey Handmer",
+        "kind": "claim",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-31",
+        "quote": "Found by ScienceAudit's image screen",
+        "relevance": "The cards name the screen that found each case."
+      }
+    ],
+    "open_questions": [
+      "No formal body has ruled on the set as a whole.",
+      "No reply from a named author, journal or institution was found on the pages or in a web search on 31 December 2026, and no outlet was found reporting on these three pages. Individual cases were not searched one by one.",
+      "The pages say the screen is still running; the counts will change.",
+      "The cards credit “ScienceAudit's image screen”. How this relates to Science Audit (scienceaudit.ai), recorded as out of scope, is not stated on the pages read.",
+      "The 40 Parkinson’s findings first published by Audit Science are also in the Audit Science record (audit-science-2026-image-and-data-reuse).",
+      "The Parkinson’s page counts 189 papers “with a confirmed problem”, which includes papers with other problems; how that figure is built from 174 image cases and 36 other problems is not explained.",
+      "The Internet Archive holds a copy of the Parkinson’s page from 29 December 2026 (http://web.archive.org/web/20261229144251/https://science.caseyhandmer.com/parkinsons/, not opened). It has no copy of the skin cancer and ALS pages; it refused a capture on 31 December (HTTP 429)."
+    ],
+    "reviewed_at": "2026-12-31T14:01:46Z"
+  },
+  {
+    "slug": "audit-science-2026-image-and-data-reuse",
+    "title": "Audit Science: 4,038 papers listed for reused images, duplicated data series or synthetic data",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 4038,
+    "papers_list_url": "https://audit.science/",
+    "institutions": [],
+    "field": "many fields, mostly biomedical",
+    "claim": "In each listed paper, automated scanners and then two review stages found an image reused under a different label (within a paper or across papers), a data series that is an exact copy or fixed transform of another presented as a separate measurement, or values matching synthetic or random-number output, and judged that it changes a reported outcome or undermines a key figure.",
+    "claim_quote": "The discrepancy directly invalidates a headline claim or central experimental proof—for example, undisclosed synthetic or random-number data supplying a primary figure, or an error that flips a headline statistical result.",
+    "claimed_by": "Audit Science (audit.science), built by Marcus Buffett",
+    "claimed_at": "2026-12",
+    "claim_url": "https://audit.science/methodology",
+    "method": "Audit Science says deterministic scanners screen open-access papers (image regions within and across studies, Source Data spreadsheets and plotted vectors, reagent sequences, reported statistics); an auditor agent then downloads the primary files, reproduces each lead with a standalone script and checks for notices, and an independent adversarial reviewer in a fresh session tries to disprove it. Only confirmed, high-severity findings are published.",
+    "ai_assisted": true,
+    "evidence_offered": "For each finding, Audit Science says, a technical appendix with the review rationale, counter-checks, a verification script where available, its output and the raw evidence; many image findings show both panels with the shared region outlined. The list can be filtered by issue type.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": "The count is the number of papers the site’s own feed listed on 31 December 2026 under four issue types (unexplained image duplication, cross-paper image reuse, vector or data duplication, synthetic or PRNG data); it was 3,714 on 30 December and changes as findings are added. The site’s other listings (impossible statistics, miscalculations or reporting errors, wrong-target reagents, retracted sources) are claims of error, not of fabrication, and are not counted. Audit Science says it makes no allegation about the authors’ intent or conduct, and some individual write-ups name a label mix-up or a shared control as a possible explanation.",
+    "paper_status": "unknown",
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "summary": "Audit Science, built by Marcus Buffett, runs automated scanners over open-access papers and publishes only findings that pass an auditor agent and an independent adversarial reviewer; on 31 December 2026 it reported 2,081,234 papers audited and 5,520 confirmed findings. Its own feed that day listed 4,038 papers under four issue types that describe images reused under different labels, data series copied or shifted from other series, or values matching synthetic or random-number output; on 30 December the same query gave 3,714. It describes its findings as discrepancies that change an outcome or undermine a key figure, and says it makes no allegation about intent. On 17 December Kingy AI re-checked four of its leads against the published files and found the files matched, while saying a match cannot establish intent; that reproduces the anomalies and does not change the status. No publisher, journal or institution has answered for the set as a whole.",
+    "timeline": [
+      {
+        "at": "2026-12-14",
+        "event": "The project’s public code repository was created; its first commit is titled as version 2 of the project.",
+        "source": "https://github.com/marcusbuffett/science-audit/commit/a1a90a5de8b1c3af6da54a3228030c9a3d475bfb"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "Kingy AI published its re-check of four Audit Science leads; it reported 498,256 papers audited on the site that day.",
+        "source": "https://kingy.ai/blog/ai-science-paper-audit/"
+      },
+      {
+        "at": "2026-12-18",
+        "event": "A Lifeboat Foundation blog post cited an earlier December update by Buffett reporting 273,000 papers audited.",
+        "source": "https://lifeboat.com/blog/2026/12/what-peer-review-missed"
+      },
+      {
+        "at": "2026-12-30",
+        "event": "Our check: 3,714 papers were listed under the four issue types.",
+        "source": "https://audit.science/rpc/findings.list?issue_types=cross_paper_image_reuse&issue_types=synthetic_or_prng_data&issue_types=unexplained_image_duplication&issue_types=vector_or_data_duplication"
+      },
+      {
+        "at": "2026-12-31",
+        "event": "Our check: 4,038 papers were listed under the four issue types (5,113 papers with any finding); the site reported 2,081,234 papers audited and 5,520 confirmed findings.",
+        "source": "https://audit.science/rpc/findings.list?issue_types=cross_paper_image_reuse&issue_types=synthetic_or_prng_data&issue_types=unexplained_image_duplication&issue_types=vector_or_data_duplication"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "The discrepancy directly invalidates a headline claim or central experimental proof—for example, undisclosed synthetic or random-number data supplying a primary figure, or an error that flips a headline statistical result.",
+        "relevance": "What Audit Science’s top grade of finding means."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Findings published on Audit Science are confirmed, reproducible errors that either change a reported outcome or undermine a key figure or table.",
+        "relevance": "What counts as a published finding."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Deterministic scanners screen open-access papers across four areas: image regions within and across studies, published Source Data spreadsheets and plotted vectors (checking for duplicated, shifted, scaled, formula-driven, or synthetic series), reagent sequences against their stated targets, and reported statistics or dependencies on retracted sources.",
+        "relevance": "The site’s own description of what the image and data issue types look for."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "A signal alone can still have an ordinary explanation, such as a shared control or disclosed simulation.",
+        "relevance": "The maker’s caveat on raw signals, before its review stages."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "First, an auditor agent downloads the primary files from PubMed Central or the publisher, verifies whether the discrepancy reaches the published figures or text, reproduces the result with a standalone script, and checks PubMed and Crossref for published corrections, expressions of concern, or retractions.",
+        "relevance": "First review stage; an AI agent."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Next, an independent adversarial reviewer in a fresh session re-checks the primary sources and tries to disprove the finding by testing alternative explanations.",
+        "relevance": "Second review stage."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "The homepage total counts all published findings across audited papers, while the feed lists the highest-ranked matching finding per paper.",
+        "relevance": "The feed total counts papers, not findings."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Because the audited collection is selective—favoring open-access papers, higher-citation studies, and journals that publish Source Data—these counts cannot estimate error rates across science.",
+        "relevance": "The maker’s limit on what the counts mean."
+      },
+      {
+        "url": "https://audit.science/methodology",
+        "title": "Methodology — Audit Science",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "We describe observable contradictions and their possible effect on results. We make no allegations about authors’ intent or conduct.",
+        "relevance": "The maker’s own caveat, which covers every listing."
+      },
+      {
+        "url": "https://audit.science/llms.txt",
+        "title": "Audit Science (llms.txt)",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Every public finding is mathematically or visually verified from primary source files and checked by an independent cross-model adversarial review.",
+        "relevance": "The review uses AI models."
+      },
+      {
+        "url": "https://audit.science/",
+        "title": "Audit Science — What peer review missed",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Showing 1–20 of 5,113 papers with findings",
+        "relevance": "Papers with any finding on 31 December 2026 (homepage as rendered in a headless browser)."
+      },
+      {
+        "url": "https://audit.science/",
+        "title": "Audit Science — What peer review missed",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "The same group of cells appears under two treatments and two protein labels",
+        "relevance": "An example listing on the homepage: an image shown under two different labels."
+      },
+      {
+        "url": "https://audit.science/rpc/findings.list?issue_types=cross_paper_image_reuse&issue_types=synthetic_or_prng_data&issue_types=unexplained_image_duplication&issue_types=vector_or_data_duplication",
+        "title": "Audit Science findings list, filtered to four issue types",
+        "publisher": "Audit Science",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "\"total\":4038,\"page\":1,\"page_size\":20,\"total_pages\":202",
+        "relevance": "Our request at 2026-12-31T13:40:44Z to the site’s own feed: 4,038 papers under the four issue types. The same query on 30 December gave 3,714. By type alone (papers can fall under several): 1,330 unexplained image duplication, 34 cross-paper image reuse, 2,208 vector or data duplication, 534 synthetic or PRNG data."
+      },
+      {
+        "url": "https://audit.science/rpc/stats.overview",
+        "title": "Audit Science overview figures",
+        "publisher": "Audit Science",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "\"total_papers\":2081234,\"total_findings\":13616,\"confirmed_critical\":2191,\"confirmed_high\":3329",
+        "relevance": "Our request at 2026-12-31T13:43:52Z: papers audited and findings by grade; the same response reports 5,520 confirmed findings and 41 retracted papers."
+      },
+      {
+        "url": "https://audit.science/rpc/findings.list?issue_types=unexplained_image_duplication&page_size=100",
+        "title": "Audit Science findings list, unexplained image duplication",
+        "publisher": "Audit Science",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "The figure headers and legends assign different treatments as well as different markers.",
+        "relevance": "From the feed entry for the homepage example (Nature Communications 2015, doi 10.1038/ncomms6988): how an image finding is worded."
+      },
+      {
+        "url": "https://kingy.ai/blog/ai-science-paper-audit/",
+        "title": "Kingy AI Science Watch checks flagged research papers",
+        "publisher": "Kingy AI",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-31",
+        "quote": "We checked four leads from Audit Science against published files.",
+        "relevance": "An outlet re-checked four leads; it confirms the anomalies in the files, not how they arose."
+      },
+      {
+        "url": "https://kingy.ai/blog/ai-science-paper-audit/",
+        "title": "Kingy AI Science Watch checks flagged research papers",
+        "publisher": "Kingy AI",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-31",
+        "quote": "A match tells us what appears in a file. It cannot establish intent.",
+        "relevance": "The outlet’s own limit."
+      },
+      {
+        "url": "https://kingy.ai/blog/ai-science-paper-audit/",
+        "title": "Kingy AI Science Watch checks flagged research papers",
+        "publisher": "Kingy AI",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-31",
+        "quote": "We didn’t contact authors or journals, obtain private records or test the scanner’s accuracy.",
+        "relevance": "The outlet did not seek replies; it found no author response or journal action for the four papers in the records it checked."
+      },
+      {
+        "url": "https://lifeboat.com/blog/2026/12/what-peer-review-missed",
+        "title": "What peer review missed",
+        "publisher": "Lifeboat Foundation blog",
+        "kind": "news",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2026-12-31",
+        "quote": "a platform that uses AI and automated computational checks to examine publicly available scientific research.",
+        "relevance": "Who built it (the post names Marcus Buffett) and that it uses AI."
+      },
+      {
+        "url": "https://github.com/marcusbuffett/science-audit",
+        "title": "marcusbuffett/science-audit (README)",
+        "publisher": "GitHub",
+        "kind": "claim",
+        "published_at": "2026-12-14",
+        "retrieved_at": "2026-12-31",
+        "quote": "Automated, reproducible scientific literature integrity auditing engine, cloud corpus pipeline, and public verification workbench.",
+        "relevance": "The project’s public code under the account marcusbuffett, titled Audit Science (audit.science); repository created 14 December 2026 according to the GitHub API."
+      },
+      {
+        "url": "https://github.com/marcusbuffett/science-audit/commit/a1a90a5de8b1c3af6da54a3228030c9a3d475bfb",
+        "title": "First commit",
+        "publisher": "GitHub",
+        "kind": "claim",
+        "published_at": "2026-12-14",
+        "retrieved_at": "2026-12-31",
+        "quote": "Initialize Science Audit v2 monorepo (Rust workspace, Postgres schema, legacy Python archive)",
+        "relevance": "The earliest commit, 14 December 2026; it calls the code version 2, so an earlier version existed."
+      }
+    ],
+    "open_questions": [
+      "When Audit Science first published findings is not known. The repository dates from 14 December 2026 and calls itself version 2; the earliest dated outside source read is Kingy AI on 17 December, and a Lifeboat post of 18 December cites an “earlier December update”. The Internet Archive refused our lookup (HTTP 429).",
+      "No publisher, journal or institution has answered for the set as a whole; a web search on 31 December found no new coverage since 30 December. Whether individual listings have been answered by their authors was not checked.",
+      "The count changes daily; the figure is from the site’s own feed on 31 December 2026. How many listed papers have been corrected or retracted was not counted (the site reports 41 retracted papers across all findings).",
+      "Some listings say the authors describe restricted data or that a shared control is possible; whether any listed paper discloses synthetic or reused data was not checked paper by paper.",
+      "The 40 Parkinson’s image findings that Casey Handmer reproduced are also in this set (see handmer-2026-parkinsons-skin-cancer-als-image-reuse). The Duped portal (rtrd.dev/duped) says 74 of its image findings were cross-verified by Audit Science; the overlap was not measured."
+    ],
+    "reviewed_at": "2026-12-31T14:01:46Z"
+  },
+  {
+    "slug": "ariely-2002-psychsci-deadlines",
+    "title": "Deadlines and procrastination study (Psychological Science, 2002): data said to be tampered with or fabricated; paper retracted",
+    "scope": "paper",
+    "paper": {
+      "title": "Procrastination, Deadlines, and Performance: Self-Control by Precommitment",
+      "authors": [
+        "Dan Ariely",
+        "Klaus Wertenbroch"
+      ],
+      "journal": "Psychological Science",
+      "publisher": "SAGE",
+      "year": 2002,
+      "doi": "10.1111/1467-9280.00441",
+      "url": "https://doi.org/10.1111/1467-9280.00441"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Duke University",
+      "INSEAD",
+      "Massachusetts Institute of Technology"
+    ],
+    "field": "behavioural science",
+    "claim": "Data Colada says the data files for the paper's two main studies were tampered with: in Study 2 (proofreading) the data were severely tampered with or fabricated, and in Study 1 (an MIT executive education course) 13 final grades were altered after the paper was first submitted, producing one of the published findings.",
+    "claim_quote": "Based on this evidence, we believe the data for Study 2 of Ariely and Wertenbroch (2002) were severely tampered with or fabricated to produce the desired results.",
+    "claimed_by": "Data Colada (Uri Simonsohn, Joe Simmons and Leif Nelson)",
+    "claimed_at": "2026-08-31",
+    "claim_url": "https://datacolada.org/138",
+    "method": "Forensic analysis of the data files Dan Ariely sent to Kyle Hyndman in 2006: effect sizes, duplicated observations, missing correlations, absence of rounding, re-computing final grades, and comparison with a 2001 working-paper version of the manuscript and the 2001 peer reviews.",
+    "ai_assisted": false,
+    "evidence_offered": "Two blog posts with analyses, and data and code on ResearchBox (7135). Study 2: an effect of d = 2.5; 18 of 20 participants in one condition with an identical twin record; no correlation between measures that correlate strongly in the replication; 11.7% round time estimates against 85% in the replication. Study 1: 13 final grades that differ from the average of their components by whole numbers, 12 of them in the direction of the hypothesis; the re-computed grades reproduce the t-test in the 2001 working paper and the spreadsheet grades reproduce the published one.",
+    "status": "likely",
+    "status_basis": "Psychological Science retracted the paper on 2 September 2026; as quoted by Retraction Watch, the notice cites the failed replication and the Data Colada posts and, in the parts quoted, makes no ruling on intent.",
+    "status_basis_quote": "noting the replication study “raised questions about the underlying data in the original study,” and the Data Colada posts “called into question the veracity of the overall findings.”",
+    "status_basis_source": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+    "status_changed_at": "2026-09-02",
+    "status_limits": "The retraction notice itself was not read (the publisher's page shows a bot challenge); the parts quoted by Retraction Watch speak of questions about the data and the findings' veracity, not of fabrication or of who altered the data. Data Colada does not say who altered the data, and no institution has made a finding about this paper that we could find.",
+    "paper_status": "retracted",
+    "response": "Ariely said on his website on 7 August 2026 that he had been made aware the data contained serious anomalies, that his records and memory are insufficient to answer the questions, and that he would cooperate with the journal's review and retraction process; in a 31 August video quoted by Retraction Watch he said the data cannot be trusted and that he was not sure how it happened. Wertenbroch wrote that he never had the data, that the evidence of tampering is convincing, and that he asked the editor to retract the paper.",
+    "response_quote": "Recently, I was made aware that data underlying a 2002 paper about deadlines and procrastination that I co-authored contained serious anomalies.",
+    "response_source": "https://danariely.com/dan-ariely-statement-on-2002-procrastination-study/",
+    "summary": "Data Colada published two posts on 31 August and 2 September 2026 saying the data for both main studies of Ariely and Wertenbroch's 2002 paper on deadlines were tampered with. The posts followed a replication of Study 2 by Kyle Hyndman and Alberto Bisin, published in Psychological Science on 15 July 2026, which did not reproduce the result. Data Colada does not say who altered the data; it says Wertenbroch never had access to any version of it, and that the files had been sent to Hyndman from Ariely's MIT address in 2006. Wertenbroch asked the journal to retract the paper on 23 July, and the journal retracted it on 2 September; the notice, as quoted by Retraction Watch, says the posts called into question the veracity of the findings. Ariely said the data contained serious anomalies and that his records and memory are insufficient to explain them. No statement by Duke University or MIT about this paper was found.",
+    "timeline": [
+      {
+        "at": "2002-05",
+        "event": "The paper is published in Psychological Science 13(3), pages 219-224.",
+        "source": "https://api.crossref.org/works/10.1111/1467-9280.00441"
+      },
+      {
+        "at": "2006-04-20",
+        "event": "Kyle Hyndman receives three data files by email from Ariely's address, by Data Colada's account.",
+        "source": "https://datacolada.org/138"
+      },
+      {
+        "at": "2023-08-09",
+        "event": "Hyndman sends the files to Data Colada, by Data Colada's account.",
+        "source": "https://datacolada.org/138"
+      },
+      {
+        "at": "2026-07-15",
+        "event": "Hyndman and Bisin's replication of Study 2 is published online in Psychological Science.",
+        "source": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/"
+      },
+      {
+        "at": "2026-07-20",
+        "event": "Data Colada sends drafts of its posts to both authors, the replicators and the journal's editor-in-chief.",
+        "source": "https://datacolada.org/138"
+      },
+      {
+        "at": "2026-07-23",
+        "event": "Wertenbroch asks the editor to retract the paper, the editor-in-chief told Retraction Watch.",
+        "source": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/"
+      },
+      {
+        "at": "2026-08-07",
+        "event": "Ariely posts a statement on his website saying the data contained serious anomalies.",
+        "source": "https://danariely.com/dan-ariely-statement-on-2002-procrastination-study/"
+      },
+      {
+        "at": "2026-08-31",
+        "event": "Data Colada publishes its post on Study 2.",
+        "source": "https://datacolada.org/138"
+      },
+      {
+        "at": "2026-09-02",
+        "event": "Data Colada publishes its post on Study 1.",
+        "source": "https://datacolada.org/139"
+      },
+      {
+        "at": "2026-09-02",
+        "event": "Psychological Science publishes the retraction notice (doi 10.1177/09567976261488042).",
+        "source": "https://api.crossref.org/works/10.1177/09567976261488042"
+      },
+      {
+        "at": "2026-09-03",
+        "event": "Retraction Watch reports the retraction.",
+        "source": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://datacolada.org/138",
+        "title": "[138] Artificial Deadlines (Part 1): Evidence of Fraud in an Influential Study About Procrastination",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-08-31",
+        "retrieved_at": "2026-12-31",
+        "quote": "Based on this evidence, we believe the data for Study 2 of Ariely and Wertenbroch (2002) were severely tampered with or fabricated to produce the desired results.",
+        "relevance": "The claim about Study 2."
+      },
+      {
+        "url": "https://datacolada.org/138",
+        "title": "[138] Artificial Deadlines (Part 1)",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-08-31",
+        "retrieved_at": "2026-12-31",
+        "quote": "Our assessment that the data were tampered with are based entirely on the analyses presented in our posts. Readers can review the evidence and draw their own conclusions.",
+        "relevance": "The claimant's caveat."
+      },
+      {
+        "url": "https://datacolada.org/138",
+        "title": "[138] Artificial Deadlines (Part 1)",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-08-31",
+        "retrieved_at": "2026-12-31",
+        "quote": "To the best of our knowledge, Klaus Wertenbroch has never had access to any version of the data for any of the studies.",
+        "relevance": "Whom the claimant says did not have the data."
+      },
+      {
+        "url": "https://datacolada.org/138",
+        "title": "[138] Artificial Deadlines (Part 1)",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-08-31",
+        "retrieved_at": "2026-12-31",
+        "quote": "There were three Excel files – data for a pilot study, for Study 1, and for Study 2 – all with file properties indicating that the data were “Last saved by” “Dan Ariely”.",
+        "relevance": "File metadata as the claimant reports it; not a finding about who altered the data."
+      },
+      {
+        "url": "https://datacolada.org/138",
+        "title": "[138] Artificial Deadlines (Part 1)",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-08-31",
+        "retrieved_at": "2026-12-31",
+        "quote": "Simine Vazire indicated that she is only allowed to say that Psychological Science is considering “best next steps regarding the 2002 paper in accordance with COPE guidelines.”",
+        "relevance": "The journal's position before the retraction, by Data Colada's account."
+      },
+      {
+        "url": "https://datacolada.org/138",
+        "title": "[138] Artificial Deadlines (Part 1)",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-08-31",
+        "retrieved_at": "2026-12-31",
+        "quote": "We did not participate in Data Colada’s analysis or in drafting the posts. Our independent replication relies on newly collected data and stands on its own methodological findings.",
+        "relevance": "Statement by Hyndman and Bisin, printed at their request."
+      },
+      {
+        "url": "https://datacolada.org/139",
+        "title": "[139] Artificial Deadlines (Part 2): Retrograding Ariely & Wertenbroch (2002)",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-09-02",
+        "retrieved_at": "2026-12-31",
+        "quote": "The data were altered after the paper was first submitted to Psychological Science.",
+        "relevance": "The claim about Study 1."
+      },
+      {
+        "url": "https://datacolada.org/139",
+        "title": "[139] Artificial Deadlines (Part 2)",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-09-02",
+        "retrieved_at": "2026-12-31",
+        "quote": "for the remaining 13 students, all deviations from this simple grading rule were integers (i.e., exactly -20, -10, -6, +4, and +10). This suggests that final grades weren’t different because of how the component grades were weighted. It suggests that the final grades were edited manually.",
+        "relevance": "Evidence offered for Study 1."
+      },
+      {
+        "url": "https://danariely.com/dan-ariely-statement-on-2002-procrastination-study/",
+        "title": "An Update: “Procrastination, Deadlines, and Performance: Self-Control by Precommitment” (2002) by Dan Ariely and Klaus Wertenbroch",
+        "publisher": "Dan Ariely (personal website)",
+        "kind": "official",
+        "published_at": "2026-08-07",
+        "retrieved_at": "2026-12-31",
+        "quote": "The documentary record I have at my disposal today about those experiments isn’t sufficient to answer the questions that have been raised, and more than two decades, and hundreds of experiments later, my memory is similarly insufficient.",
+        "relevance": "Ariely's own statement. Archive copy: https://web.archive.org/web/20260909134042/https://danariely.com/dan-ariely-statement-on-2002-procrastination-study/"
+      },
+      {
+        "url": "https://datacolada.org/wp-content/uploads/Wertenbroch-Response-to-Data-Colada-Posts-138-139.pdf",
+        "title": "Response to Data Colada posts 138 and 139",
+        "publisher": "Klaus Wertenbroch (hosted by Data Colada)",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-31",
+        "quote": "I did not collect or analyze the data behind the published studies, and I never had that data.",
+        "relevance": "Wertenbroch's own statement on his role."
+      },
+      {
+        "url": "https://datacolada.org/wp-content/uploads/Wertenbroch-Response-to-Data-Colada-Posts-138-139.pdf",
+        "title": "Response to Data Colada posts 138 and 139",
+        "publisher": "Klaus Wertenbroch (hosted by Data Colada)",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2026-12-31",
+        "quote": "the evidence of data tampering they found is convincing. It shows that much or all of the data — and therefore the results — are false.",
+        "relevance": "A co-author accepts the claimant's analysis; see open questions on how this bears on the status."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1177/09567976261488042",
+        "title": "Retraction: Procrastination, Deadlines, and Performance: Self-Control by Precommitment (Crossref record)",
+        "publisher": "SAGE via Crossref",
+        "kind": "official",
+        "published_at": "2026-09-02",
+        "retrieved_at": "2026-12-31",
+        "quote": "Retraction: Procrastination, Deadlines, and Performance: Self-Control by Precommitment",
+        "relevance": "The notice exists, dated 2 September 2026, Psychological Science 37(9), page 665, recorded as a retraction of doi 10.1111/1467-9280.00441. The record carries no text of the notice."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+        "title": "Procrastination study by Duke’s Dan Ariely retracted after sleuths find signs of data tampering",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-09-03",
+        "retrieved_at": "2026-12-31",
+        "quote": "noting the replication study “raised questions about the underlying data in the original study,” and the Data Colada posts “called into question the veracity of the overall findings.”",
+        "relevance": "Wording of the retraction notice, as quoted."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+        "title": "Procrastination study by Duke’s Dan Ariely retracted after sleuths find signs of data tampering",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-09-03",
+        "retrieved_at": "2026-12-31",
+        "quote": "The other piece of heartbreaking news, worse in fact, is that the deeper analysis of our data show that these data cannot be trusted. This was a long time ago and I’m not sure how all of this happened.",
+        "relevance": "Ariely in a 31 August video, as quoted; the video was not watched."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+        "title": "Procrastination study by Duke’s Dan Ariely retracted after sleuths find signs of data tampering",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-09-03",
+        "retrieved_at": "2026-12-31",
+        "quote": "Our main concern was to correct the scientific record about this important result and not to make any claims of research fraud,",
+        "relevance": "Hyndman on the replication."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1111/1467-9280.00441",
+        "title": "Crossref record for doi 10.1111/1467-9280.00441",
+        "publisher": "SAGE via Crossref",
+        "kind": "official",
+        "published_at": "2002-05",
+        "retrieved_at": "2026-12-31",
+        "quote": "RETRACTED: Procrastination, Deadlines, and Performance: Self-Control by Precommitment",
+        "relevance": "Bibliographic details (volume 13, issue 3, pages 219-224, May 2002) and the retraction link to doi 10.1177/09567976261488042, dated 2 September 2026."
+      }
+    ],
+    "open_questions": [
+      "The retraction notice itself was not read: journals.sagepub.com showed a bot challenge to curl and to headless Chromium, the Internet Archive has no copy, and the Crossref and PubMed records carry no text. Whether the notice names anyone or says anything about intent is not known; the status rests on Retraction Watch's quotation of it.",
+      "Wertenbroch, a co-author, wrote that the evidence of tampering is convincing and that much or all of the data are false. Read literally this might count as an author's admission (proven), but he says he never had the data and is accepting the claimant's analysis, not reporting what he knows; it is held at likely until a person decides.",
+      "No statement by Duke University or MIT about this paper was found. Poets&Quants (2 September 2026) answered 403 and The Chronicle of Higher Education's article was not read.",
+      "Hyndman and Bisin's replication (doi 10.1177/09567976261460772) was not read (publisher bot challenge); its footnote 14 is quoted only by Data Colada.",
+      "Ariely's LinkedIn post and his 31 August video were not read or watched; the video is known only from Retraction Watch."
+    ],
+    "reviewed_at": "2026-12-31T14:01:46Z"
+  },
+  {
+    "slug": "grant-2011-amj-extraverted-leadership",
+    "title": "Extraverted leadership and employee proactivity study (Academy of Management Journal, 2011): T-shirt counts said to be altered in Study 2",
+    "scope": "paper",
+    "paper": {
+      "title": "Reversing the Extraverted Leadership Advantage: The Role of Employee Proactivity",
+      "authors": [
+        "Adam M. Grant",
+        "Francesca Gino",
+        "David A. Hofmann"
+      ],
+      "journal": "Academy of Management Journal",
+      "publisher": "Academy of Management",
+      "year": 2011,
+      "doi": "10.5465/amj.2011.61968043",
+      "url": "https://doi.org/10.5465/amj.2011.61968043"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of North Carolina",
+      "Harvard University"
+    ],
+    "field": "management and organizational behaviour",
+    "claim": "Data Colada says the T-shirt counts in the published data file for Study 2 were altered to produce the hypothesized result: 29 of 159 counts differ from an earlier research assistant's file, all but one in the direction of the hypothesis, and with the earlier counts the key interaction is not significant.",
+    "claim_quote": "We can’t imagine a plausibly benign explanation for this pattern. These data were altered to achieve the hypothesized result.",
+    "claimed_by": "Data Colada (Joe Simmons, Leif Nelson and Uri Simonsohn)",
+    "claimed_at": "2026-11-10",
+    "claim_url": "https://datacolada.org/141",
+    "method": "Comparison of two versions of the Study 2 data file: one created by a user named Francesca Gino on 20 April 2010 that reproduces the published results, and an earlier one created on 29 March 2010 and obtained from a research assistant, both supplied by Adam Grant.",
+    "ai_assisted": false,
+    "evidence_offered": "A blog post with a plot of the counts in the two files and a re-run of the key analysis (interaction F(1,51) = 7.16, p = .01 with the published file; F(1,51) = 0.21, p = .65 with the earlier file); data and code on ResearchBox (9926).",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": "The status stays at claimed because the co-authors’ notice was read only as a copy hosted by Data Colada, which made the claim; the journal’s own page could not be read and Crossref shows no update on the paper. The notice, as hosted, is a statement of concern by two of the three authors, not a finding. Harvard’s 2023 finding concerns four other papers (see gino-2023-harvard-behavioral-data) and does not cover this one. The claim is about Study 2 only; Study 1 is not questioned.",
+    "paper_status": "unknown",
+    "response": "By Data Colada’s account, the journal has published a notice titled Expression of Concern from two of the three authors, Adam Grant and David Hofmann; the copy Data Colada hosts says they have concerns about the integrity of the Study 2 data and that the data collection and analyses for Study 2 were handled by Francesca Gino. Grant wrote on Many Co-Authors in 2023 that Gino ran Study 2 and that the data were being audited. No reply from Gino about this paper was found.",
+    "response_quote": "Francesca ran Study 2, collecting the data for the experiment in the lab. We are in the process of auditing the data.",
+    "response_source": "https://manycoauthors.org/gino/117",
+    "summary": "Data Colada reported on 10 November 2026 that T-shirt counts in the published data for Study 2 of this 2011 paper differ from an earlier research assistant’s file for 29 of 159 participants, all but one in the direction of the hypothesis. It says the data were altered and that with the earlier counts the key result disappears; Adam Grant, the first author, supplied both files. By Data Colada’s account the journal has published a notice titled Expression of Concern from Grant and David Hofmann; the copy Data Colada hosts says the data collection and analyses for Study 2 were handled by Francesca Gino. The journal’s own page could not be read and Crossref shows no notice on the paper, so the status stays at claimed. Harvard Business School’s committee reported in March 2023 that Gino falsified and/or fabricated data connected with four other papers; that finding does not cover this paper. No reply from Gino about this paper was found.",
+    "timeline": [
+      {
+        "at": "2010",
+        "event": "Study 2 is run at the University of North Carolina, by Data Colada's account.",
+        "source": "https://datacolada.org/141"
+      },
+      {
+        "at": "2011-06",
+        "event": "The paper is published in Academy of Management Journal 54(3), pages 528-550.",
+        "source": "https://api.crossref.org/works/10.5465/amj.2011.61968043"
+      },
+      {
+        "at": "2023-10-31",
+        "event": "Grant writes on Many Co-Authors that Gino ran Study 2 and that the data are being audited.",
+        "source": "https://manycoauthors.org/gino/117"
+      },
+      {
+        "at": "2026-11",
+        "event": "A notice titled Expression of Concern, from Grant and Hofmann, is published by the journal, by Data Colada's account; a copy is posted by Data Colada.",
+        "source": "https://datacolada.org/141"
+      },
+      {
+        "at": "2026-11-10",
+        "event": "Data Colada publishes its post on Study 2.",
+        "source": "https://datacolada.org/141"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://datacolada.org/141",
+        "title": "[141] Data Falsificada #5: Fold Me Once…",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "We can’t imagine a plausibly benign explanation for this pattern. These data were altered to achieve the hypothesized result.",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://datacolada.org/141",
+        "title": "[141] Data Falsificada #5: Fold Me Once…",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "Our opinion is that this represents the presence of data tampering in another paper co-authored by Gino.",
+        "relevance": "The claimant frames its conclusion as opinion."
+      },
+      {
+        "url": "https://datacolada.org/141",
+        "title": "[141] Data Falsificada #5: Fold Me Once…",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "Study 1 was correlational and not analyzed by Francesca Gino, while Study 2 was experimental and analyzed by Francesca Gino",
+        "relevance": "Which study the claim concerns, and whom the claimant says analysed it."
+      },
+      {
+        "url": "https://datacolada.org/141",
+        "title": "[141] Data Falsificada #5: Fold Me Once…",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "Of those 159 participants, most (130) have exactly the same t-shirt counts in both datasets. However, for 29 participants (18.2%) the t-shirt counts are different between the two datasets.",
+        "relevance": "Evidence offered."
+      },
+      {
+        "url": "https://datacolada.org/141",
+        "title": "[141] Data Falsificada #5: Fold Me Once…",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "The research assistant told Grant and Hofmann that the Earlier data file may be imperfect, as a number of values may have been corrected between when they were entered on this spreadsheet and when they were more officially entered into Qualtrics.",
+        "relevance": "A limit on the earlier file, by Data Colada's account. Archive copy of the post: https://web.archive.org/web/20261110235547/https://datacolada.org/141"
+      },
+      {
+        "url": "https://datacolada.org/141",
+        "title": "[141] Data Falsificada #5: Fold Me Once…",
+        "publisher": "Data Colada",
+        "kind": "claim",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "That Expression of Concern is now published but paywalled",
+        "relevance": "That the journal published the notice, by Data Colada's account."
+      },
+      {
+        "url": "https://datacolada.org/wp-content/uploads/AMJ.2011.61968043_Corrigendum.pdf",
+        "title": "Corrigendum: Expression of Concern Regarding Grant, A. M., Gino, F., & Hofmann, D. A. (2011)",
+        "publisher": "Data Colada (hosts this copy of the notice by Adam Grant and David Hofmann; PDF author field: Adam Grant)",
+        "kind": "claim",
+        "published_at": "2026-11",
+        "retrieved_at": "2026-12-31",
+        "quote": "Adam Grant and David Hofmann have expressed concerns about the integrity of the data in Study 2 for their 2011 Academy of Management Journal article, “Reversing the extraverted leadership advantage: The role of employee proactivity.” The data collection and analyses for Study 2 were handled by Francesca Gino.",
+        "relevance": "The co-authors' statement of concern and whom it says handled Study 2."
+      },
+      {
+        "url": "https://datacolada.org/wp-content/uploads/AMJ.2011.61968043_Corrigendum.pdf",
+        "title": "Corrigendum: Expression of Concern Regarding Grant, A. M., Gino, F., & Hofmann, D. A. (2011)",
+        "publisher": "Data Colada (hosts this copy of the notice by Adam Grant and David Hofmann; PDF author field: Adam Grant)",
+        "kind": "claim",
+        "published_at": "2026-11",
+        "retrieved_at": "2026-12-31",
+        "quote": "the research assistant stated that the scores in this file may not be entirely reliable, as T-shirts were counted quickly between sessions.",
+        "relevance": "A limit the notice states on the earlier file."
+      },
+      {
+        "url": "https://manycoauthors.org/gino/117",
+        "title": "Paper #117 | Many Co-Authors",
+        "publisher": "Many Co-Authors",
+        "kind": "official",
+        "published_at": "2023-10-31",
+        "retrieved_at": "2026-12-31",
+        "quote": "Francesca ran Study 2, collecting the data for the experiment in the lab. We are in the process of auditing the data.",
+        "relevance": "Grant's own statement; Hofmann gave no information there. Archive copy: https://web.archive.org/web/20251107084800/https://manycoauthors.org/gino/117"
+      },
+      {
+        "url": "https://datacolada.org/wp-content/uploads/Harvard-Report-on-Gino.pdf",
+        "title": "Final Report of Investigation Committee, Case RI21-001 (court exhibit)",
+        "publisher": "Harvard Business School, filed in US District Court",
+        "kind": "filing",
+        "published_at": "2023-03-07",
+        "retrieved_at": "2026-12-28",
+        "quote": "committed research misconduct intentionally, knowingly, or recklessly, with regard to all five allegations examined",
+        "relevance": "Harvard’s finding about four other papers, quoted as on record in gino-2023-harvard-behavioral-data; it does not cover this paper."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.5465/amj.2011.61968043",
+        "title": "Crossref record for doi 10.5465/amj.2011.61968043",
+        "publisher": "Academy of Management via Crossref",
+        "kind": "official",
+        "published_at": "2011-06",
+        "retrieved_at": "2026-12-31",
+        "quote": "Reversing the Extraverted Leadership Advantage: The Role of Employee Proactivity",
+        "relevance": "Bibliographic details (volume 54, issue 3, pages 528-550, June 2011); the record shows no update such as an expression of concern."
+      }
+    ],
+    "open_questions": [
+      "The notice was read only as the copy hosted by Data Colada (a one-page PDF whose author field is Adam Grant). The journal’s copy (journals.aom.org) answered 403 with a bot challenge, Crossref showed no update record on the paper at 13:56 UTC on 31 December 2026, and web searches found no independent report of the notice. Whether an authors’ notice read only on the claimant’s site counts as first-hand is not settled by our rules, so the lower status was chosen. Read on the journal’s own page, the co-authors’ statement would support acknowledged, and an expression of concern published by the journal over the same problem would support likely.",
+      "No reply from Francesca Gino about this paper was found.",
+      "David Hofmann gave no information on Many Co-Authors; his position is known only from the notice.",
+      "No statement by the University of North Carolina, Harvard or the Academy of Management about this paper was found, and no press coverage of the post was found by search (Retraction Watch included).",
+      "The original Qualtrics file, in which participants recorded their own counts, has not been found by the co-authors, by the notice's account."
+    ],
+    "reviewed_at": "2026-12-31T14:01:46Z"
+  },
+  {
+    "slug": "yan-2019-elife-biofilm-morphogenesis",
+    "title": "eLife 2019 biofilm paper: 19 values in Figure 6A said to match random-number output; the authors corrected it as placeholder values left in by mistake",
+    "scope": "paper",
+    "paper": {
+      "title": "Mechanical instability and interfacial energy drive biofilm morphogenesis",
+      "authors": [
+        "Jing Yan",
+        "Chenyi Fei",
+        "Sheng Mao",
+        "Bonnie L Bassler (corresponding author)"
+      ],
+      "journal": "eLife",
+      "publisher": "eLife Sciences Publications",
+      "year": 2019,
+      "doi": "10.7554/eLife.43920",
+      "url": "https://doi.org/10.7554/eLife.43920"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Princeton University",
+      "Howard Hughes Medical Institute"
+    ],
+    "field": "physics of living systems (bacterial biofilms)",
+    "claim": "The first 19 acircularity values of one curve in Figure 6A, repeated in the source data of Figure 6—figure supplement 1, match the output of MATLAB's default random-number generator, while the paper presents them as measurements.",
+    "claim_quote": "MATLAB's randn reproduces the first 19 values of this curve in the source data (6.25 to 28.75 hours); the same 19 values appear in the source data of Figure 6—figure supplement 1.",
+    "claimed_by": "Blacklight Science; also listed by the Metascience Observatory",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC6453567/",
+    "method": "Automated matching of deposited source data against the output of common random-number generators started from common seeds. Both groups describe AI tools in their screening; the Metascience Observatory's page says its finding was screened by an AI model and not yet reviewed by a person.",
+    "ai_assisted": true,
+    "evidence_offered": "The 19 values, MATLAB code that reproduces them (38 of 38 cells across the two source data files, by Blacklight's count) and the published figure with the generated points marked.",
+    "status": "acknowledged",
+    "status_basis": "The authors published a correction in eLife on 29 December 2026 saying that randomly generated placeholder values from an early draft of the figure were carried over into the published panels by mistake.",
+    "status_basis_quote": "Randomly generated placeholder values were used for these early time points in an early draft of the figure, and these values were inadvertently carried over into the published figure panels.",
+    "status_basis_source": "https://elifesciences.org/articles/114117",
+    "status_changed_at": "2026-12-29",
+    "status_limits": "The correction is the authors' own account and calls the values a mistake; it does not say who put them in. No journal or institution has said on the record that it examined how the values got there, and the statement that the conclusions are unaffected is the authors'.",
+    "paper_status": "corrected",
+    "response": "The authors say the experiment was analysed with a preliminary version of their MATLAB image-analysis code that gave unreliable values at early time points, and that placeholder values used in an early draft were carried over by mistake. They reanalysed this and one other experiment with the final code and replaced the values in the figures and source data. They say the legends, main text and conclusions are unaffected.",
+    "response_quote": "These corrections do not affect the figure legends, the main text, or the conclusions of the article.",
+    "response_source": "https://elifesciences.org/articles/114117",
+    "summary": "Blacklight Science and the Metascience Observatory both listed this 2019 eLife paper on 10 December 2026. They say the first 19 values of one curve in Figure 6A match MATLAB's default random-number generator, and that the same values appear in the source data of a supplementary figure. The Metascience Observatory says it emailed the authors on 16 December. On 29 December 2026 eLife published a correction by the authors. It says randomly generated placeholder values from an early draft of the figure were carried over into the published panels by mistake, and that two experiments were reanalysed and their values replaced. The authors say the conclusions are unaffected.",
+    "timeline": [
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper; the Metascience Observatory published its own finding the same day.",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC6453567/"
+      },
+      {
+        "at": "2026-12-16",
+        "event": "The Metascience Observatory emailed the authors, by its account.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.7554--elife.43920"
+      },
+      {
+        "at": "2026-12-29",
+        "event": "eLife published the authors' correction, which replaces the values in Figure 6A, Figure 6—figure supplement 1A and the source data.",
+        "source": "https://elifesciences.org/articles/114117"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC6453567/",
+        "title": "Recipe · eLife 2019, doi:10.7554/eLife.43920",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "MATLAB's randn reproduces the first 19 values of this curve in the source data (6.25 to 28.75 hours); the same 19 values appear in the source data of Figure 6—figure supplement 1.",
+        "relevance": "The claim. The same text is in the paper's entry on Blacklight's list of 500. Saved as claims-logs/bl-recipe-PMC6453567.html."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC6453567/",
+        "title": "Recipe · eLife 2019, doi:10.7554/eLife.43920",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "38 of 38 deposited values reproduced by the recipe",
+        "relevance": "The evidence offered: code that reproduces the values in both source data files."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "Blacklight's own caveat on every entry. Its list was unchanged on 31 December (last changelog entry 18 December) and does not mention the correction."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.7554--elife.43920",
+        "title": "Potential issue(s) found in “Mechanical instability and interfacial energy drive biofilm morphogenesis”",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "Finding: Column \"WT - 0.4%\" of the Fig. 6A source data (19 α values, repeated in the figure supplement file) matches MATLAB's randn after rng(0), scaled as 1.055 + 0.01*randn",
+        "relevance": "The second group's listing of the same values. Its page says the finding had not yet been reviewed by a person. Saved as claims-logs/mo-10.7554--elife.43920.html."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.7554--elife.43920",
+        "title": "Potential issue(s) found in “Mechanical instability and interfacial energy drive biofilm morphogenesis”",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities.",
+        "relevance": "The group's caveat on the page."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.7554--elife.43920",
+        "title": "Potential issue(s) found in “Mechanical instability and interfacial energy drive biofilm morphogenesis”",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "Authors emailed 16 Dec 2026",
+        "relevance": "From the page's timeline, which also shows \"Correction published 29 Dec 2026\" and no author response."
+      },
+      {
+        "url": "https://elifesciences.org/articles/114117",
+        "title": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
+        "publisher": "eLife",
+        "kind": "official",
+        "published_at": "2026-12-29",
+        "retrieved_at": "2026-12-31",
+        "quote": "Randomly generated placeholder values were used for these early time points in an early draft of the figure, and these values were inadvertently carried over into the published figure panels.",
+        "relevance": "The authors' correction, published by the journal: the basis for the status. The article page at elifesciences.org answered with a bot challenge; the text was read from eLife's own API (https://api.elifesciences.org/articles/114117) and article XML (https://cdn.elifesciences.org/articles/114117/elife-114117-v1.xml). Saved as claims-logs/elife-114117-api.json and elife-114117-v1.xml."
+      },
+      {
+        "url": "https://elifesciences.org/articles/114117",
+        "title": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
+        "publisher": "eLife",
+        "kind": "official",
+        "published_at": "2026-12-29",
+        "retrieved_at": "2026-12-31",
+        "quote": "This experiment was analyzed using a preliminary version of our MATLAB image-analysis code, which did not robustly detect biofilm boundaries at early time points and thus yielded unreliable acircularity values.",
+        "relevance": "The authors' explanation of why placeholder values were used."
+      },
+      {
+        "url": "https://elifesciences.org/articles/114117",
+        "title": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
+        "publisher": "eLife",
+        "kind": "official",
+        "published_at": "2026-12-29",
+        "retrieved_at": "2026-12-31",
+        "quote": "We replaced the acircularity values for these two experiments in Figure 6A, Figure 6—figure supplement 1A, and the associated source data files with the values obtained from the reanalysis.",
+        "relevance": "What was changed. The correction says a second experiment, on 1.0% agar, was also analysed with the preliminary code and replaced."
+      },
+      {
+        "url": "https://elifesciences.org/articles/114117",
+        "title": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
+        "publisher": "eLife",
+        "kind": "official",
+        "published_at": "2026-12-29",
+        "retrieved_at": "2026-12-31",
+        "quote": "These corrections do not affect the figure legends, the main text, or the conclusions of the article.",
+        "relevance": "The authors' statement on the effect of the correction."
+      },
+      {
+        "url": "https://api.crossref.org/works?filter=updates:10.7554/elife.43920",
+        "title": "Crossref: notices that update 10.7554/elife.43920",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-12-29",
+        "retrieved_at": "2026-12-31",
+        "quote": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
+        "relevance": "The publisher registered the correction (10.7554/elife.114117) as type \"correction\" updating the paper on 29 December 2026; it lists the paper's eight authors as its authors. Saved as claims-logs/cr-upd-elife43920.json."
+      },
+      {
+        "url": "https://api.elifesciences.org/articles/43920",
+        "title": "Mechanical instability and interfacial energy drive biofilm morphogenesis (article metadata)",
+        "publisher": "eLife",
+        "kind": "official",
+        "published_at": "2019",
+        "retrieved_at": "2026-12-31",
+        "quote": "Princeton University",
+        "relevance": "The authors' affiliations: all eight at Princeton University; Bonnie L Bassler also at the Howard Hughes Medical Institute. Saved as claims-logs/elife-43920-api.json."
+      }
+    ],
+    "open_questions": [
+      "The correction says \"a website\" raised the problem and does not name it. Both Blacklight and the Metascience Observatory had listed the paper.",
+      "No statement from Princeton University or from eLife's editors, beyond publishing the correction, was found.",
+      "Neither group had updated its entry to mention the correction by 31 December 2026, and neither has withdrawn it.",
+      "An Internet Archive copy of the correction was requested on 31 December and refused (HTTP 429)."
+    ],
+    "reviewed_at": "2026-12-31T14:01:46Z"
+  }
+]

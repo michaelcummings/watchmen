@@ -25,7 +25,7 @@
     "response": "Springer Nature’s director of research integrity told STAT the concerns are taken seriously and that substantiated ones will lead to editorial action. A later report says PLOS, Springer Nature, Frontiers and Taylor & Francis told Nature they were starting to look into the flagged papers.",
     "response_quote": "Automated findings require careful human assessment but can help us identify papers for further scrutiny. Where concerns are substantiated, we will take appropriate editorial action.",
     "response_source": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
-    "summary": "Blacklight Science published a list of 500 papers on 10 December 2026. It says values in each match the output of a random-number generator. It says it does not know how the numbers got there and makes no claims about intent. It began adding author responses on 16 December, and corrected entries that day and the next. Two of its entries now say a first statement was wrong and that Blacklight regrets the error. A computational social scientist, Joe Bak-Coleman, has published a critique arguing that several flagged cases are harmless.",
+    "summary": "Blacklight Science published a list of 500 papers on 10 December 2026. It says values in each match the output of a random-number generator. It says it does not know how the numbers got there and makes no claims about intent. It began adding author responses on 16 December, and corrected entries that day and the next; the last change listed on the page is dated 18 December. Two of its entries now say a first statement was wrong and that Blacklight regrets the error. Springer Nature, PLOS, Frontiers and Taylor & Francis told Nature's news team they are beginning to investigate the flagged papers in their journals. A computational social scientist, Joe Bak-Coleman, has published a critique arguing that several flagged cases are harmless.",
     "timeline": [
       {
         "at": "2026-12-10",
@@ -46,6 +46,16 @@
         "at": "2026-12-20",
         "event": "Joe Bak-Coleman published a critique of several entries.",
         "source": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "Nature's news team reported that four publishers are beginning to investigate the flagged papers.",
+        "source": "https://www.nature.com/articles/d41586-026-04116-6"
+      },
+      {
+        "at": "2026-12-18",
+        "event": "Blacklight updated entries and added recipes (its last changelog entry as of 30 December).",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/"
       }
     ],
     "sources": [
@@ -108,15 +118,35 @@
         "retrieved_at": "2026-12-28",
         "quote": "The examples above highlight various types of gunk that shines in the Blacklight but would scarcely be worth the time it takes to issue a correction.",
         "relevance": "A named critic’s view of the list."
+      },
+      {
+        "url": "https://www.nature.com/articles/d41586-026-04116-6",
+        "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+        "publisher": "Nature (news)",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "The publishers Springer Nature, PLOS, Frontiers and Taylor & Francis told Nature’s news team that they are beginning to investigate the flagged papers in their titles.",
+        "relevance": "Publishers' response."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "2026-12-18: Updated entries and added recipes",
+        "relevance": "Latest changelog entry on 30 December 2026; the downloadable list still has 500 rows."
       }
     ],
     "open_questions": [
       "No formal body has ruled on the set as a whole.",
-      "The Nature news story on the publishers’ response could not be opened; nature.com is offline.",
-      "How many of the 500 papers a person has checked is not stated on the page.",
-      "The state of every listed paper was not checked for this record. Blacklight said none had a notice on Crossref when it published."
+      "How many of the 500 papers a person has checked is not stated on the page. Nature reports the founder saying “500 is too many for one person to cover in any real depth”.",
+      "The state of every listed paper was not checked for this record. Blacklight said none had a notice on Crossref when it published.",
+      "What have the publishers' investigations found? None had announced a result by 30 December 2026."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "metascience-observatory-2026-rng-screen",
@@ -144,7 +174,7 @@
     "response": "Ars Technica reported that around twenty authors had replied to Elton saying the data was included as an innocent mistake. One listed paper has been retracted.",
     "response_quote": "So far, around twenty authors have responded to Elton saying the data was included as an innocent mistake.",
     "response_source": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-    "summary": "Dan Elton of the Metascience Observatory released 380 papers on 10 December 2026, 147 of them also on Blacklight’s list. He said about 30 had been reviewed in detail by a person at that point. On 28 December the project page listed 513 papers. The group’s overview page gave a total of 563 published findings, 46 of them reviewed. It says the AI screening is estimated to be over 95% accurate and that mistakes are possible. Each finding page says nothing shown is intended as an accusation of misconduct. The overview page counts one retraction.",
+    "summary": "Dan Elton of the Metascience Observatory released 380 papers on 10 December 2026, 147 of them also on Blacklight’s list. He said about 30 had been reviewed in detail by a person at that point. On 31 December the project page still listed 513 papers. The group's overview page gave 564 published findings, 47 of them reviewed by a person, and 606 papers that had passed its AI screening; it also listed two findings removed because their chance of a false match was not low enough. The overview page estimates the AI screening to be over 97% accurate and says mistakes are possible. Each finding page says nothing shown is intended as an accusation of misconduct. The overview page counts one retraction and no expressions of concern.",
     "timeline": [
       {
         "at": "2026-12-10",
@@ -155,6 +185,16 @@
         "at": "2026-12-28",
         "event": "The project page listed 513 papers and the overview page 563 findings.",
         "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng"
+      },
+      {
+        "at": "2026-12-30",
+        "event": "Overview page seen with 564 findings, 2 removed as statistical false positives, and an accuracy estimate of over 97%.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+      },
+      {
+        "at": "2026-12-31",
+        "event": "Overview page seen with 606 papers passing AI screening (577 on 30 December), 47 findings reviewed by a person (46) and 564 published findings (unchanged). The project list still showed 513 papers. Its data marked 122 papers \"authors responded\", against 64 on 30 December, by our count; the replies are known only from the group.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
       }
     ],
     "sources": [
@@ -207,14 +247,76 @@
         "retrieved_at": "2026-12-28",
         "quote": "So far, around twenty authors have responded to Elton saying the data was included as an innocent mistake.",
         "relevance": "Second-hand count of author replies."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "title": "Scaling Forensic Metascience: findings",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "We estimate that the accuracy of our AI screening is over 97%, but mistakes are possible, so please keep that in mind.",
+        "relevance": "The group's current accuracy estimate (changed from 95%)."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "title": "Scaling Forensic Metascience: findings",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Removed Statistical false positive chance for an equivalent finding was not below 1 in 10,000 over the entire scan: 2",
+        "relevance": "Two findings withdrawn by the group itself; which papers is not stated on the overview."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "title": "Scaling Forensic Metascience: findings",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Currently, 220 of the papers with our findings overlap with the initial tranche of 500 papers reported by blacklight.science , while 344 do not.",
+        "relevance": "Current overlap with Blacklight's list."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "title": "Findings | Scaling Forensic Metascience",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Passed AI screening: 606",
+        "relevance": "The count on 31 December; it was 577 on 30 December. Saved as claims-logs/mo-find.html; the 30 December copy was compared."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "title": "Findings | Scaling Forensic Metascience",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Total published findings 564 Embargoed findings 0 Published reviewed findings 47",
+        "relevance": "Published findings unchanged; findings reviewed by a person rose from 46 to 47."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+        "title": "Screening PubMed Central articles for RNG-generated data",
+        "publisher": "The Metascience Observatory",
+        "kind": "observation",
+        "published_at": "",
+        "retrieved_at": "2026-12-31",
+        "quote": "Papers with findings (513 papers)",
+        "relevance": "Unchanged since 28 December. The per-paper data embedded in the page were compared with the 30 December copy: no paper added or removed; 58 more papers marked \"authors_responded\" and several findings reworded. Saved as claims-logs/mo-proj.html and mo-proj-31.json (extracted), with mo-proj-30.json for 30 December."
       }
     ],
     "open_questions": [
       "No formal body has ruled on the set as a whole.",
-      "The group’s two pages give different totals (513 papers and 563 findings) and do not explain the gap. The count here is the number on the list itself.",
-      "Most listed findings had not been reviewed by a person."
+      "The group's two pages give different totals (513 papers on the list, 564 published findings and 606 papers passing AI screening on the overview) and do not explain the gaps. The count here is the number on the list itself.",
+      "Most listed findings had not been reviewed by a person.",
+      "Which two findings were removed as statistical false positives? They are withdrawals of a listing by the claimant and would be disproven if either paper gets its own record.",
+      "The group marks 122 papers as \"authors responded\" but most pages do not publish the reply. A reply known only from the group changes no status."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "handmer-2026-alzheimers-image-reuse",
@@ -292,7 +394,7 @@
       "The page counts cases, groups and papers in different rounds, so no single number of papers is given here.",
       "No reply from a named author or journal was found on the page or in the coverage read. Individual cases were not searched one by one."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "strange-models-2026-cancer-image-reuse",
@@ -320,12 +422,22 @@
     "response": null,
     "response_quote": null,
     "response_source": null,
-    "summary": "Strange Models published this post on 13 December 2026, inspired by Casey Handmer’s work. It says an image shown under conflicting labels is likely to be fraudulent or erroneous in at least one of the papers. It also says a repeated image could have many explanations besides fraud, including a wrong upload, a shared control or a mistake by the reviewer. The author says they are not an expert in detecting scientific fraud and could not contact every researcher and journal.",
+    "summary": "Strange Models published this post on 13 December 2026, inspired by Casey Handmer’s work. It says an image shown under conflicting labels is likely to be fraudulent or erroneous in at least one of the papers. It also says a repeated image could have many explanations besides fraud, including a wrong upload, a shared control or a mistake by the reviewer. The author says they are not an expert in detecting scientific fraud and could not contact every researcher and journal. Strange Models also keeps an Oncology Image Index; its methods page, read on 31 December, gives 1,500 comparisons among 2,650 papers and says a visual match alone cannot establish why an image appears twice or whether anyone acted improperly. The 866 and the 2,650 come from different screens, and the page does not say whether the 2,650 counts both papers of each matched pair, so the count here stays at 866.",
     "timeline": [
       {
         "at": "2026-12-13",
         "event": "The post was published.",
         "source": "https://strangemodels.com/cancer/"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "Strange Models published the Oncology Image Index.",
+        "source": "https://strangemodels.com/"
+      },
+      {
+        "at": "2026-12-31",
+        "event": "The index's methods page was read: 1,500 comparisons among 2,650 papers, from an inventory of 942,606 articles. The index's own files list 852 comparisons as conflicting descriptions and 648 as unexplained reuse. The count on this record stays at the 866 of the first post.",
+        "source": "https://strangemodels.com/index/methods.html"
       }
     ],
     "sources": [
@@ -348,14 +460,75 @@
         "retrieved_at": "2026-12-28",
         "quote": "I was not able to contact each researcher and journal.",
         "relevance": "Limits on outreach."
+      },
+      {
+        "url": "https://strangemodels.com/index/",
+        "title": "Oncology Image Index",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "This project looks for potentially duplicated images in oncology research. A match alone cannot establish misconduct.",
+        "relevance": "The index that now holds the list, with its caveat. Its entries load by script and were not counted."
+      },
+      {
+        "url": "https://strangemodels.com/index/methods.html",
+        "title": "Methods · Oncology Image Index · Strange Models",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-31",
+        "quote": "December 2026 · 1,500 comparisons · 2,650 papers",
+        "relevance": "The current count. Saved as claims-logs/sm-methods.html; the counts by category are from atlas-ranked.csv (1,500 rows) and atlas-papers.csv (2,650 rows), saved beside it."
+      },
+      {
+        "url": "https://strangemodels.com/index/methods.html",
+        "title": "Methods · Oncology Image Index · Strange Models",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-31",
+        "quote": "A visual match alone cannot establish why an image appears twice or whether anyone acted improperly.",
+        "relevance": "The group's caveat."
+      },
+      {
+        "url": "https://strangemodels.com/index/methods.html",
+        "title": "Methods · Oncology Image Index · Strange Models",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-31",
+        "quote": "The latest inventory contains 942,606 articles with 4,684,380 figure records from open-access material in PubMed Central.",
+        "relevance": "The method statement: the size of the screen, against 99,013 papers in the 13 December post."
+      },
+      {
+        "url": "https://strangemodels.com/index/methods.html",
+        "title": "Methods · Oncology Image Index · Strange Models",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-31",
+        "quote": "An entry does not imply that the authors have been consulted.",
+        "relevance": "The group says listings were not necessarily put to the authors."
+      },
+      {
+        "url": "https://strangemodels.com/index/methods.html",
+        "title": "Methods · Oncology Image Index · Strange Models",
+        "publisher": "Strange Models",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-31",
+        "quote": "Entries may be clarified or removed when new evidence becomes available.",
+        "relevance": "The page's correction policy. It lists no corrections or removals."
       }
     ],
     "open_questions": [
       "No formal body has ruled on the set as a whole.",
-      "The date is that of the post. The 866 count may have been updated later.",
-      "No reply from an author or journal was found."
+      "The methods page does not say whether the 2,650 papers count both papers of each matched pair, including an earlier paper that may hold the original image. The two counts (866 and 2,650) come from different screens and are not directly comparable.",
+      "The methods page carries no date beyond \"December 2026\"; it was first read on 31 December, so when the 2,650 figure first appeared is not known. The index page itself was unchanged from 30 December.",
+      "No reply from an author or journal was found, and the index lists no corrections or removals."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "wang-2026-nature-protein-cages",
@@ -400,7 +573,7 @@
     "response": "Baker apologised to readers and the journal, thanked Blacklight and took full responsibility as senior author. The team remeasured the Figure 2d sizes by hand and promised a full report. The statement does not say anyone fabricated data.",
     "response_quote": "I apologize to the readers of our article and to the journal, and thank Blacklight for identifying these problems.",
     "response_source": "https://web.archive.org/web/20261223154544/https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-    "summary": "Blacklight listed this paper on 10 December 2026. Baker acknowledged data abnormalities on 12 December, in the particle sizes and in fluorescence data. An update on 14 December gave sizes remeasured from 67 micrographs. The Metascience Observatory ran its own code and published a match for 450 values. A separate investigation of the fluorescence data is under way in a collaborator’s lab. The paper had an author correction on 9 June 2026, before these claims. The institute’s own AI review of over 200 papers also named potential concerns in three other papers.",
+    "summary": "Blacklight listed this paper on 10 December 2026. Baker acknowledged data abnormalities on 12 December, in the particle sizes and in fluorescence data. An update on 14 December gave sizes remeasured from 67 micrographs. The Metascience Observatory ran its own code and published a match for 450 values. A separate investigation of the fluorescence data is under way in a collaborator’s lab. On 21 December 2026 Nature added an editor’s note saying concerns about the integrity of the data are being investigated by the editors. The paper’s author correction of 9 June 2026, before these claims, corrected the spelling of a co-author’s surname. The institute’s own AI review of over 200 papers also named potential concerns in three other papers.",
     "timeline": [
       {
         "at": "2026-06-09",
@@ -426,6 +599,11 @@
         "at": "2026-12-15",
         "event": "The Metascience Observatory published its own analysis.",
         "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41586-026-10464-0"
+      },
+      {
+        "at": "2026-12-21",
+        "event": "Nature added an editor’s note saying concerns about the integrity of the data are being investigated.",
+        "source": "https://www.nature.com/articles/s41586-026-10464-0"
       }
     ],
     "sources": [
@@ -498,15 +676,34 @@
         "retrieved_at": "2026-12-28",
         "quote": "Author Correction: De novo design of quasisymmetric two-component protein cages",
         "relevance": "Record of the June correction. nature.com is offline."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-026-10464-0",
+        "title": "De novo design of quasisymmetric two-component protein cages (article page)",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Editor’s Note: Concerns have been raised regarding the integrity of the data, and are currently being investigated by the Editors. Further editorial action may be taken as appropriate once the investigation into the concerns is complete and all parties have been given an opportunity to respond in full.",
+        "relevance": "The journal's notice, dated 21 December 2026."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-026-10763-6",
+        "title": "Author Correction: De novo design of quasisymmetric two-component protein cages",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-06-09",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "In the version of the article initially published, David Chmielewski’s surname appeared incorrectly (as Chemielewski) and has now been corrected in the HTML and PDF versions of the article.",
+        "relevance": "What the June correction changed: unrelated to the data."
       }
     ],
     "open_questions": [
       "How did the generated values enter the paper? The full report had not been found.",
-      "No notice from Nature about these claims was found; nature.com is offline.",
-      "What the June correction changed could not be read.",
+      "Nature’s editor’s note of 21 December 2026 does not say what the editors’ investigation covers or when it will end. It is headed “Editor’s Note”, not “Expression of Concern”; under the rules an expression of concern over the same problem would give likely, so the status is held at acknowledged until the journal says more. paper_status is left at corrected (the June 2026 correction of a co-author’s surname), because the rules have no value for an editor’s note.",
       "The status is not “proven”: no body has ruled, and the statement does not admit fabrication."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "lin-2026-frontnuclmed-tare-meta-analysis",
@@ -617,7 +814,7 @@
       "The notice does not say which concerns led to the retraction, or whether they included the random-number match.",
       "No public statement from the authors was found."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "bairakdar-2025-natcommun-cancer-origins",
@@ -739,7 +936,7 @@
     "open_questions": [
       "The status stays at “claimed”. The authors rebut the suggestion that these were passed off as real data, but neither group has withdrawn its listing and no journal has ruled. It is not “likely” because what the authors confirm is an illustration, not a data problem."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "li-2018-scirep-regret-risk",
@@ -849,7 +1046,7 @@
       "Blacklight’s correction does not say whether the authors contacted it. No public statement from the authors was found.",
       "The exact day of the correction is taken from Blacklight’s change log, which does not name the paper."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "kim-2026-natcommun-optical-puf",
@@ -953,7 +1150,7 @@
       "What was withdrawn is the claim about the figure. The random placeholder values were in the data file, and the authors acknowledge that.",
       "No statement by the authors in their own words was found, and no correction of the data file."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "guan-2025-commsbiol-embsam",
@@ -1004,7 +1201,7 @@
     "response": "By Blacklight’s account, the authors found the numbers had been added inadvertently, found the code responsible and are preparing a correction. They say the comparison’s conclusion does not change.",
     "response_quote": "The authors found that 639 randomly generated numbers were inadvertently added to the file. They have found the code responsible and are preparing a correction.",
     "response_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC12764838/",
-    "summary": "Blacklight listed this paper on 10 December 2026. The Metascience Observatory reproduced the match with its own code and published it on 16 December. Dan Elton says one author told him the numbers should not have been in the file. The authors say they were added inadvertently and that they are preparing a correction. Both groups say the result shown in the figure does not change. The Metascience Observatory calls it a very minor issue. “Likely” here means the generated numbers are acknowledged, not that anyone meant to deceive.",
+    "summary": "Blacklight listed this paper on 10 December 2026. The Metascience Observatory reproduced the match with its own code and published it on 16 December. Dan Elton says one author told him the numbers should not have been in the file. By Blacklight’s account, the authors say they were added inadvertently and that they are preparing a correction. Both groups say the result shown in the figure does not change. The Metascience Observatory calls it a very minor issue. The status stays at claimed because the authors’ reply is known only through the two groups; Crossref listed no notice for the paper on 31 December.",
     "timeline": [
       {
         "at": "2026-12-10",
@@ -1054,7 +1251,7 @@
       "No correction had been registered with Crossref on 28 December.",
       "The authors' acknowledgement is known only from the account of Blacklight Science and the Metascience Observatory, who made the claim. No statement in the authors' own words, journal notice or independent report was found, so the status stays at claimed."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "sendra-2025-devcell-heart-tube",
@@ -1101,7 +1298,7 @@
     "response": "By Blacklight’s account, the authors acknowledge placeholder data and have proposed a correction.",
     "response_quote": "The authors acknowledge that the paper contains placeholder generated data, and have proposed a correction.",
     "response_source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC7618247/",
-    "summary": "Blacklight listed this paper on 10 December 2026. It says nearly all the cell coordinates in one supplementary data sheet are random numbers. It says a comparison reported in the main text, of how far two kinds of cell spread, is computed from them. By 16 December it had added that the authors acknowledge placeholder data and have proposed a correction. “Likely” here means the generated data are acknowledged, not that anyone meant to deceive.",
+    "summary": "Blacklight listed this paper on 10 December 2026. It says nearly all the cell coordinates in one supplementary data sheet are random numbers. It says a comparison reported in the main text, of how far two kinds of cell spread, is computed from them. By 16 December it had added that the authors acknowledge placeholder data and have proposed a correction. The status stays at claimed because that reply is known only from Blacklight; Crossref listed no notice for the paper on 31 December.",
     "timeline": [
       {
         "at": "2026-12-10",
@@ -1151,7 +1348,7 @@
       "No correction had been registered with Crossref on 28 December.",
       "The authors' acknowledgement is known only from the account of Blacklight Science, who made the claim. No statement in the authors' own words, journal notice or independent report was found, so the status stays at claimed."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "li-2022-natcommun-mrna-lnp",
@@ -1253,7 +1450,7 @@
       "The status stays at “claimed”. Blacklight accepts that the counts are unaffected but has not withdrawn the entry or called it an error, so “disproven” would go further than the record.",
       "No statement in the authors’ own words was found."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "allodi-2021-natcommun-als-locomotor",
@@ -1298,7 +1495,7 @@
     "response": "Kiehn said the group is getting the right data and will send the journal an erratum. Kiehn thanked Blacklight for finding the mistake.",
     "response_quote": "“We are in the process of getting the right data for the figure — when this is done, we will contact the Journal and provide an erratum with the right data,” Kiehn said in an email. “We are grateful to Blacklight Science for discovering our mistake.”",
     "response_source": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
-    "summary": "Blacklight listed this paper on 10 December 2026. The New York Times reported Kiehn’s explanation on 15 December. The report does not name the scientist who used the generator. Kiehn described the event as a mistake and said an erratum would follow. “Likely” here means the generated numbers are acknowledged, not that anyone meant to deceive.",
+    "summary": "Blacklight listed this paper on 10 December 2026; the Metascience Observatory lists it too. The New York Times reported Kiehn’s explanation on 15 December. The report does not name the scientist who used the generator. Kiehn described the event as a mistake and said an erratum would follow. The Metascience Observatory's page records that the authors responded to it on 20 December, without saying what they said. “Acknowledged” here means the generated numbers are acknowledged, not that anyone meant to deceive. No erratum had been registered with Crossref on 31 December.",
     "timeline": [
       {
         "at": "2026-12-10",
@@ -1309,6 +1506,11 @@
         "at": "2026-12-15",
         "event": "The New York Times published Kiehn’s explanation.",
         "source": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html"
+      },
+      {
+        "at": "2026-12-20",
+        "event": "The authors responded to the Metascience Observatory, by its account; the reply is not published. The mark first appeared on its list after 30 December.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-021-23224-7"
       }
     ],
     "sources": [
@@ -1341,13 +1543,24 @@
         "retrieved_at": "2026-12-28",
         "quote": "Ole Kiehn, a neuroscientist at the University of Copenhagen in Denmark, said he was not aware that Blacklight had flagged his Nature Communications paper examining how brain changes in a mouse model of ALS decreased the mouse’s ability to move.",
         "relevance": "Kiehn’s reply. The nytimes.com page could not be opened."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-021-23224-7",
+        "title": "Potential issue(s) found in “Locomotor deficits in a mouse model of ALS are paralleled by loss of V1-interneuron connections onto fast motor neurons”",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-31",
+        "quote": "Authors responded 20 Dec 2026",
+        "relevance": "From the page's timeline (after \"Authors emailed 18 Dec 2026\"). The page's finding: \"All 108 joint-flexion values in the Fig. 8 Source Data sheets match numbers generated by NumPy's legacy normal generator after np.random.seed(10)\". Not yet reviewed by a person. Saved as claims-logs/mo-10.1038--s41467-021-23224-7.html."
       }
     ],
     "open_questions": [
       "The news report does not give the paper’s title. It is matched here by author, journal and subject to an ALS mouse paper on Blacklight’s list.",
-      "No erratum was found."
+      "No erratum was found; Crossref listed no notice for the paper on 31 December 2026.",
+      "What the authors told the Metascience Observatory on 20 December is not published."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "lu-2026-frontnutr-mediterranean-diet",
@@ -1455,7 +1668,7 @@
       "The status could be read as “likely”, because the deposited file calls itself synthetic. It is kept at “claimed”: the authors’ reply is known only from the person who made the claim, and the note is about the data file, not the figures.",
       "Has the journal decided anything? No notice was found on the article page or in Crossref."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   },
   {
     "slug": "tran-dinh-2026-plosdighealth-lung-transplant",
@@ -1557,6 +1770,6 @@
       "The authors’ reply is quoted by the group. It was not found published by the authors.",
       "No statement from PLOS about this paper was found."
     ],
-    "reviewed_at": "2026-12-28T15:09:39Z"
+    "reviewed_at": "2026-12-31T14:01:46Z"
   }
 ]

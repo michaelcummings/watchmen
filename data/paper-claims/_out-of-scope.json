@@ -77,5 +77,57 @@
     ],
     "reviewed_at": "2026-12-28T15:09:39Z",
     "out_of_scope_reason": "Science Audit reports inconsistencies in released data files and says a listing does not indicate fraud. It does not claim that data are fabricated or not genuine, so this is background, not a fabrication claim. It is covered as a dated event in data/incidents/context-ai-integrity-2026-12.json."
+  },
+  {
+    "slug": "islam-2024-jpemicro-audio-lessons-bangladesh",
+    "title": "Asad Islam (Monash University) and co-authors, audio lessons in Bangladesh, Journal of Political Economy Microeconomics 2024: retracted for data discrepancies and implausible patterns",
+    "judged_at": "2026-12-30",
+    "why_out_of_scope": "As read on 30 December 2026, the Institute for Replication comment behind the retraction (I4R discussion paper 241) speaks of anomalies and inconsistencies that “cast doubt on the credibility of the data”; it does not say the data are made up or altered. The retraction notice, as quoted by Retraction Watch, cites data discrepancies and implausible patterns. No claimant read says the data are not genuine. It would fit a background file on the I4R review; it comes into scope only if a claimant says on the record that the data are not genuine.",
+    "not_read": "The journal’s notice itself (doi:10.1086/745315, behind a bot check), The Australian’s report on Monash (paywall), I4R’s post on X about the Review of Economics and Statistics paper.",
+    "start_at": "https://retractionwatch.com/2026/12/29/group-says-legal-interference-blocked-retraction-monash-economist-asad-islam/"
+  },
+  {
+    "slug": "strange-models-2026-five-cancer-papers",
+    "title": "Strange Models, “Checking the numbers in five cancer papers” (27 December 2026)",
+    "judged_at": "2026-12-30",
+    "why_out_of_scope": "A check for inconsistencies whose maker disclaims any statement about cause: “The discrepancies below don’t establish who prepared a figure, what caused a difference or whether anyone acted improperly.” Commentary elsewhere that calls it fabrication is a third party’s description, not the maker’s claim. One of the five cases is kept as a lead (Nature 2023, lung cancer).",
+    "not_read": null,
+    "start_at": "https://strangemodels.com/five-cancer-papers/"
+  },
+  {
+    "slug": "sharpe-2024-ejop-lifeguard-attention",
+    "title": "Lifeguard attention study, Europe’s Journal of Psychology 2024, retracted 23 November 2026 (Retraction Watch, 30 December 2026)",
+    "judged_at": "2026-12-30",
+    "why_out_of_scope": "The concerns reported are statistical and reporting errors, not a claim that data are not genuine. Look again only if a publisher’s finding says otherwise.",
+    "not_read": "The retraction notice.",
+    "start_at": "https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/"
+  },
+  {
+    "slug": "ori-2026-andrade-grant-applications",
+    "title": "US Office of Research Integrity case summary: Andrade (2026)",
+    "judged_at": "2026-12-30",
+    "why_out_of_scope": "As read on 30 December 2026, the finding concerns two grant applications; no published paper is named, so there is no paper to make a record about.",
+    "not_read": null,
+    "start_at": "https://ori.hhs.gov/content/case-summary-andrade-daniel"
+  },
+  {
+    "slug": "ori-2026-ke-unpublished-manuscript",
+    "title": "US Office of Research Integrity case summary: Ke (2026)",
+    "judged_at": "2026-12-30",
+    "why_out_of_scope": "As read on 30 December 2026, the finding covers a manuscript that was not submitted for publication and two NIH progress reports; no published paper is named.",
+    "not_read": null,
+    "start_at": "https://ori.hhs.gov/content/case-summary-ke-chen-yeh"
+  },
+  {
+    "slug": "thermo-fisher-2026-antibody-validation-images",
+    "title": "More than 450 antibody validation images on Thermo Fisher Scientific's website flagged as edited (The Scientist, 2026)",
+    "judged_at": "2026-12-31",
+    "why_out_of_scope": "As described in a search result on 31 December 2026, the images are product validation data on a company website, not figures in published papers. Look again if published papers are shown to use them. The article itself was not read."
+  },
+  {
+    "slug": "rw-2026-12-30-year-in-review",
+    "title": "Retraction Watch, \"An Einstein Award, a hidden death revealed, 70,000: A look back at 2026\" (30 December 2026)",
+    "judged_at": "2026-12-31",
+    "why_out_of_scope": "Read in full on 31 December 2026: a roundup of the year's stories with no new claim or finding. The cases it mentions are on record already (Fernandez) or are not fabrication claims (the gene-editing trial death, fictionalised case reports)."
   }
 ]

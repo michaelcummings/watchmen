@@ -1,0 +1,1009 @@
+[
+  {
+    "slug": "tian-2025-nature-histone-h1-dna-repair",
+    "title": "Histone H1 deamidation and DNA repair paper in Nature (2025): commenters report hundreds of duplicated and offset values in the source data and images reused under different labels",
+    "scope": "paper",
+    "paper": {
+      "title": "Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+      "authors": [
+        "Yuan Tian",
+        "Tingting Feng",
+        "Jun Zhang",
+        "Qingren Meng",
+        "Wenxin Zhan",
+        "Ming Tang",
+        "Wei-Guo Zhu"
+      ],
+      "journal": "Nature",
+      "publisher": "Springer Nature",
+      "year": 2025,
+      "doi": "10.1038/s41586-025-08835-0",
+      "url": "https://www.nature.com/articles/s41586-025-08835-0"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Shenzhen University Medical School",
+      "Fudan University Shanghai Cancer Center",
+      "Tongji University",
+      "Peking University Health Science Centre"
+    ],
+    "field": "molecular biology (DNA repair, chromatin)",
+    "claim": "The published source data contain long runs of identical values across cells, experimental groups and figures that should be independent, and other runs that match after adding or subtracting a constant; several microscopy, comet-assay and immunoblot images appear twice under different labels (time points, cell lines or conditions).",
+    "claim_quote": "It is difficult to imagine a natural process that could have led to the repetitions shown here and also those reported in #1",
+    "claimed_by": "An anonymous PubPeer commenter (Rhododendron x pulchrum), then Nicholas J. L. Brown (Linnaeus University), Elisabeth M. Bik, Matthias Wjst and further anonymous PubPeer commenters",
+    "claimed_at": "2026-11",
+    "claim_url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+    "method": "Comparison of values in the paper's published source-data spreadsheets; visual comparison of figure panels",
+    "ai_assisted": false,
+    "evidence_offered": "Spreadsheet coordinates and annotated screenshots of matching and offset value runs in the source data for Figures 1f-j, 2d, 2f, 2g, 3e-g, 5d and several Extended Data and Supplementary figures; annotated image pairs (Supplementary Figures 4d, 4G, 7C, 9c, 9F; Figure 3b and Extended Data Figure 2h).",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": "On 15 December 2026 Nature added an Editor's Note alerting readers that concerns had been raised about the reliability of the data and saying the investigation is not complete; that note is not a retraction, correction or expression of concern and makes no finding. Some commenters say parts of the overlap may reflect shared controls or normalisation, and the last PubPeer comment says its comparisons do not establish how the data were generated.",
+    "paper_status": "published",
+    "response": "Corresponding author Wei-Guo Zhu replied on PubPeer that his team takes the concerns seriously, is retrieving and reviewing the original data and experimental records, and will respond in detail once that review is complete. Nature's chief biological, clinical and social sciences editor, Francesca Cesari, told Retraction Watch the journal is looking into the concerns and will take editorial action if appropriate.",
+    "response_quote": "We are currently retrieving and carefully reviewing the relevant original data and experimental records.",
+    "response_source": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+    "summary": "The paper, published online in Nature on 16 April 2025 with Wei-Guo Zhu of Shenzhen University Medical School as corresponding author, reports that deamidation of histone H1 relaxes chromatin to aid DNA repair. In November 2026 an anonymous PubPeer commenter reported 165 pairs of matching number sequences in the paper's source data, including runs offset by constant amounts, in datasets behind the central figures. Nicholas J. L. Brown then wrote on PubPeer that whole experimental groups in the Figure 3g worksheet repeat values for cells that should be independent, and that it is difficult to imagine a natural process producing the repetitions; Elisabeth Bik and Matthias Wjst reported microscopy and comet-assay images that appear to show the same cells under different time points or cell lines. Zhu replied on PubPeer that the team is reviewing its original data and will respond in detail. On 15 December 2026 Nature added an Editor's Note saying concerns had been raised about the reliability of the data and that further action will follow if appropriate once its investigation is complete.",
+    "timeline": [
+      {
+        "at": "2025-04-16",
+        "event": "Paper published online in Nature.",
+        "source": "https://www.nature.com/articles/s41586-025-08835-0"
+      },
+      {
+        "at": "2026-11",
+        "event": "Anonymous PubPeer commenter reports 165 pairs of matching numerical sequences in the source data; Nicholas J. L. Brown follows with a worksheet-wide analysis of Figure 3g; Wei-Guo Zhu replies that the team is reviewing original data.",
+        "source": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4"
+      },
+      {
+        "at": "2026-12",
+        "event": "Further PubPeer comments by Brown (immunoblots), Elisabeth Bik (immunofluorescence panels), Matthias Wjst (comet images) and anonymous commenters (more duplicated source-data columns).",
+        "source": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4"
+      },
+      {
+        "at": "2026-12-11",
+        "event": "Retraction Watch reports the concerns; Nature says it is looking into them.",
+        "source": "https://retractionwatch.com/2026/12/11/hundreds-of-duplicated-values-found-in-nature-paper-on-dna-repair/"
+      },
+      {
+        "at": "2026-12-15",
+        "event": "Nature adds an Editor's Note to the article saying concerns have been raised about the reliability of the data.",
+        "source": "https://www.nature.com/articles/s41586-025-08835-0"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+        "title": "PubPeer thread: Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-11",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "A systematic examination of the Source Data, covering 20 Excel workbooks and 71 worksheets, identified 165 pairs of matching numerical sequences containing at least four consecutive identical non-integer values, comprising 3,067 paired numerical values.",
+        "relevance": "Comment #1 (anonymous, Rhododendron x pulchrum), the first public claim. PubPeer shows relative dates only; its activity summary places #1 to #3 in November 2026. Read through a headless browser."
+      },
+      {
+        "url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+        "title": "PubPeer thread: Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-11",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "Although some numerical matches may reflect legitimately shared controls or intermediate data copies, these explanations do not readily account for the extensive within-group duplications, cross-condition repetitions and systematic numerical offsets.",
+        "relevance": "Comment #1: the claimant's own allowance for innocent overlap, and why it says that does not explain the pattern."
+      },
+      {
+        "url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+        "title": "PubPeer thread: Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-11",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "It is difficult to imagine a natural process that could have led to the repetitions shown here and also those reported in #1",
+        "relevance": "Comment #2, Nicholas J. L. Brown: the statement that the values are not what genuine measurements would produce."
+      },
+      {
+        "url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+        "title": "PubPeer thread: Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "The two timepoints appear to be showing the same cells, albeit with a horizontal shift.",
+        "relevance": "Comment #6, Elisabeth M. Bik, on Supplementary Figures 4G and 9F (0.1 h and 0.25 h after irradiation)."
+      },
+      {
+        "url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+        "title": "PubPeer thread: Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "show the same three comets in the same arrangement, with identical head shapes and tail contours",
+        "relevance": "Comment #8, Matthias Wjst: one comet-assay image labelled H1.4-KO + FLAG-H1.4-2ND (Supplementary Figure 4d) and HeLa + Vec (Supplementary Figure 9c)."
+      },
+      {
+        "url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+        "title": "PubPeer thread: Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "The comparisons are not statistically independent and do not establish how the data were generated.",
+        "relevance": "Comment #14 (anonymous, Chloromyia formosa), a screen of 121 comparisons across 10 source-data files, with its own caveat."
+      },
+      {
+        "url": "https://pubpeer.com/publications/988795FFED439005A61EBB2F9EC6D4",
+        "title": "PubPeer thread: Histone H1 deamidation facilitates chromatin relaxation for DNA repair",
+        "publisher": "PubPeer",
+        "kind": "official",
+        "published_at": "2026-11",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "Thank you for bringing these concerns to our attention. We take the integrity of our published work very seriously.",
+        "relevance": "Comment #3, marked by PubPeer as an author reply from Wei-Guo Zhu."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-025-08835-0",
+        "title": "Histone H1 deamidation facilitates chromatin relaxation for DNA repair (article page with Editor's Note)",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-12-15",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "Readers are alerted that concerns have been raised regarding the reliability of data presented in this article. Further editorial action will be taken if appropriate once the investigation into the concerns is complete and all parties have been given an opportunity to respond in full.",
+        "relevance": "The journal's Editor's Note dated 15 December 2026. The page metadata gives online publication 2025-04-16, volume 641, first page 779, and the author affiliations listed under institutions."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/11/hundreds-of-duplicated-values-found-in-nature-paper-on-dna-repair/",
+        "title": "Hundreds of duplicated values found in Nature paper on DNA repair",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-11",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "copying followed by the systematic addition or subtraction of a small amount to the copied cells is essentially impossible.",
+        "relevance": "Brown to Retraction Watch: accidental copy-paste does not explain the offset values (preceded by \"Accidental copy/pasting can happen\")."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/11/hundreds-of-duplicated-values-found-in-nature-paper-on-dna-repair/",
+        "title": "Hundreds of duplicated values found in Nature paper on DNA repair",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-11",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "We are aware of concerns with the referenced article and are looking into them,",
+        "relevance": "Francesca Cesari, Nature's Chief Biological, Clinical and Social Sciences Editor, to Retraction Watch; Zhu did not respond to Retraction Watch."
+      }
+    ],
+    "open_questions": [
+      "Nature's Editor's Note of 15 December 2026 says an investigation is under way; no outcome is public. Is an Editor's Note of this kind to be treated as an expression of concern? This record treats it as not one, so the status stays at claimed.",
+      "Zhu said a detailed response would follow the team's review of original data; none was found on PubPeer as of 30 December 2026.",
+      "No statement from Shenzhen University on whether it is investigating was found.",
+      "PubPeer shows only relative dates (\"1 month ago\"), so the day of the first comment is not known; Retraction Watch on 11 December 2026 put it at about two weeks earlier.",
+      "No Internet Archive capture of the article page with the Editor's Note was made: the Archive refused our save request (HTTP 429) on 30 December 2026."
+    ],
+    "reviewed_at": "2026-12-30T14:25:23Z"
+  },
+  {
+    "slug": "giorcelli-2019-aer-management-transfers",
+    "title": "Management and technology transfers paper in the American Economic Review (2019): retracted after the journal’s font specialist reported modern digital typesetting in images of 1950s documents the author supplied",
+    "scope": "paper",
+    "paper": {
+      "title": "The Long-Term Effects of Management and Technology Transfers",
+      "authors": [
+        "Michela Giorcelli"
+      ],
+      "journal": "American Economic Review",
+      "publisher": "American Economic Association",
+      "year": 2019,
+      "doi": "10.1257/aer.20170619",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20170619"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of California, Los Angeles"
+    ],
+    "field": "economics (economic history)",
+    "claim": "The 1950s management training program studied in the paper was much smaller than reported and not limited to five provinces, the archival records on participating firms and managers could not be found in the archives cited, and several images of 1950s documents the author supplied in reply show digital typesetting, one matching a computer font.",
+    "claim_quote": "Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letter forms match a computer font.",
+    "claimed_by": "Davide Cantoni (Ludwig Maximilian University of Munich)",
+    "claimed_at": "2026-12-01",
+    "claim_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20250473",
+    "method": "Checks of the secondary literature and of the archives cited in the paper; typographic examination of document images (a font specialist commissioned by the American Economic Association examined the images for the journal)",
+    "ai_assisted": false,
+    "evidence_offered": "A published comment drawing on the secondary literature and the cited archives, with analysis of document images the author supplied to the journal; replication package at doi:10.3886/E257842V1.",
+    "status": "likely",
+    "status_basis": "The American Economic Review retracted the paper on 1 December 2026; by Retraction Watch's account of the notice, nine images Giorcelli supplied raised concerns about their authenticity and an independent font specialist found text in them set with modern fonts, decades after the documents' stated dates.",
+    "status_basis_quote": "all or some of the text set in the modern, digital era, decades later than the dates attributed to the documents, using modern fonts,",
+    "status_basis_source": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
+    "status_changed_at": "2026-12-01",
+    "status_limits": "The retraction is a journal decision, not a finding of fabrication or falsification, and names no one as having fabricated anything. The images in question were supplied by the author during the journal's review, not printed in the paper; the data in the paper rest on the archival records they were offered to document. UCLA has not said whether it is investigating. Concerns raised since about other papers by Giorcelli (a 2020 Journal of Political Economy paper co-authored with Petra Moser, and papers in The Manchester School, Review of Economic Studies and JPE) are not covered by this record.",
+    "paper_status": "retracted",
+    "response": "Retraction Watch reports that Giorcelli disagreed with the retraction and did not answer its requests for comment. By the notice's account as reported by Retraction Watch, she suggested to the journal that one image might come from a document moved to another box or collection, and that two books had likely circulated under the same title and year; the journal found that copies under both library catalogue entries matched its own copy and not her image.",
+    "response_quote": "might come from a document that had since been moved from its proper box in the library to another box or collection,",
+    "response_source": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
+    "summary": "Michela Giorcelli's 2019 paper in the American Economic Review studied a 1950s US programme that took Italian managers on training trips to the United States and found lasting gains for the firms that took part. In a comment published in the journal's December 2026 issue, Davide Cantoni wrote that the programme was substantially smaller than reported, that the archival records on participating firms and individuals could not be located, and that several images of 1950s documents the author supplied in response show features of digital typesetting. The journal retracted the paper on 1 December 2026. Retraction Watch reports that the notice says nine images raised concerns about their authenticity and that a font specialist commissioned by the American Economic Association found text in them set with modern fonts. Giorcelli disagreed with the retraction, according to Retraction Watch; UCLA said it has procedures for allegations of research misconduct and would not comment on individual matters.",
+    "timeline": [
+      {
+        "at": "2019-01",
+        "event": "Paper published in American Economic Review 109(1), pp. 121-52.",
+        "source": "https://www.aeaweb.org/articles?id=10.1257/aer.20170619"
+      },
+      {
+        "at": "2025",
+        "event": "AER begins investigating after Davide Cantoni alerts the editors, according to editor Erzo F.P. Luttmer (\"early 2025\").",
+        "source": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
+      },
+      {
+        "at": "2026-12-01",
+        "event": "AER publishes Cantoni's comment and retracts the paper.",
+        "source": "https://www.aeaweb.org/articles?id=10.1257/aer.2026notice"
+      },
+      {
+        "at": "2026-12-04",
+        "event": "Retraction Watch reports the retraction and the font specialist's findings as given in the notice.",
+        "source": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
+      },
+      {
+        "at": "2026-12-09",
+        "event": "Retraction Watch reports that co-author Petra Moser found problems in the data of a separate 2020 JPE paper and has asked for its retraction; UCLA declines to say whether it is investigating.",
+        "source": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20250473",
+        "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+        "publisher": "American Economic Association",
+        "kind": "claim",
+        "published_at": "2026-12-01",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located.",
+        "relevance": "Cantoni's abstract, on the AEA's article page (AER 116(12): 4769-78). The full-text PDF was behind a bot check and was not read."
+      },
+      {
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20250473",
+        "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+        "publisher": "American Economic Association",
+        "kind": "claim",
+        "published_at": "2026-12-01",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letter forms match a computer font.",
+        "relevance": "The claim that the documents offered in support of the data are not of the stated period."
+      },
+      {
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20170619",
+        "title": "RETRACTED: The Long-Term Effects of Management and Technology Transfers",
+        "publisher": "American Economic Association",
+        "kind": "official",
+        "published_at": "2019-01",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "RETRACTED: The Long-Term Effects of Management and Technology Transfers",
+        "relevance": "The paper's page now carries the retraction label and links to the retraction notice (doi:10.1257/aer.2026notice, AER 116(12): 4779-80) and to Cantoni's comment."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1257/aer.20170619",
+        "title": "Crossref record for doi:10.1257/aer.20170619",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-12-01",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "\"type\":\"retraction\",\"label\":\"Retraction\"",
+        "relevance": "Crossref lists the paper as updated by the retraction notice doi:10.1257/aer.2026notice, dated 2026-12-01."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
+        "title": "Journal's investigation into paper finds modern text in images \"produced\" in mid-20th century",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-04",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "all or some of the text set in the modern, digital era, decades later than the dates attributed to the documents, using modern fonts,",
+        "relevance": "Retraction Watch quoting the retraction notice on the font specialist's finding. The notice PDF itself was behind a bot check and was not read; the same article says nine images \"raised concerns about their authenticity\" per the notice."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
+        "title": "Journal's investigation into paper finds modern text in images \"produced\" in mid-20th century",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-04",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "We wanted the documents in question to be evaluated by an independent expert, rather than rely solely on our own assessment,",
+        "relevance": "AER editor Erzo F.P. Luttmer on why the journal commissioned the font specialist; he declined to share the specialist's report."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
+        "title": "Journal's investigation into paper finds modern text in images \"produced\" in mid-20th century",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-04",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "Giorcelli, who disagreed with the retraction, did not return a message seeking comment.",
+        "relevance": "The author's position as reported; her explanations to the journal are quoted from the notice in the same article (\"might come from a document that had since been moved from its proper box in the library to another box or collection\"; \"two different books had likely circulated under the same title and year.\")."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/",
+        "title": "More papers by UCLA economist under question after AER retraction",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-09",
+        "retrieved_at": "2026-12-30T13:45:00Z",
+        "quote": "UCLA takes allegations of research misconduct seriously and has established procedures for evaluating and addressing such concerns under UCLA Policy 993",
+        "relevance": "UCLA spokesperson; UCLA would not say whether it is investigating. The same article reports Petra Moser found \"problems with the original data\" in a separate 2020 JPE paper and has asked JPE to retract it."
+      },
+      {
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.2026notice",
+        "title": "Retraction of \"The Long-Term Effects of Management and Technology Transfers\"",
+        "publisher": "American Economic Association",
+        "kind": "official",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-30T14:21:46Z",
+        "quote": "Retraction of \"The Long-Term Effects of Management and Technology Transfers\" American Economic Review vol. 116, no. 12, December 2026 (pp. 4779–80)",
+        "relevance": "The journal’s retraction notice, read first-hand as far as its own page goes: the page gives the title and pages. The notice’s text is a PDF that a bot check kept us from reading."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/",
+        "title": "More papers by UCLA economist under question after AER retraction",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-09",
+        "retrieved_at": "2026-12-30T14:12:00Z",
+        "quote": "Moser has since contacted the journal to request a retraction, she wrote on X.",
+        "relevance": "A co-author’s request about a separate 2020 paper in the Journal of Political Economy. Not covered by this record."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/",
+        "title": "More papers by UCLA economist under question after AER retraction",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-09",
+        "retrieved_at": "2026-12-30T14:12:00Z",
+        "quote": "Commenters on PubPeer and X have now raised concerns about at least five other papers by Giorcelli.",
+        "relevance": "Other papers questioned since the retraction. Not covered by this record."
+      }
+    ],
+    "open_questions": [
+      "The text of the retraction notice (a PDF, doi:10.1257/aer.2026notice) and the full text of Cantoni’s comment were behind a bot check and were not read. We read the notice’s own page, which gives only its title and pages, and Crossref lists it as a retraction of the paper; the notice’s wording here comes from Retraction Watch’s quotations. Does the notice itself use the words fabricated or falsified? If it does, the status would need re-examining. A person should read the PDF.",
+      "Giorcelli's own public statement, if any, was not found. Retraction Watch says she did not respond to requests for comment.",
+      "UCLA has not said whether it is investigating under its research-misconduct policy.",
+      "The font specialist's report and identity have not been published, according to Luttmer.",
+      "Whether the archival records cited in the paper exist elsewhere has not been established on the record."
+    ],
+    "reviewed_at": "2026-12-30T14:25:23Z"
+  },
+  {
+    "slug": "prasad-2017-oncotarget-wnt5a-lactate-blots",
+    "title": "WNT5A and lactate in breast cancer cells (Oncotarget, 2017): PubPeer comments say western blot bands appear under different treatment labels",
+    "scope": "paper",
+    "paper": {
+      "title": "Reduced production and uptake of lactate are essential for the ability of WNT5A signaling to inhibit breast cancer cell migration and invasion",
+      "authors": [
+        "Chandra Prakash Prasad",
+        "Katja Södergren",
+        "Tommy Andersson"
+      ],
+      "journal": "Oncotarget",
+      "publisher": "Impact Journals, LLC",
+      "year": 2017,
+      "doi": "10.18632/oncotarget.17277",
+      "url": "https://doi.org/10.18632/oncotarget.17277"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Lund University"
+    ],
+    "field": "cancer biology",
+    "claim": "That western blot images in the paper are much more similar than expected for bands said to come from different treatments: the WNT5A bands of Figure 3A resemble two lanes of Figure 7B that carry other treatment labels, and the actin loading-control bands of Figures 3B and 5A resemble each other after resizing although the WNT5A bands above them differ.",
+    "claim_quote": "Much more similar than expected for different treatments.",
+    "claimed_by": "An anonymous PubPeer commenter (shown as Lonicera lanceolata)",
+    "claimed_at": "2026-11-24",
+    "claim_url": "https://pubpeer.com/publications/4F29FBFEDD5E79A510623CC15F8EDF",
+    "method": "Image comparison of western blot panels, posted as annotated figure crops; the commenter did not say how the similarity was found",
+    "ai_assisted": false,
+    "evidence_offered": "Two annotated images. The first sets the WNT5A bands of Figure 3A (lanes labelled MDA-MB-468-EV and MDA-MB-468-5A) beside two outlined lanes of the WNT5A row in Figure 7B, labelled as cells treated with lactate (MD468 EV + 10mM, 48 h) and with vehicle (MD468 5A+ Veh, 48 h). The second sets the actin rows of Figures 3B and 5A side by side, marked \"very similar\" and \"Horizontal and vertical resizing\", with the WNT5A rows above them marked \"different\".",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": "Sweden's research misconduct board (Npof) has been told of the concerns and its case officer expects a new case, but no case or decision on this paper has been published. Npof's separate finding against the first author concerns a different paper (Journal of Experimental & Clinical Cancer Research, 2016) and says nothing about this one.",
+    "paper_status": "published",
+    "response": "Andersson told Retraction Watch he had asked a colleague to examine the paper with the image-checking software ImageTwin and had contacted Prasad; Prasad told Retraction Watch he is reviewing the concerns. Lund University told Retraction Watch that no further action would be taken on the other papers flagged on PubPeer, since Prasad has left the university. No reply from the authors or the journal has been posted on PubPeer.",
+    "response_quote": "Andersson said he asked a colleague to help examine the Oncotarget paper with ImageTwin and has contacted Prasad, who told us he is reviewing the concerns.",
+    "response_source": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+    "summary": "A 2017 Oncotarget paper from Tommy Andersson's group at Lund University reported that the protein WNT5A lowers lactate production and uptake in breast cancer cells. On 24 November 2026 an anonymous PubPeer commenter posted two annotated images saying blot bands shown for different treatments are much more similar than expected: WNT5A bands in Figure 3A against two lanes of Figure 7B, and actin bands in Figures 3B and 5A. Retraction Watch reported on 21 December that Sweden's research misconduct board (Npof) had been notified and that its case officer said this will most likely become a new case. Andersson told Retraction Watch a colleague is examining the paper with ImageTwin, and Prasad said he is reviewing the concerns. On 30 December 2026 Crossref and Europe PMC listed no correction or other notice on the paper, and Npof's list of decisions had no entry for it.",
+    "timeline": [
+      {
+        "at": "2017-04-20",
+        "event": "The paper was published.",
+        "source": "https://api.crossref.org/works/10.18632/oncotarget.17277"
+      },
+      {
+        "at": "2026-11-24",
+        "event": "An anonymous commenter posted two comments with annotated figure crops on PubPeer.",
+        "source": "https://pubpeer.com/publications/4F29FBFEDD5E79A510623CC15F8EDF"
+      },
+      {
+        "at": "2026-12-21",
+        "event": "Retraction Watch reported that Npof had been notified of the concerns and that they will most likely become a new case, and gave the authors' replies.",
+        "source": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/"
+      },
+      {
+        "at": "2026-12-30",
+        "event": "Our check: no correction, expression of concern or retraction registered with Crossref or listed by Europe PMC; Npof's newest listed decision is dated 2026-10-22 and none concerns this paper; the journal's article page answered with a bot challenge and was not seen.",
+        "source": "https://npof.se/beslut/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pubpeer.com/publications/4F29FBFEDD5E79A510623CC15F8EDF",
+        "title": "Reduced production and uptake of lactate are essential for the ability of WNT5A signaling to inhibit breast cancer cell migration and invasion - PubPeer",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-11-24",
+        "retrieved_at": "2026-12-30T13:40:55Z",
+        "quote": "Much more similar than expected for different treatments.",
+        "relevance": "The claim in the commenter's own words (comment #1, with an image comparing Figure 3A and Figure 7B)."
+      },
+      {
+        "url": "https://pubpeer.com/publications/4F29FBFEDD5E79A510623CC15F8EDF",
+        "title": "Reduced production and uptake of lactate are essential for the ability of WNT5A signaling to inhibit breast cancer cell migration and invasion - PubPeer",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-11-24",
+        "retrieved_at": "2026-12-30T13:40:55Z",
+        "quote": "Much more similar than expected.",
+        "relevance": "Comment #2, with an image comparing the actin bands of Figures 3B and 5A. The page shows 2 comments by 1 anonymous commenter and no author response."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-30T13:41:30Z",
+        "quote": "In late November, commenters on PubPeer flagged image similarities in an Oncotarget paper, also coauthored by Prasad and Andersson.",
+        "relevance": "Independent report of the PubPeer comments."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-30T13:41:30Z",
+        "quote": "Sofia Bergström, a case officer at Npof, said the board was notified about the concerns, which will most likely result in a new case.",
+        "relevance": "Npof has been told of the concerns; no case yet."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-30T13:41:30Z",
+        "quote": "Andersson said he asked a colleague to help examine the Oncotarget paper with ImageTwin and has contacted Prasad, who told us he is reviewing the concerns.",
+        "relevance": "The authors' replies, as given to an independent outlet."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+        "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-30T13:41:30Z",
+        "quote": "she said, but added no further action would be taken on the other papers flagged on PubPeer, since Prasad has left the university.",
+        "relevance": "Lund University's position on the group's other flagged papers (the report does not name them one by one)."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.18632/oncotarget.17277",
+        "title": "Crossref metadata for 10.18632/oncotarget.17277",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2017-04-20",
+        "retrieved_at": "2026-12-30T13:41:40Z",
+        "quote": "Reduced production and uptake of lactate are essential for the ability of WNT5A signaling to inhibit breast cancer cell migration and invasion",
+        "relevance": "Title, authors (Chandra Prakash Prasad, Katja Södergren, Tommy Andersson), date and publisher. No updated-by entry, and a search for notices that update this DOI returned none."
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.18632/oncotarget.17277&format=json&resultType=core",
+        "title": "Europe PMC record for PMC5641063",
+        "publisher": "Europe PMC",
+        "kind": "official",
+        "published_at": "2017-04-20",
+        "retrieved_at": "2026-12-30T13:42:30Z",
+        "quote": "Cell and Experimental Pathology, Department of Translational Medicine, Lund University, Clinical Research Centre, Skåne University Hospital, SE-20502 Malmö, Sweden.",
+        "relevance": "The authors' affiliation as listed on the paper. The record lists no correction or comment."
+      },
+      {
+        "url": "https://npof.se/beslut/",
+        "title": "Beslutsarkiv - Nämnden för prövning av oredlighet i forskning",
+        "publisher": "Nämnden för prövning av oredlighet i forskning (Npof)",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2026-12-30T13:42:20Z",
+        "quote": "Beslut i ärende 3.2-26/0072 Två forskare friades från misstanke om oredlighet i forskning.",
+        "relevance": "The newest entry in the board's list of decisions (decided 2026-10-22). No decision concerning this paper is listed."
+      }
+    ],
+    "open_questions": [
+      "The journal's article page (oncotarget.com) answered our check with a Cloudflare bot challenge, so any notice posted only there was not seen. Crossref and Europe PMC show none.",
+      "Npof has not opened a case that we can see; its decisions list names no researchers, so a future decision may be hard to match to this paper. A person should check again.",
+      "Retraction Watch says \"commenters\" flagged the paper; the PubPeer page shows two comments by one anonymous commenter.",
+      "The result of the ImageTwin check Andersson asked for, and of Prasad's review, has not been made public.",
+      "No author, journal or institution reply has been posted on PubPeer. The journal (Oncotarget, Impact Journals) has said nothing we can find.",
+      "The commenter did not say how the similarities were found, so whether software or AI was used is not known.",
+      "The record of the same group's 2016 JECCR paper (prasad-2016-jeccr-wnt5a-blot) is separate; Npof's finding there does not cover this paper."
+    ],
+    "reviewed_at": "2026-12-30T14:25:23Z"
+  },
+  {
+    "slug": "nhc-china-2026-paper-mill-fabrication-findings",
+    "title": "27 papers named in China's National Health Commission paper-mill notices (2026): institutions found the research process fabricated or data falsified",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 27,
+    "papers_list_url": "https://www.orichina.cn/channels/6.html",
+    "institutions": [
+      "Jiangxi Provincial People’s Hospital",
+      "Yichang First People’s Hospital",
+      "Shaoguan First People’s Hospital"
+    ],
+    "field": "clinical and biomedical research",
+    "claim": "That in these papers the research process was fabricated, research records or experimental data were falsified, or research results or experimental data were forged, in connection with paper mills. The findings followed leads about paper mills that unnamed government departments passed to the health authorities.",
+    "claim_quote": "对有关部门转来的涉“论文工厂”问题线索进行了集中查处",
+    "claimed_by": "Not public: leads about paper mills passed on by unnamed government departments (有关部门), according to the notices. The findings were made by the authors' own institutions and published by China's National Health Commission.",
+    "claimed_at": null,
+    "claim_url": "https://www.orichina.cn/contents/6/3763.html",
+    "method": "Investigations by the authors' institutions under China's 2022 rules for investigating and handling research misconduct (国科发监〔2022〕221号). The notices do not describe the evidence.",
+    "ai_assisted": false,
+    "evidence_offered": "None published. Each notice names the paper, its authors, the misconduct found and the penalty for each author, but gives no figures, data or investigation report.",
+    "status": "proven",
+    "status_basis": "In notices published from 9 April to 5 November 2026, the National Health Commission reported findings by the authors' institutions that each of these papers involved fabricating the research process (编造研究过程), falsifying research records or experimental data (篡改), or forging research results or experimental data (伪造). The quoted sentence, from the first notice, reads: \"On investigation, the paper involved fabricating the research process, forging research results, falsifying experimental data, authorship without substantive academic contribution and other dishonest conduct.\"",
+    "status_basis_quote": "经调查，该论文存在编造研究过程、伪造研究成果、篡改实验数据、无实质学术贡献署名等失信行为",
+    "status_basis_source": "https://www.orichina.cn/contents/6/3619.html",
+    "status_changed_at": "2026-04-09",
+    "status_limits": "The count covers 27 published papers out of the 95 items in the six 2026 notices; one further unpublished manuscript (batch 5, item 4) has the same kind of finding and is not counted. The other 67 items were sanctioned only for buying data or papers, ghost-writing or third-party submission, improper authorship, faked peer reviewers or a false contact email; buying data is not by itself a finding that the data are not genuine. The notices say what was found about each paper, not which author did it: they set a penalty for each author, and for 18 of the 27 papers they find at least one listed author free of misconduct (认定不存在科研失信行为). For 15 papers the only fabrication-type finding is 编造研究过程、篡改研究记录 (fabricating the research process, falsifying research records), and for one (batch 4, item 26) it is only 篡改研究记录, without saying which data or figures were affected.",
+    "paper_status": "mixed",
+    "response": "Springer Nature, Wiley and Elsevier told Retraction Watch they are reviewing the papers named in the notices. The National Health Commission did not answer Retraction Watch, and none of the three researchers banned for life replied to it. No statement from the authors of these 27 papers has been found.",
+    "response_quote": "“When we become aware of relevant information, including reports such as those issued by the National Health Commission, we review the details available and investigate as appropriate,” said Michael Stacey, head of journals communications at Springer Nature, which published 14 of the articles.",
+    "response_source": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+    "summary": "Between April and November 2026 China's National Health Commission published six notices on 95 papers or manuscripts linked to paper mills, giving the findings and penalties set by the authors' own hospitals. For 27 published papers the findings include fabricating the research process, falsifying research records or experimental data, or forging results or data; the rest were sanctioned for buying data or papers, ghost-writing, submission by a third party or improper authorship. Fifteen of the 27 come from groups at Jiangxi Provincial People's Hospital, named in the third and fourth notices. Penalties ranged from formal admonishment to bans on government-funded research; the entries for 13 of the 27 papers include a lifetime ban (终身禁止承担) for at least one author. Crossref holds retraction notices for at least six of the 27, each registered before the commission’s notice that names the paper; Springer Nature, Wiley and Elsevier told Retraction Watch they are reviewing the named papers.",
+    "timeline": [
+      {
+        "at": "2026-04-09",
+        "event": "First notice (10 items); three papers found to involve fabricating the research process, forging results or falsifying data.",
+        "source": "https://www.orichina.cn/contents/6/3619.html"
+      },
+      {
+        "at": "2026-05-15",
+        "event": "Second notice (12 items); none has a fabrication or falsification finding about data.",
+        "source": "https://www.orichina.cn/contents/6/3663.html"
+      },
+      {
+        "at": "2026-06-12",
+        "event": "Third notice (12 items); seven papers found to involve fabricating the research process and falsifying research records.",
+        "source": "https://www.orichina.cn/contents/6/3680.html"
+      },
+      {
+        "at": "2026-07-10",
+        "event": "Fourth notice (28 items); ten papers with findings of fabricating the research process, falsifying research records or forging experimental data.",
+        "source": "https://www.orichina.cn/contents/6/3682.html"
+      },
+      {
+        "at": "2026-07-30",
+        "event": "Fifth notice (21 items); four published papers and one unpublished manuscript found to involve fabricating the research process.",
+        "source": "https://www.orichina.cn/contents/6/3690.html"
+      },
+      {
+        "at": "2026-11-05",
+        "event": "Sixth notice (12 items); two papers found to involve fabricating and falsifying experimental data and one fabricating the research process.",
+        "source": "https://www.orichina.cn/contents/6/3763.html"
+      },
+      {
+        "at": "2026-12-28",
+        "event": "Retraction Watch reported on the notices and the publishers' responses.",
+        "source": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.orichina.cn/contents/6/3619.html",
+        "title": "国家卫生健康委关于涉“论文工厂”严重学术造假行为调查处理结果的通报（第一批）",
+        "publisher": "National Health Commission of China, reposted by the research-integrity site of the Ministry of Science and Technology's funds supervision centre",
+        "kind": "official",
+        "published_at": "2026-04-09",
+        "retrieved_at": "2026-12-30T13:47:00Z",
+        "quote": "经调查，该论文存在编造研究过程、伪造研究成果、篡改实验数据、无实质学术贡献署名等失信行为",
+        "relevance": "First notice: finding for a 2020 Archives of Oral Biology paper (item 4). Items 5 and 7 have similar findings (编造研究过程、买卖或篡改实验研究数据; 编造研究过程、伪造研究成果)."
+      },
+      {
+        "url": "https://www.orichina.cn/contents/6/3663.html",
+        "title": "国家卫生健康委关于涉“论文工厂”严重学术造假行为调查处理结果的通报（第二批）",
+        "publisher": "National Health Commission of China, reposted by the research-integrity site of the Ministry of Science and Technology's funds supervision centre",
+        "kind": "official",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-12-30T13:47:30Z",
+        "quote": "该论文存在买卖、代写、代投论文，虚构同行评议专家及评议意见，无实质学术贡献署名等失信行为",
+        "relevance": "Second notice. The strongest finding in it concerns faked peer reviewers, not data, so none of its 12 items is counted."
+      },
+      {
+        "url": "https://www.orichina.cn/contents/6/3680.html",
+        "title": "国家卫生健康委关于涉“论文工厂”严重学术造假行为调查处理结果的通报（第三批）",
+        "publisher": "National Health Commission of China, reposted by the research-integrity site of the Ministry of Science and Technology's funds supervision centre",
+        "kind": "official",
+        "published_at": "2026-06-12",
+        "retrieved_at": "2026-12-30T13:48:00Z",
+        "quote": "经调查，该论文存在编造研究过程、篡改研究记录等失信行为",
+        "relevance": "Third notice: items 1 to 7 have this finding (fabricating the research process, falsifying research records)."
+      },
+      {
+        "url": "https://www.orichina.cn/contents/6/3682.html",
+        "title": "国家卫生健康委关于涉“论文工厂”严重学术造假行为调查处理结果的通报（第四批）",
+        "publisher": "National Health Commission of China, reposted by the research-integrity site of the Ministry of Science and Technology's funds supervision centre",
+        "kind": "official",
+        "published_at": "2026-07-10",
+        "retrieved_at": "2026-12-30T13:49:00Z",
+        "quote": "经调查，该论文存在无实质学术贡献署名、伪造实验研究数据、代投论文失信行为",
+        "relevance": "Fourth notice, item 18 (forging experimental research data). Items 3 to 10 find fabricating the research process and falsifying research records; item 26 finds falsifying research records only."
+      },
+      {
+        "url": "https://www.orichina.cn/contents/6/3690.html",
+        "title": "国家卫生健康委关于涉“论文工厂”严重学术造假行为调查处理结果的通报（第五批）",
+        "publisher": "National Health Commission of China, reposted by the research-integrity site of the Ministry of Science and Technology's funds supervision centre",
+        "kind": "official",
+        "published_at": "2026-07-30",
+        "retrieved_at": "2026-12-30T13:50:00Z",
+        "quote": "经调查，该论文存在编造研究过程涉“论文工厂”等科研失信行为",
+        "relevance": "Fifth notice, items 11 to 13 (fabricating the research process in connection with a paper mill); items 3 and 4 add ghost-writing and submission. Item 4 was not published."
+      },
+      {
+        "url": "https://www.orichina.cn/contents/6/3763.html",
+        "title": "国家卫生健康委关于涉“论文工厂”严重学术造假行为调查处理结果的通报（第六批）",
+        "publisher": "National Health Commission of China, reposted by the research-integrity site of the Ministry of Science and Technology's funds supervision centre",
+        "kind": "official",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-12-30T13:51:00Z",
+        "quote": "经调查，该论文存在委托“论文工厂”代投论文，伪造、篡改实验研究数据等科研失信行为",
+        "relevance": "Sixth notice, items 1 and 2 (fabricating and falsifying experimental research data). Item 11 finds fabricating the research process."
+      },
+      {
+        "url": "https://www.orichina.cn/contents/6/3763.html",
+        "title": "国家卫生健康委关于涉“论文工厂”严重学术造假行为调查处理结果的通报（第六批）",
+        "publisher": "National Health Commission of China, reposted by the research-integrity site of the Ministry of Science and Technology's funds supervision centre",
+        "kind": "official",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-12-30T13:51:00Z",
+        "quote": "对有关部门转来的涉“论文工厂”问题线索进行了集中查处",
+        "relevance": "Where the cases came from: leads about paper mills passed on by other departments. The same sentence opens every notice."
+      },
+      {
+        "url": "https://www.news.cn/legal/20261105/bc14c39f352f4fc7a2501bae29718b9f/c.html",
+        "title": "涉“论文工厂” 国家卫健委通报第六批调查处理结果",
+        "publisher": "Xinhua (新华网), citing the National Health Commission's website",
+        "kind": "news",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-12-30T13:45:30Z",
+        "quote": "经调查，该论文存在委托“论文工厂”代投论文，伪造、篡改实验研究数据等科研失信行为",
+        "relevance": "An independent copy of the sixth notice, matching the text on orichina.cn."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+        "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-30T13:43:00Z",
+        "quote": "a paper the notice cites for “fabricating the research process involving a ‘paper mill,’ among other research misconduct.”",
+        "relevance": "Retraction Watch’s English rendering of one finding (fifth notice). Independent reading of the fifth notice's item 13, matching ours."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+        "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-30T13:43:00Z",
+        "quote": "The researchers’ own institutions, nearly 80 hospitals across the country, imposed the penalties.",
+        "relevance": "Who made the findings."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+        "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-30T13:43:00Z",
+        "quote": "“When we become aware of relevant information, including reports such as those issued by the National Health Commission, we review the details available and investigate as appropriate,” said Michael Stacey, head of journals communications at Springer Nature, which published 14 of the articles.",
+        "relevance": "A publisher's response to the notices."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+        "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-30T13:43:00Z",
+        "quote": "The NHC did not respond to an emailed request for comment.",
+        "relevance": "No comment from the commission."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1155/2024/9878679",
+        "title": "Retracted: Effects of Aspirin on Myocardial Ischemia-Reperfusion Injury in Rats through STAT3 Signaling Pathway",
+        "publisher": "Crossref (Hindawi / Wiley)",
+        "kind": "official",
+        "published_at": "2024-01-09",
+        "retrieved_at": "2026-12-30T14:02:00Z",
+        "quote": "Retracted: Effects of Aspirin on Myocardial Ischemia-Reperfusion Injury in Rats through STAT3 Signaling Pathway",
+        "relevance": "Retraction notice (2024) for the sixth notice's item 1. Crossref also lists retraction notices for the sixth notice's item 2 (10.1155/2024/9836408), the fourth notice's items 5 (10.2131/jts.50.r2) and 18 (10.1155/omcl/9872327), and the first notice's items 4 and 5 (Archives of Oral Biology, retracted 2020)."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1155/2024/9836408",
+        "title": "Retracted: Protective Mechanism of Trimetazidine in Myocardial Cells in Myocardial Infarction Rats through ERK Signaling Pathway",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2024-01-09",
+        "retrieved_at": "2026-12-30T14:21:20Z",
+        "quote": "Retracted: Protective Mechanism of Trimetazidine in Myocardial Cells in Myocardial Infarction Rats through ERK Signaling Pathway",
+        "relevance": "Retraction notice for the paper in the sixth notice, item 2 (BioMed Research International); registered with Crossref on 10 January 2024."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.2131/jts.50.r2",
+        "title": "Retraction: MZF1 alleviates oxidative stress and apoptosis induced by rotenone in SH-SY5Y cells by promoting RBM3 transcription",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2025",
+        "retrieved_at": "2026-12-30T14:21:20Z",
+        "quote": "Retraction: MZF1 alleviates oxidative stress and apoptosis induced by rotenone in SH-SY5Y cells by promoting RBM3 transcription",
+        "relevance": "Retraction notice for the paper in the fourth notice, item 5 (The Journal of Toxicological Sciences); registered with Crossref on 10 July 2025."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1155/omcl/9872327",
+        "title": "RETRACTION: A Novel Prognostic Pyroptosis‐Related Gene Signature Correlates to Oxidative Stress and Immune‐Related Features in Gliomas",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2025",
+        "retrieved_at": "2026-12-30T14:21:20Z",
+        "quote": "RETRACTION: A Novel Prognostic Pyroptosis‐Related Gene Signature Correlates to Oxidative Stress and Immune‐Related Features in Gliomas",
+        "relevance": "Retraction notice for the paper in the fourth notice, item 18 (Oxidative Medicine and Cellular Longevity); registered with Crossref on 7 October 2025."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1016/j.archoralbio.2026.106553",
+        "title": "Retraction notice to “Long noncoding RNA TUG1 promotes osteogenic differentiation of human periodontal ligament stem cell through sponging microRNA-222-3p to negatively regulate Smad2/7” [Archives of Oral Biology 117 (2020) 104814]",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-06",
+        "retrieved_at": "2026-12-30T14:21:20Z",
+        "quote": "Retraction notice to “Long noncoding RNA TUG1 promotes osteogenic differentiation of human periodontal ligament stem cell through sponging microRNA-222-3p to negatively regulate Smad2/7” [Archives of Oral Biology 117 (2020) 104814]",
+        "relevance": "Retraction notice for the paper in the first notice, item 4 (Archives of Oral Biology); in the June 2026 issue, registered with Crossref on 16 March 2026."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1016/j.archoralbio.2025.106464",
+        "title": "Retraction notice to “Berberine reduces inflammation of human dental pulp fibroblast via miR-21/KBTBD7 axis” [Archives of Oral Biology 110 (2020) 104630]",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-02",
+        "retrieved_at": "2026-12-30T14:21:20Z",
+        "quote": "Retraction notice to “Berberine reduces inflammation of human dental pulp fibroblast via miR-21/KBTBD7 axis” [Archives of Oral Biology 110 (2020) 104630]",
+        "relevance": "Retraction notice for the paper in the first notice, item 5 (Archives of Oral Biology); in the February 2026 issue, registered with Crossref on 3 December 2025."
+      }
+    ],
+    "open_questions": [
+      "The count of 27 is ours, made by reading the finding sentence of each of the 95 items; the notices give no such total and no person has checked it. A reader of Chinese should.",
+      "The National Health Commission's own pages (nhc.gov.cn) refused our check (HTTP 412, then connection timeouts), and the Internet Archive refused requests too. The texts were read on orichina.cn, the research-integrity site of the Ministry of Science and Technology's funds supervision centre, which reposts each notice marked 来源：国家卫生健康委, and the sixth notice was checked against Xinhua's copy. A person should compare with the commission's originals: https://www.nhc.gov.cn/qjjys/ycdtxx/202604/f2566ee097e046f68a74676e5a2304b0.shtml (first notice, per a search result) and https://www.nhc.gov.cn/qjjys/ycdtxx/202611/a9327394fe4549b7bb653d0d8a848cc6.shtml (sixth, linked by Retraction Watch).",
+      "A news report says the commission reworded the first four notices after the fifth, from \"科研失信行为\" (dishonest research conduct) to \"严重学术造假行为\" (serious academic fraud); a search result shows the first notice originally titled 关于部分科研失信行为的公开通报（第一批）. The finding sentences quoted here are from the current versions; whether they were also changed is not known.",
+      "Is 篡改研究记录 (falsifying research records) a finding that data are not genuine? It is counted here as falsification. For one paper (fourth notice, item 26) it is the only such finding; without it the count would be 26.",
+      "编造研究过程 (fabricating the research process) does not say which data or figures were made up. The notices publish no investigation reports.",
+      "The English glosses of the Chinese findings are ours.",
+      "Retraction status was looked up on Crossref by title, not exhaustively: six of the 27 have retraction notices there (see the sources). The other 21 showed none on 30 December 2026, but a notice could have been missed. Retraction Watch’s list of the 95 papers on Zenodo (https://doi.org/10.5281/zenodo.23975635) refused our check (HTTP 403).",
+      "The institutions list holds only the three hospitals Retraction Watch names in English; the other hospitals are named in Chinese in the notices.",
+      "No statement from the authors of these papers has been found. Retraction Watch reports that the three researchers banned for life did not reply to it."
+    ],
+    "reviewed_at": "2026-12-30T14:25:23Z"
+  },
+  {
+    "slug": "wang-2026-natbiomedeng-fmri-foundation-model",
+    "title": "Nature Biomedical Engineering fMRI foundation model (NeuroSTORM): plotted participant results match a seeded random-number generator; a co-author says the wrong figure file was submitted",
+    "scope": "paper",
+    "paper": {
+      "title": "Towards a general-purpose foundation model for functional MRI analysis",
+      "authors": [
+        "Cheng Wang",
+        "Yu Jiang",
+        "Zhihao Peng",
+        "Chenxin Li",
+        "Chang-Bae Bang"
+      ],
+      "journal": "Nature Biomedical Engineering",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "doi": "10.1038/s41551-026-01666-y",
+      "url": "https://doi.org/10.1038/s41551-026-01666-y"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "The Chinese University of Hong Kong",
+      "Harvard University",
+      "Massachusetts General Hospital"
+    ],
+    "field": "neuroimaging; machine learning",
+    "claim": "An anonymous PubPeer commenter reported that the 6,400 points in Fig. 5, labelled as individual participants, match values drawn from NumPy's random-number generator after seeding it with 42, and later that the 40 probabilities plotted in Fig. 6b match another seeded generator. Other comments on the same thread report exact fixed offsets and affine relationships between source-data values for different datasets and models.",
+    "claim_quote": "I then compared these values, in their original PDF drawing order and without sorting, with a fixed NumPy pseudorandom sequence generated after a single call to np.random.seed(42).",
+    "claimed_by": "Anonymous PubPeer commenter posting as “Karanasa maureri”",
+    "claimed_at": "2026-10",
+    "claim_url": "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7",
+    "method": "Point coordinates extracted from the vector PDF and compared, in drawing order, with fixed-seed NumPy sequences; source-data workbooks compared cell by cell.",
+    "ai_assisted": false,
+    "evidence_offered": "Extracted values beside the reconstructed generator output for all 6,400 points in Fig. 5 and all 40 points in Fig. 6b, cell references in the source-data workbooks, and a public repository with the data and reconstruction code.",
+    "status": "acknowledged",
+    "status_basis": "Co-author Xiang Li told Nature’s news team that the figure was generated using synthetic data and that the wrong figure file was submitted; the journal has since posted an editor’s note saying the reliability of the data is in question.",
+    "status_basis_quote": "During paper submission, we put the wrong figure file into the package,",
+    "status_basis_source": "https://www.nature.com/articles/d41586-026-04116-6",
+    "status_changed_at": "2026-10",
+    "status_limits": "The co-author’s statement, as reported, covers the figure generated from synthetic data and calls it a wrong file intended for illustration; it is not an admission of fabrication. No reply was found to the other points on the PubPeer thread (Fig. 6b and the source-data offsets). The journal’s note does not say which concerns it is investigating.",
+    "paper_status": "corrected",
+    "response": "Co-author Xiang Li (Harvard University) confirmed to Nature’s news team that the figure was generated using synthetic data, said it was intended for illustration, and said the wrong figure file was put into the submission package. On 20 November 2026 the journal posted an editor’s note saying the reliability of the data is in question and an investigation is under way.",
+    "response_quote": "In October, the paper’s co-author Xiang Li at Harvard University in Cambridge, Massachusetts, confirmed to Nature’s news team that the figure was generated using synthetic data, but said that it was intended for illustration.",
+    "response_source": "https://www.nature.com/articles/d41586-026-04116-6",
+    "summary": "Nature Biomedical Engineering published this paper on a foundation model for fMRI analysis on 23 April 2026. In October 2026 an anonymous PubPeer commenter reported that all 6,400 points in Fig. 5, labelled as individual participants, match the output of NumPy's random-number generator seeded with 42; later comments on the thread reported a similar match for Fig. 6b and exact fixed offsets between source-data values for different datasets. Co-author Xiang Li told Nature’s news team that the figure was generated using synthetic data, was intended for illustration, and that the wrong figure file was submitted. On 20 November 2026 the journal added an editor’s note saying the reliability of the data is in question and that further action may follow its investigation. Nature’s news team, which is editorially independent of the journal, calls this note an expression of concern.",
+    "timeline": [
+      {
+        "at": "2026-04-23",
+        "event": "The paper was published.",
+        "source": "https://www.nature.com/articles/s41551-026-01666-y"
+      },
+      {
+        "at": "2026-04-30",
+        "event": "A correction added two affiliations for one author.",
+        "source": "https://www.nature.com/articles/s41551-026-01666-y"
+      },
+      {
+        "at": "2026-10",
+        "event": "An anonymous PubPeer commenter posted the match between Fig. 5 and a seeded NumPy sequence.",
+        "source": "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7"
+      },
+      {
+        "at": "2026-10",
+        "event": "Co-author Xiang Li told Nature’s news team the figure was made from synthetic data and the wrong file was submitted.",
+        "source": "https://www.nature.com/articles/d41586-026-04116-6"
+      },
+      {
+        "at": "2026-11-20",
+        "event": "The journal added an editor’s note saying the reliability of the data is in question.",
+        "source": "https://www.nature.com/articles/s41551-026-01666-y"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "Nature’s news team reported the claim and Li’s reply.",
+        "source": "https://www.nature.com/articles/d41586-026-04116-6"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7",
+        "title": "PubPeer thread on the paper, comment #1",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-10",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "I then compared these values, in their original PDF drawing order and without sorting, with a fixed NumPy pseudorandom sequence generated after a single call to np.random.seed(42).",
+        "relevance": "The claim and its method."
+      },
+      {
+        "url": "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7",
+        "title": "PubPeer thread on the paper, comment #1",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-10",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Across all 6,400 filled points, the maximum absolute discrepancy is 0.001468 percentage points, the median absolute discrepancy is 0.000090 percentage points, and the lowest group-wise Pearson correlation across the 16 model/metric groups is 0.999999996.",
+        "relevance": "The size of the match the commenter reports."
+      },
+      {
+        "url": "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7",
+        "title": "PubPeer thread on the paper, comment #6",
+        "publisher": "PubPeer",
+        "kind": "claim",
+        "published_at": "2026-10",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Their near-exact correspondence with a specific fixed-seed random-number sequence warrants an explanation, particularly because the figure presents them as participant-level model predictions rather than simulated illustrative data.",
+        "relevance": "The second figure (Fig. 6b) and why the commenter says it matters."
+      },
+      {
+        "url": "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7",
+        "title": "PubPeer thread on the paper, comment #16 (Richard Van Noorden, Nature)",
+        "publisher": "PubPeer",
+        "kind": "social",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "This paper now has an expression of concern",
+        "relevance": "A Nature features editor notes the journal's notice on the thread."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41551-026-01666-y",
+        "title": "Towards a general-purpose foundation model for functional MRI analysis",
+        "publisher": "Nature Biomedical Engineering (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-11-20",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Readers are alerted that the reliability of data presented in this manuscript is currently in question. Further editorial action will be taken, if appropriate, once the investigation into the concerns is complete.",
+        "relevance": "The journal’s notice on the article page, dated 20 November 2026."
+      },
+      {
+        "url": "https://www.nature.com/articles/d41586-026-04116-6",
+        "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+        "publisher": "Nature (news)",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "The anonymous commenter found that all 6,400 data points in a plot showing the model’s performance matched a random-number generator called NumPy when a seed value of 42 was used.",
+        "relevance": "Independent report of the claim; dates it to October."
+      },
+      {
+        "url": "https://www.nature.com/articles/d41586-026-04116-6",
+        "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+        "publisher": "Nature (news)",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "In October, the paper’s co-author Xiang Li at Harvard University in Cambridge, Massachusetts, confirmed to Nature’s news team that the figure was generated using synthetic data, but said that it was intended for illustration.",
+        "relevance": "The co-author's reply, as reported by an outlet that spoke to him."
+      },
+      {
+        "url": "https://www.nature.com/articles/d41586-026-04116-6",
+        "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+        "publisher": "Nature (news)",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "“During paper submission, we put the wrong figure file into the package,” Li said.",
+        "relevance": "The co-author's statement that a wrong file was submitted."
+      },
+      {
+        "url": "https://www.nature.com/articles/d41586-026-04116-6",
+        "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+        "publisher": "Nature (news)",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Nature Biomedical Engineering issued an expression of concern on 20 November about the reliability of data in the paper.",
+        "relevance": "How Nature's news team describes the journal's notice."
+      },
+      {
+        "url": "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7",
+        "title": "PubPeer thread on the paper, comment #16 (Richard Van Noorden, Nature)",
+        "publisher": "PubPeer",
+        "kind": "social",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-30T13:56:45Z",
+        "quote": "“During paper submission, we put the wrong figure file into the package,” Li said.",
+        "relevance": "A Nature features editor repeats the co-author's statement on the thread; a second readable copy of the quote."
+      },
+      {
+        "url": "https://www.nature.com/articles/d41586-026-04116-6",
+        "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+        "publisher": "Nature (news)",
+        "kind": "news",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Nature’s news team is editorially independent of its journal team and its publisher, Springer Nature.",
+        "relevance": "Why the news team’s account of Li’s statement counts as an independent outlet’s report."
+      }
+    ],
+    "open_questions": [
+      "The status is held at acknowledged, not likely. The journal's notice is headed “Editor’s Note” and does not say which concerns it covers; Nature's news team calls it an expression of concern. If the journal's notice is treated as an expression of concern over this problem, the rules would give likely. paper_status is given as corrected (the April 2026 correction of one author’s affiliations) and not expression-of-concern, for the same reason.",
+      "The status rests on one co-author’s statement as reported by Nature’s news team. The authors have posted no statement of their own that we found.",
+      "PubPeer shows comment dates only as relative times (“2 months ago”); the month of the first comment is taken from Nature's report (“In October”).",
+      "No reply from the authors was found to the Fig. 6b match or to the exact offsets between source-data values for different datasets and models.",
+      "Which figure did Li mean? Nature's report links his statement to the 6,400-point plot; the record assumes Fig. 5.",
+      "No statement from the corresponding authors' institutions (The Chinese University of Hong Kong, Harvard University, Massachusetts General Hospital) was found.",
+      "Was this paper on the Blacklight or Metascience Observatory lists? Not checked."
+    ],
+    "reviewed_at": "2026-12-30T14:25:23Z"
+  }
+]

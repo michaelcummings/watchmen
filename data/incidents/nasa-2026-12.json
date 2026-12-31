@@ -1,0 +1,103 @@
+{
+  "slug": "nasa-2026-12",
+  "title": "NASA Technical Reports Server (ntrs.nasa.gov) and sti.nasa.gov not answering since 31 December; NASA has given no reason that we could find",
+  "operator": "NASA",
+  "hosts": [
+    "ntrs.nasa.gov",
+    "sti.nasa.gov",
+    "www.sti.nasa.gov"
+  ],
+  "unaffected_hosts": [
+    "www.nasa.gov",
+    "data.nasa.gov"
+  ],
+  "target_slugs": [
+    "nasa-ntrs"
+  ],
+  "status": "ongoing",
+  "started_at": "2026-12-31T12:08:00Z",
+  "ended_at": null,
+  "stated_reason": null,
+  "stated_reason_quote": null,
+  "stated_reason_source": null,
+  "reason_basis": "none",
+  "summary": "The scheduled check on 31 December at 12:08 UTC got no answer from ntrs.nasa.gov (three timeouts), and a re-check at 13:33 UTC timed out the same way; the site was counted up on 30 December at 12:07 UTC. Between 13:38 and 13:41 UTC the name resolved to two addresses but the connection to port 443 on both timed out, as did the API address, plain http, sti.nasa.gov and www.sti.nasa.gov, and at 13:54 UTC ntrs.nasa.gov and sti.nasa.gov timed out again. www.nasa.gov and data.nasa.gov answered normally in the same minutes, so this is not a block of all NASA hosts. A request made through a separate network also got no data in 30 seconds, which does not settle whether the fault is at NASA or on the route to it. We found no notice from NASA about the cause and no report of the outage by anyone else.",
+  "timeline": [
+    {
+      "at": "2026-12-30T12:07:00Z",
+      "event": "Scheduled Watchmen check counted ntrs.nasa.gov up.",
+      "source": "https://ntrs.nasa.gov/"
+    },
+    {
+      "at": "2026-12-31T12:08:00Z",
+      "event": "Scheduled Watchmen check got no answer from ntrs.nasa.gov (timeout after 25 s, three attempts).",
+      "source": "https://ntrs.nasa.gov/"
+    },
+    {
+      "at": "2026-12-31T13:33:00Z",
+      "event": "Watchmen re-check timed out the same way.",
+      "source": "https://ntrs.nasa.gov/"
+    },
+    {
+      "at": "2026-12-31T13:41:10Z",
+      "event": "Manual request timed out after 30 s; TCP connection to both addresses of ntrs.nasa.gov did not open. sti.nasa.gov and www.sti.nasa.gov also timed out; www.nasa.gov and data.nasa.gov answered 200.",
+      "source": "https://ntrs.nasa.gov/"
+    },
+    {
+      "at": "2026-12-31T13:54:36Z",
+      "event": "Our requests to ntrs.nasa.gov and sti.nasa.gov timed out again after 20 seconds each; www.nasa.gov answered HTTP 200 in 0.2 seconds.",
+      "source": "https://ntrs.nasa.gov/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ntrs.nasa.gov/",
+      "title": "Watchmen observation of ntrs.nasa.gov, 31 December 2026",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": "2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "quote": "curl: (28) Connection timed out after 15001 milliseconds",
+      "relevance": "Connection to both addresses (161.40.161.179 and 161.40.161.143, port 443) did not open at 13:39 to 13:41 UTC. Also timed out at 13:38 UTC (30 s), and for /api/citations/search?q=apollo, /api/openapi/ and plain http at 13:40 UTC. A fetch through a separate network also got no data in 30 s."
+    },
+    {
+      "url": "https://sti.nasa.gov/",
+      "title": "Watchmen observation of sti.nasa.gov and www.sti.nasa.gov, 31 December 2026",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": "2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "quote": "curl: (28) Connection timed out after 30000 milliseconds",
+      "relevance": "Both sti hosts timed out at about 13:38 UTC."
+    },
+    {
+      "url": "https://www.nasa.gov/",
+      "title": "Watchmen observation of www.nasa.gov and data.nasa.gov, 31 December 2026",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": "2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "quote": "HTTP/2 200",
+      "relevance": "www.nasa.gov answered 200 at 13:41 UTC (0.18 s at 13:38); data.nasa.gov answered 200 at 13:38 UTC (0.35 s). So this is not a block of all NASA hosts."
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=ntrs.nasa.gov",
+      "title": "Internet Archive availability lookup for ntrs.nasa.gov",
+      "publisher": "Internet Archive",
+      "kind": "archive",
+      "published_at": "2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "quote": "\"timestamp\": \"20261224015238\"",
+      "relevance": "Latest capture the Archive reports is 24 December 2026 (status 200). The capture itself could not be read: the Archive answered HTTP 429, so whether it carried a notice is not known."
+    }
+  ],
+  "claims": [],
+  "content_availability": "Not tested. The Internet Archive lists a capture of ntrs.nasa.gov from 24 December 2026, but fetching it returned HTTP 429, so we did not confirm that reports can be read there.",
+  "open_questions": [
+    "NASA has given no reason that we can find. Searched: web search for NTRS outage and notices, nasa.gov (the NTRS page there returned 404), and the Internet Archive lookup. sti.nasa.gov could not be reached, so its notices were not read.",
+    "Whether the failure is at NASA or on the route from our address is not known; a request through one separate network also got no answer, which does not settle it.",
+    "The Internet Archive capture of 24 December 2026 was not read (HTTP 429), so whether it carried a notice is unknown.",
+    "No downtime tracker or social post from the last two days was found; X, Bluesky, Mastodon, Reddit and Hacker News were not searched directly (web search only)."
+  ],
+  "reviewed_at": "2026-12-31T14:01:46Z"
+}

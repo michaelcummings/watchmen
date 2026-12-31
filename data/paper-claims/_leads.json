@@ -1,38 +1,92 @@
 [
   {
-    "case": "Hagfeldt and co-authors, Chemical Engineering Journal 2022 (doi 10.1016/j.cej.2022.134913)",
-    "why": "Sweden's misconduct board is reported to have found the data in figures 2b and 2c fabricated or falsified while clearing Hagfeldt. Would be proven for the paper, with the clearing in status_limits.",
-    "start_at": "https://forbetterscience.com/wp-content/uploads/2023/09/beslut-3.2-22-0101_sign.pdf",
-    "noted": "2026-12-28"
+    "case": "Yannick Griep, Journal of Business Research 2025 (abusive supervision): Radboud University’s integrity committee found the data fabricated or manipulated; paper retracted April 2026",
+    "why": "A full record was drafted on 31 Dec 2026 (status proven) and held back by the five-a-day limit. It is in data/paper-claims/_drafts.json. The university’s report is anonymised: the link to the named author rests on the report’s statement that the defendant is the first author, the byline, and Vox’s reporting. A person should read it before it is loaded.",
+    "start_at": "https://www.ru.nl/sites/default/files/2026-03/2026-ru-datafabricatie-manipulatie-gegrond-def-en-gb.pdf",
+    "noted": "2026-12-31"
   },
   {
-    "case": "PAK4 and kidney injury, JASN 2025 (doi 10.1681/ASN.0000000649)",
-    "why": "The May 2026 retraction notice is reported to say a KAIST committee made a determination of falsification.",
-    "start_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13441088/",
-    "noted": "2026-12-28"
+    "case": "Joseph Raj Xavier, seven corrosion papers (2014 to 2017): Japan’s National Institute for Materials Science found fabrication and falsification on 29 September 2026",
+    "why": "A full set record was drafted on 31 Dec 2026 (status proven) and held back by the five-a-day limit. It is in data/paper-claims/_drafts.json. The PubPeer comments that started the case were not read (bot challenge), so it has no claimant quote or claim date; the seven DOIs were matched by title search and should be checked against the institute’s report.",
+    "start_at": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+    "noted": "2026-12-31"
   },
   {
-    "case": "The twelve Tessier-Lavigne papers examined by the Stanford panel (2023)",
-    "why": "The panel found manipulation of research data in several papers while finding that Tessier-Lavigne did not personally engage in misconduct. Only the 2009 Nature paper has a record.",
-    "start_at": "https://www.courthousenews.com/wp-content/uploads/2023/07/Panel-report-Stanford-president.pdf",
-    "noted": "2026-12-28"
+    "case": "Science 2018, 'NUFIP1 is a ribosome receptor for starvation-induced ribophagy' (Wyant, Abu-Remaileh, Frenkel, Laqtom, Dharamdasani, Lewis, Chan, Heinze, Ori, Sabatini; doi:10.1126/science.aar2663). Retracted 17 December 2026 by notice doi:10.1126/science.aeo7199, signed by H. Holden Thorp, after a joint MIT and Whitehead Institute investigation.",
+    "why": "Checked 31 December 2026. Confirmed: the retraction. The Crossref record for the notice (api.crossref.org/works/10.1126/science.aeo7199, read 2026-12-31T13:39Z) is titled 'RETRACTION of Research Article “NUFIP1 is a ribosome receptor for starvation-induced ribophagy”', dated 2026-12-17, with an update-to of type 'retraction' and source 'publisher' pointing at 10.1126/science.aar2663. Crossref and Europe PMC (PMID 29700228) now title the paper 'RETRACTED: NUFIP1 is a ribosome receptor for starvation-induced ribophagy'. NOT settled: scope. The notice itself was not read: science.org answered HTTP 403 with a 'Just a moment' bot challenge to curl and to headless chromium, the Internet Archive has no copy and refused a new capture (HTTP 429), Crossref carries no notice text, and PubMed has not indexed the notice. Retraction Watch (17 December 2026, read today) quotes only three things from the notice: that the investigation found first author Gregory Wyant 'solely and fully responsible' for the problematic data, that the experimental method and the data reported by other authors remain 'valid and unaffected', and that it calls data in nine figures 'unreliable'. Retraction Watch says the notice 'does not elaborate on what made them unreliable'. MIT's media relations office 'did not disclose whether the investigation resulted in a misconduct finding'; the Whitehead declined to comment beyond the notice. Sabatini's statement on X, as quoted by Retraction Watch, speaks of 'erroneous data'; Retraction Watch paraphrases him as saying the investigation found some of Wyant's data unreliable; the X post itself was not readable here. No source read today says or implies that data in the paper were fabricated, falsified or not genuine. Under AGENTS.md, 'unreliable' data with a named responsible person is not by itself a claim that data are not genuine, so neither a record nor an out-of-scope entry can be written yet. PubPeer (thread 404D69F242438AE190E7BA3E3FA875) was not read: Cloudflare blocked both curl (403) and headless chromium. Retraction Watch says commenters there pointed out 'discrepancies in the western blot data' that 'do not correspond to the figures called “unreliable” in the retraction notice'; whether any commenter alleged image manipulation is unknown. STILL MISSING: (1) the notice's own wording, to see whether it says fabricated, falsified, manipulated or misconduct; (2) the PubPeer thread, to see whether anyone claimed the images or data were not genuine and when (that would set claimed_at and scope); (3) any MIT or Whitehead finding stating the kind of misconduct, if any; (4) Wyant's response (he did not answer Retraction Watch). If the notice says fabrication or falsification: proven, naming only Wyant and stating that the investigation found no other author culpable (per Sabatini's account as quoted by Retraction Watch; confirm from the notice). If it says misconduct without those words: likely. If it says only 'unreliable' and PubPeer holds no not-genuine claim: out of scope. Note: the figure list (2B, 4A, 4B, 5B, 5D, S3B, S8A, S8B, S8C) and 'all agreed' appear only in a CASRAI summary page (casrai.org, read today), which paraphrases and does not quote the notice; do not treat it as the notice.",
+    "start_at": "https://www.science.org/doi/10.1126/science.aeo7199 (notice; bot challenge from this machine, try from a normal browser), then https://pubpeer.com/publications/404D69F242438AE190E7BA3E3FA875, then https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/",
+    "noted": "2026-12-31"
   },
   {
-    "case": "Giorcelli economics papers",
-    "why": "Raised by people, not by the December 2026 AI audits; the audit agent came across it and left it out.",
-    "start_at": null,
-    "noted": "2026-12-28"
+    "case": "Giorcelli: other papers (Journal of Political Economy 2020 with Petra Moser; The Manchester School 2024; Review of Economic Studies 2026; Journal of Political Economy 2022)",
+    "why": "The 2019 American Economic Review paper now has a record (giorcelli-2019-aer-management-transfers). Retraction Watch (9 Dec 2026) reports that Moser found problems in the original documents of the 2020 paper and asked the journal to retract it, and that commenters on PubPeer and X have raised concerns about at least five other papers. Moser’s posts on X and the PubPeer threads were not read. Each paper needs its own scope test.",
+    "start_at": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/",
+    "noted": "2026-12-30"
   },
   {
-    "case": "A Nature paper on DNA repair",
-    "why": "Raised by people, not by the December 2026 AI audits; the audit agent came across it and left it out.",
-    "start_at": null,
-    "noted": "2026-12-28"
+    "case": "Nature 2023, “Spatial mapping of mitochondrial networks and bioenergetics in lung cancer” (doi 10.1038/s41586-023-05793-3): measurements labelled as human and mouse reported to follow the same sequence after multiplying by a constant",
+    "why": "Strange Models reports that Lior Pachter found this, which would be data reused under another label. But Strange Models says its checks do not establish what caused a difference or whether anyone acted improperly, and Pachter’s own posts on X were not read. Read his words before deciding scope.",
+    "start_at": "https://strangemodels.com/five-cancer-papers/#case3",
+    "noted": "2026-12-30"
   },
   {
-    "case": "Other large AI-audit lists: Audit.science, anomalies.io, Duped",
-    "why": "They publish lists of flagged papers. Check each against the scope rule before recording: does the maker say the data are not genuine, or only that something is inconsistent?",
-    "start_at": null,
-    "noted": "2026-12-28"
+    "case": "Kevin Ng (former PhD student, Francis Crick Institute): Science Translational Medicine 2022 COVID-19 vaccine paper retracted 14 October 2026 for fabricated data and falsified images, after a Crick investigation; a Nature paper retracted January 2026 for manipulated data",
+    "why": "A formal finding plus, by the reported notice, an admission; not on record. Known on 31 Dec 2026 only from search results (Retraction Watch, 14 Oct and 14 Jan); neither notice nor the Crick statement was read.",
+    "start_at": "https://retractionwatch.com/2026/10/14/former-crick-ph-d-student-loses-covid-vaccine-paper-for-fabrication/",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "Joachim Schmidt (University of Sydney, space physics): university investigation found him alone responsible for fabrication and falsification; retractions in April and September 2026",
+    "why": "A formal finding naming papers; not on record. Known on 31 Dec 2026 only from a search-result summary of Retraction Watch (26 Oct 2026); not read.",
+    "start_at": "https://retractionwatch.com/2026/10/26/joachim-schmidt-university-sydney-investigation-space-scientist-retraction/",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "Yannick Griep: Journal of Business Research 2023, \"You scratch my back, I'll scratch yours\" (doi 10.1016/j.jbusres.2022.113537), retracted December 2026; an anonymous PubPeer commenter said the study presented as following people over time rested on one-off questionnaires and quoted ten statements not in the data",
+    "why": "The PubPeer claim, as Vox describes it, implies the data are not as presented, which is in scope. Read on 31 Dec 2026: Vox (28 Dec) only. Not read: the PubPeer thread and the ScienceDirect notice (bot challenge). The notice reportedly cites \"significant issues\" with the data file; no body has ruled on fabrication. Radboud's wider investigation is pending.",
+    "start_at": "https://pubpeer.com/publications/FB59623D05859FD2AB71275E9F5804",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "Poultry Science: three papers by one animal nutrition group retracted for data duplication, overlap and manipulation, more under investigation (Retraction Watch, 8 December 2026)",
+    "why": "Journal retraction for manipulation could be likely. Known only from a search-result summary; the post and notices were not read.",
+    "start_at": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "Nature Communications 2024, “DropBlot: single-cell western blotting of chemically fixed cancer cells” (doi 10.1038/s41467-024-50046-0), on Blacklight's list",
+    "why": "Blacklight corrected its own entry (in italics, by 18 December): it says the generated values are plotting positions for vimentin-negative cells and do not affect any reported numbers or conclusions, though the paper does not describe them. A correction of the listing by the claimant is what earns a paper its own record; the case resembles li-2022-natcommun-mrna-lnp. Not new since 30 December, but it has no record.",
+    "start_at": "https://blacklight.science/posts/papers-report-rng-data/",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "Sensors 2023, “Terahertz Cross-Correlation Spectroscopy and Imaging of Large-Area Graphene” (doi 10.3390/s23063297), on the Metascience Observatory's list as a very minor issue",
+    "why": "By the group's account, an author replied on 23 November 2026 that the last 30 points of a spectrum in Fig. 4 were an extrapolation never meant to stay in the figure, and that they submitted a correction to Sensors. No new Sensors correction was found in Crossref on 31 December (the group's page lists an earlier correction of 23 June 2025). When the journal posts it, the paper earns a record; it would also need a scope check, since the claim concerns extrapolated points.",
+    "start_at": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.3390--s23063297",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "Casey Handmer, three new screens posted 30 December 2026: tinnitus (26 papers), COVID-19 (14 papers) and climate change (3 papers)",
+    "why": "New sets on the same site as the Alzheimer's record. The home page lists them as papers \"with a confirmed problem\"; for tinnitus the problems are image reuse, statistics, spreadsheets and text reuse, and for climate \"repeated measured values\". Each needs a scope check (image reuse and repeated measured values may be in scope; statistics and text reuse alone are not), and the Parkinson's, skin cancer and ALS screens are already leads.",
+    "start_at": "https://science.caseyhandmer.com/",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "Metascience Observatory, PubMed Central supplementary files scan for copy-pasted data",
+    "why": "The overview page's count of published findings for this project rose from 8 on 30 December to 33 on 31 December, with 32 emails sent (7 before). Copy-pasted values presented as separate measurements may be in scope as duplicated data. It is separate from the RNG screen on record and has no record.",
+    "start_at": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan",
+    "noted": "2026-12-31"
+  },
+  {
+    "case": "anomalies.io: 8,780 listings in 11 families (reused pictures, copied table values, random-number values and others)",
+    "why": "Some families are in scope by their wording (pictures that “reappear mirrored and relabelled”). But on 30 Dec 2026 the site named no maker, had no about or method page, no date and no caveat, and said nothing about AI use. It cannot be written up without a known claimant and date.",
+    "start_at": "https://anomalies.io/",
+    "noted": "2026-12-30"
+  },
+  {
+    "case": "Duped (rtrd.dev/duped, “by @melissa”): 3,677 images listed as the same image in two places under different labels",
+    "why": "Reads as images reused under another label, which is in scope, and names the AI models used. On 30 Dec 2026 it had no method or caveat text and no publication date, and the maker is known only as an X account. Needs the maker’s own post saying what a listing means, and a date.",
+    "start_at": "https://rtrd.dev/duped/plain.html",
+    "noted": "2026-12-30"
   }
 ]

@@ -530,15 +530,15 @@
     "ai_assisted": false,
     "evidence_offered": "Analysis of western blot images, published by Science in July 2022.",
     "status": "likely",
-    "status_basis": "Nature retracted the paper in June 2024. The notice cites signs of manipulation; as quoted, it does not say who did it or rule on intent.",
-    "status_basis_quote": "signs of excessive manipulation, including splicing, duplication and the use of an eraser tool.",
-    "status_basis_source": "https://minnesotareformer.com/2025/02/07/alzheimers-researcher-alleged-to-have-doctored-images-is-leaving-umn/",
+    "status_basis": "Nature retracted the paper in June 2024. The notice cites signs of manipulation; it does not say who did it or rule on intent.",
+    "status_basis_quote": "Concerns have been raised regarding figures in this article, including Fig. 2c and Supplementary Fig. 4, which show signs of excessive manipulation, including splicing, duplication and the use of an eraser tool. The data cannot be verified from the records.",
+    "status_basis_source": "https://www.nature.com/articles/s41586-024-07691-8",
     "status_changed_at": "2024-06-24",
     "paper_status": "retracted",
     "response": "Senior author Karen Ashe agreed that figures had been manipulated and said she had not known. The university said its review of two images ended with no finding of misconduct.",
     "response_quote": "it is clear that several of the figures in Lesné et al. (2006) have been manipulated",
     "response_source": "https://web.archive.org/web/20250702234110/https://www.science.org/content/article/researchers-plan-retract-landmark-alzheimers-paper-containing-doctored-images",
-    "summary": "Science reported in 2022 that images in this paper appeared to be manipulated. The University of Minnesota later said it had reviewed two images and closed that review \"with no findings of research misconduct pertaining to these figures\". Science noted that the statement did not mention several other questioned figures. Nature retracted the paper in June 2024, citing signs of manipulation. Every author approved the retraction except first author Sylvain Lesné, who did not reply to requests for comment from either outlet. No source we read contains a finding that a named person fabricated data.",
+    "summary": "Science reported in 2022 that images in this paper appeared to be manipulated. The University of Minnesota later said it had reviewed two images and closed that review \"with no findings of research misconduct pertaining to these figures\". Science noted that the statement did not mention several other questioned figures. Nature retracted the paper in June 2024, citing signs of manipulation. The notice says six of the eight authors agree with the retraction, first author Sylvain Lesné disagrees, and Austin Yang did not respond to the editors. Lesné did not reply to requests for comment from either outlet. No source we read contains a finding that a named person fabricated data.",
     "timeline": [
       {
         "at": "2022-07-21",
@@ -559,6 +559,11 @@
         "at": "2025-02-07",
         "event": "Lesné's resignation, effective 1 March, is reported",
         "source": "https://minnesotareformer.com/2025/02/07/alzheimers-researcher-alleged-to-have-doctored-images-is-leaving-umn/"
+      },
+      {
+        "at": "2022-07-14",
+        "event": "Nature added an editor's note saying it was investigating concerns about some figures.",
+        "source": "https://www.nature.com/articles/nature04533"
       }
     ],
     "sources": [
@@ -601,13 +606,44 @@
         "retrieved_at": "2026-12-28",
         "quote": "The statement did not reference several other questioned figures in the same paper.",
         "relevance": "What the clearing left out"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-024-07691-8",
+        "title": "Retraction Note: A specific amyloid-β protein assembly in the brain impairs memory",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2024-06-24",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Concerns have been raised regarding figures in this article, including Fig. 2c and Supplementary Fig. 4, which show signs of excessive manipulation, including splicing, duplication and the use of an eraser tool. The data cannot be verified from the records.",
+        "relevance": "The retraction notice, read first-hand."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-024-07691-8",
+        "title": "Retraction Note: A specific amyloid-β protein assembly in the brain impairs memory",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2024-06-24",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Sylvain Lesné disagrees with the retraction. Austin Yang has not responded to correspondence from the Editors about this retraction.",
+        "relevance": "Who disagreed and who did not answer."
+      },
+      {
+        "url": "https://www.nature.com/articles/nature04533",
+        "title": "RETRACTED ARTICLE: A specific amyloid-β protein assembly in the brain impairs memory (article page)",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2022-07-14",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Editor’s Note: The editors of Nature have been alerted to concerns regarding some of the figures in this paper. Nature is investigating these concerns, and a further editorial response will follow as soon as possible.",
+        "relevance": "The editor's note of 14 July 2022."
       }
     ],
     "open_questions": [
-      "We could not open the retraction notice itself; its words are taken from a news report.",
-      "What did the university conclude about the other figures and Lesné's other papers?"
+      "The retraction notice, read on 30 December 2026, describes signs of manipulation without saying who made them. It is not an admission of fabrication by any named author, and Lesné disagrees with it, so the status stays at likely.",
+      "What did the university conclude about the other figures and Lesné’s other papers?",
+      "An earlier version of this record said every author except Lesné approved the retraction; the notice shows that Austin Yang did not respond."
     ],
-    "reviewed_at": "2026-12-28T15:20:04Z"
+    "reviewed_at": "2026-12-30T14:25:23Z"
   },
   {
     "slug": "vaitiekenas-2020-science-full-shell-nanowires",
@@ -809,6 +845,11 @@
         "at": "2025-08-15",
         "event": "The university says the isotope experiments have been redone",
         "source": "https://www.manchester.ac.uk/about/news/palaeontologist-cleared-of-fabricating-data-in-dino-killing-asteroid-paper/"
+      },
+      {
+        "at": "2022-12-09",
+        "event": "Scientific Reports added an editor's note saying the reliability of the data is in question. It was still on the page on 30 December 2026.",
+        "source": "https://www.nature.com/articles/s41598-021-03232-9"
       }
     ],
     "sources": [
@@ -851,14 +892,25 @@
         "retrieved_at": "2026-12-28",
         "quote": "I’m happy the university acknowledged poor research practices [and] misconduct",
         "relevance": "The claimant's reaction"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41598-021-03232-9",
+        "title": "Seasonal calibration of the end-cretaceous Chicxulub impact event (article page)",
+        "publisher": "Scientific Reports (Springer Nature)",
+        "kind": "official",
+        "published_at": "2022-12-09",
+        "retrieved_at": "2026-12-30T13:53:25Z",
+        "quote": "Editor's Note: Readers are alerted that the reliability of data presented in this manuscript is currently in question. Appropriate editorial action will be taken once this matter is resolved.",
+        "relevance": "The journal's notice, still in place."
       }
     ],
     "open_questions": [
       "The investigation report has not been published in full, as far as we found.",
       "Where were the redone isotope measurements published?",
-      "Which laboratory made the original measurements? The university's report, as described by Science, says DePalma did not know."
+      "Which laboratory made the original measurements? The university’s report, as described by Science, says DePalma did not know.",
+      "Scientific Reports’ editor’s note of 9 December 2022 was still on the article on 30 December 2026. Has the journal finished its own review? paper_status is left at published, because the rules have no value for an editor’s note."
     ],
-    "reviewed_at": "2026-12-28T15:20:04Z",
+    "reviewed_at": "2026-12-30T14:25:23Z",
     "status_limits": "Everything else about the work. The university found poor practice in how the data was managed and presented, \"which together constituted research misconduct\"."
   },
   {

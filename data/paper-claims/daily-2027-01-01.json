@@ -1,0 +1,855 @@
+[
+  {
+    "slug": "xavier-2014-2017-nims-corrosion-figures",
+    "title": "Seven corrosion papers by Joseph Raj Xavier (National Institute for Materials Science, Japan): institute finds fabrication and falsification",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 7,
+    "papers_list_url": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+    "institutions": [
+      "National Institute for Materials Science"
+    ],
+    "field": "materials science (corrosion)",
+    "claim": "Comments on PubPeer raised suspicions of research misconduct in several papers co-authored by two former staff of the institute; this was reported to the institute's misconduct hotline on 22 January 2025. The comments themselves could not be read, so what they alleged is known here only from the institute's report.",
+    "claim_quote": null,
+    "claimed_by": "PubPeer commenters, not named in the sources read",
+    "claimed_at": null,
+    "claim_url": "https://pubpeer.com/search?q=%22Joseph+Raj+Xavier%22",
+    "method": "PubPeer comments (not read, so how they found the problems is not known here), then the institute's investigation committee: preservation and review of lab notebooks and other research records, written questions to the people investigated, and interviews",
+    "ai_assisted": false,
+    "evidence_offered": "The PubPeer comments could not be read (bot challenge on 31 December 2026 and again on 1 January 2027). The institute's report says the fabrication and falsification it found involved scanning electron microscope, atomic force microscope and scanning electrochemical microscope images, among others.",
+    "status": "proven",
+    "status_basis": "The National Institute for Materials Science (NIMS) found specified misconduct, fabrication and falsification (捏造・改ざん), in seven papers published from 2014 to 2017, and self-plagiarism in six of them; it named former postdoctoral researcher Joseph Raj Xavier as the person involved and concluded that he acted alone and intentionally.",
+    "status_basis_quote": "本調査の結果、論文 7 報について、特定不正行為（捏造・改ざん）が行われたと認定し、うち 6 報については自己盗用が行われたと認定した。",
+    "status_basis_source": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+    "status_changed_at": "2026-09-29",
+    "status_limits": "The report names Joseph Raj Xavier as the only person who took part in the misconduct. It found no evidence that his former group leader Nishimura (西村俊弥 in the report) took part, but held him responsible as corresponding author of one paper (paper 2) and as Xavier's superior; for papers 3 to 8 it found Xavier had added Nishimura as co-author without permission after leaving the institute. Of the eight institute papers examined, one (paper 1, ISIJ International, 2014) was cleared. Fifteen later papers under other affiliations were strongly suspected of reused figures but were not ruled on.",
+    "paper_status": "mixed",
+    "response": "The institute reports that Xavier kept refusing to provide the underlying research data, did not admit involvement, and stopped replying once told he would be interviewed, and that he had not said within the set period whether he would follow its recommendation to withdraw the papers. Retraction Watch says its emails to him went unanswered. The December 2026 retraction note of one paper says the publisher could not contact Xavier and Nishimura did not respond.",
+    "response_quote": "なお、Xavier 氏からは、規程に定める期間内に、勧告に応ずるか否かの意思表示を得られていない。",
+    "response_source": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+    "summary": "On 29 September 2026 Japan's National Institute for Materials Science (NIMS) published the result of an investigation opened after a report to its hotline, on 22 January 2025, that PubPeer comments raised suspicions of misconduct in papers by two former staff. It found fabrication and falsification in seven papers from 2014 to 2017 on metal corrosion, and self-plagiarism in six of them, and named former postdoctoral researcher Joseph Raj Xavier as the one person involved, acting intentionally. It found no evidence that his former group leader Nishimura took part, and recommended that both withdraw the seven papers. As of 1 January 2027 Crossref marks two of the seven as retracted: the Protection of Metals and Physical Chemistry of Surfaces paper (retraction note of 17 December 2026, which says the authors had not provided raw data) and the Journal of Industrial and Engineering Chemistry paper. Retraction Watch reported in October that Xavier, now listing the Saveetha Institute of Medical and Technical Sciences in Chennai, had 41 retractions in its database.",
+    "timeline": [
+      {
+        "at": "2025-01-22",
+        "event": "NIMS's misconduct hotline receives a report of PubPeer comments on papers by two former staff.",
+        "source": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf"
+      },
+      {
+        "at": "2025-04-02",
+        "event": "The investigation committee begins its main investigation (to 3 June 2026).",
+        "source": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf"
+      },
+      {
+        "at": "2026-09-29",
+        "event": "NIMS publishes its finding of fabrication and falsification in seven papers.",
+        "source": "https://www.nims.go.jp/news/2026/09/202609290.html"
+      },
+      {
+        "at": "2026-10-19",
+        "event": "Retraction Watch reports the finding; Springer Nature and Elsevier say they are investigating.",
+        "source": "https://retractionwatch.com/2026/10/19/joseph-raj-xavier-national-institute-materials-science-saveetha-retractions-extensive-manipulation/"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "Protection of Metals and Physical Chemistry of Surfaces retracts paper 3 of the seven (doi 10.1134/S2070205116030242).",
+        "source": "https://link.springer.com/article/10.1134/S207020512606002X"
+      },
+      {
+        "at": "2027-01-01",
+        "event": "Crossref marks two of the seven papers retracted (papers 3 and 5); the other five carry no notice there. The DOI of the MedCrave paper (paper 8) leads to a 'Page Not Found' page.",
+        "source": "https://api.crossref.org/works/10.1016/j.jiec.2016.07.020"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+        "title": "研究不正事案の調査結果について (Results of the investigation into a research misconduct case)",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "調査対象者へのヒアリング及び書面調査に対する回答などを総合的に判断し、本件については、Xavier 氏が単独で研究不正を行ったと判断した。",
+        "relevance": "The finding names Xavier as acting alone (meaning: 'Judging comprehensively from the interviews of those investigated and their answers to written questions, it was determined that Xavier alone committed the research misconduct'). The list of the seven papers (論文 2 to 8), the cleared paper 1 and the 15 not ruled on is in the report. Re-read 1 January 2027 from a fresh download (identical to the Internet Archive copy of 29 September 2026)."
+      },
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+        "title": "Same report: finding on Nishimura",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "西村氏については、特定不正行為等に関与したという証拠は認められなかったが、",
+        "relevance": "Whom the finding does not name as taking part (meaning: 'As for Nishimura, no evidence was found that he was involved in the specified misconduct, but ...')."
+      },
+      {
+        "url": "https://web.archive.org/web/20260929060649/https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+        "title": "Internet Archive copy of the report (29 September 2026)",
+        "publisher": "Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "",
+        "relevance": "Archived copy; the file downloaded from it on 1 January 2027 is byte-for-byte the same as the institute's current file."
+      },
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/202609290.html",
+        "title": "研究活動上の不正行為に関する調査結果について",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "令和8年9月29日",
+        "relevance": "The institute's announcement page, dated 29 September 2026 (Reiwa 8)."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/10/19/joseph-raj-xavier-national-institute-materials-science-saveetha-retractions-extensive-manipulation/",
+        "title": "Japanese institute finds materials researcher with 41 retractions guilty of ‘extensive’ manipulation",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-10-19",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "“Based on these findings, it was concluded that specific acts of misconduct were committed intentionally,” the report states.",
+        "relevance": "English translation of the finding, the current affiliation, publishers' statements, and that the case was raised by Haklak Rockbill."
+      },
+      {
+        "url": "https://link.springer.com/article/10.1134/S207020512606002X",
+        "title": "Retraction Note: Galvanic Corrosion Behaviour of Iron Coupled to Aluminium in NaCl Solution by Scanning Eectrochemical Microscopy",
+        "publisher": "Protection of Metals and Physical Chemistry of Surfaces (Pleiades Publishing / Springer)",
+        "kind": "official",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "The authors have been unable to sufficiently address these concerns and provide raw data. The Editor-in-Chief therefore no longer has confidence in the presented data.",
+        "relevance": "Retraction of paper 3 (doi 10.1134/S2070205116030242); read with headless Chromium after a JavaScript challenge to plain requests. The note cites the Journal of Industrial and Engineering Chemistry and Journal of Materials Engineering and Performance papers, both among the seven, as the other articles with highly similar figures."
+      },
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+        "title": "Same report: the researchers found to have taken part",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "「不正行為に関与した者」として認定した研究者 Joseph Raj Xavier（ジョセフ・ラジ・ザビエル）",
+        "relevance": "The report names Xavier in its own words as the researcher found to have been involved in the misconduct (papers 2 to 8). It is not anonymised."
+      },
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+        "title": "Same report: one paper cleared, fabrication and falsification found in seven",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "1 報（論文 1）については不正行為は確認されなかったが、他の 7 報で特定不正行為（捏造・改ざん）等を認定した。",
+        "relevance": "Meaning: no misconduct was confirmed in one paper (paper 1, ISIJ International 2014, doi 10.2355/isijinternational.54.693 by Crossref title match), while specified misconduct (fabrication, falsification) was found in the other seven."
+      },
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+        "title": "Same report: Nishimura's responsibility and the co-authorship added without permission",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "論文 3～8 については、Xavier 氏が当機構を退職した後に、無断で西村氏を共著者に加えて投稿したものであることが確認された。",
+        "relevance": "Meaning: for papers 3 to 8 it was confirmed that Xavier submitted them after leaving the institute, adding Nishimura as co-author without permission. The report goes on to hold Nishimura responsible as Xavier's superior and corresponding author of paper 2, without finding he took part."
+      },
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/flce2o0000008e7x-att/202609290.pdf",
+        "title": "Same report: Xavier's answers to the committee",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "根拠となる研究データ等の提出を拒み続けながら不正行為に関与したことを認めず",
+        "relevance": "Meaning: while continuing to refuse to submit the underlying research data, he did not admit involvement in the misconduct. The report adds that he stopped replying after being told an interview would be held."
+      },
+      {
+        "url": "https://www.nims.go.jp/news/2026/09/202609290.html",
+        "title": "研究活動上の不正行為に関する調査結果について (announcement text)",
+        "publisher": "National Institute for Materials Science",
+        "kind": "official",
+        "published_at": "2026-09-29",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "このたび、当機構元職員による研究活動における不正行為（捏造、改ざん、自己盗用）を認定しましたので",
+        "relevance": "The institute's announcement names the kinds of misconduct found: fabrication, falsification and self-plagiarism, by a former staff member."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/10/19/joseph-raj-xavier-national-institute-materials-science-saveetha-retractions-extensive-manipulation/",
+        "title": "Retraction Watch: investigation found fabrication and falsification in seven papers",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-10-19",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "An investigation by a national research institute in Japan has concluded one of its former researchers fabricated and falsified figures in seven papers.",
+        "relevance": "Independent English reading of the report's finding. Retraction Watch spells the group leader's name 'Toshiya Nishimura'; the report gives only 西村俊弥."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/10/19/joseph-raj-xavier-national-institute-materials-science-saveetha-retractions-extensive-manipulation/",
+        "title": "Retraction Watch: no answer from Xavier",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-10-19",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "Repeated emails to his Saveetha and multiple personal email addresses went unanswered.",
+        "relevance": "No reply from Xavier to the outlet."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/10/19/joseph-raj-xavier-national-institute-materials-science-saveetha-retractions-extensive-manipulation/",
+        "title": "Retraction Watch: publishers' statements",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-10-19",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "An Elsevier spokesperson said the publisher is “aware of the issues raised regarding this author” and that the case is under investigation.",
+        "relevance": "Elsevier's reply; the same article quotes Springer Nature's head of research integrity saying investigations are ongoing, and says MedCrave did not respond."
+      },
+      {
+        "url": "https://link.springer.com/article/10.1134/S207020512606002X",
+        "title": "Retraction note: no contact with Xavier, no reply from Nishimura",
+        "publisher": "Protection of Metals and Physical Chemistry of Surfaces (Pleiades Publishing / Springer)",
+        "kind": "official",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "The Publisher was not able to contact Joseph Raj Xavier about this retraction, and T. Nishimura has not responded to any correspondence from the editor or publisher about this retraction.",
+        "relevance": "The authors' response to the retraction, as the journal reports it."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1016/j.jiec.2016.07.020",
+        "title": "Crossref record: Journal of Industrial and Engineering Chemistry paper (paper 5 in the report)",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "RETRACTED: Studies on galvanic corrosion of iron–magnesium couple by scanning electrochemical microscopy in 0.1M NaCl solution",
+        "relevance": "The publisher's metadata marks the paper retracted. The update date it gives (25 September 2016) looks like the original publication date, so the retraction date is not established; the ScienceDirect page answered with a captcha."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1134/S2070205116030242",
+        "title": "Crossref record: Protection of Metals and Physical Chemistry of Surfaces paper (paper 3)",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "RETRACTED ARTICLE: Galvanic corrosion behaviour of iron coupled to aluminium in NaCl solution by scanning eectrochemical microscopy",
+        "relevance": "Crossref lists the retraction note 10.1134/s207020512606002x of 17 December 2026. Crossref records for 10.1016/s1452-3981(23)07913-0, 10.1007/s11665-015-1861-y, 10.1007/s11668-016-0102-5, 10.1007/s11998-016-9856-7 and 10.15406/ipcse.2017.02.00028 show no retraction, correction or concern notice as of 1 January 2027, and the three Springer article pages show none."
+      }
+    ],
+    "open_questions": [
+      "The report lists the papers by title, journal and date, without DOIs. The seven DOIs were matched to its titles on Crossref and all seven titles and journals agree: paper 2 10.1016/s1452-3981(23)07913-0 (Int. J. Electrochem. Sci., 2014), paper 3 10.1134/S2070205116030242 (retracted 17 December 2026), paper 4 10.1007/s11665-015-1861-y, paper 5 10.1016/j.jiec.2016.07.020 (marked retracted; date not established), paper 6 10.1007/s11668-016-0102-5, paper 7 10.1007/s11998-016-9856-7, paper 8 10.15406/ipcse.2017.02.00028. Crossref lists only X Joseph Raj as author of paper 8, while the report lists Nishimura too.",
+      "The PubPeer comments were not read: PubPeer answered with a bot challenge to plain requests and to headless Chromium on 1 January 2027. Who first made the claim, when, and with what evidence is not on record here; claim_quote and claimed_at are empty.",
+      "The DOI of the MedCrave paper (International Journal of Petrochemical Science & Engineering) led to a 'Page Not Found' page on 1 January 2027; whether it was withdrawn or moved is not known, and the Internet Archive answered HTTP 429.",
+      "The report gives the group leader's name only in Japanese (西村俊弥); Retraction Watch writes 'Toshiya Nishimura', while the report's own byline for paper 1 reads 'Toshiyasu Nishimura'. The record uses 'Nishimura' alone.",
+      "Whether AI tools were used to find the reused figures is not stated in the sources read.",
+      "The report is in Japanese; the English meanings in the relevance notes are ours. Retraction Watch's English quotations of the report were read, its full translation was not.",
+      "No statement by Xavier in his own words has been found.",
+      "What his current institution has done with the institute's report is not known; Retraction Watch says the institute did not confirm that Saveetha was that institution."
+    ],
+    "reviewed_at": "2027-01-01T14:00:02Z"
+  },
+  {
+    "slug": "ng-2022-scitranslmed-s2-vaccine",
+    "title": "COVID-19 S2 vaccine paper (Science Translational Medicine, 2022): retracted after a Francis Crick Institute investigation found data falsification and fabrication",
+    "scope": "paper",
+    "paper": {
+      "title": "SARS-CoV-2 S2–targeted vaccination elicits broadly neutralizing antibodies",
+      "authors": [
+        "Kevin W. Ng",
+        "Nikhil Faulkner",
+        "Katja Finsterbusch",
+        "Mary Wu",
+        "George Kassiotis"
+      ],
+      "journal": "Science Translational Medicine",
+      "publisher": "American Association for the Advancement of Science",
+      "year": 2022,
+      "doi": "10.1126/scitranslmed.abn3715",
+      "url": "https://doi.org/10.1126/scitranslmed.abn3715"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "The Francis Crick Institute",
+      "Imperial College London",
+      "Osaka University",
+      "University College London"
+    ],
+    "field": "immunology (COVID-19 vaccines)",
+    "claim": "A Francis Crick Institute investigation found that data entries in Figures 2B and 2C had been altered and that most representative images in Supplementary Figure 6B do not show the viruses named in the legend; it found co-first author Kevin Ng responsible. No public claim before the finding was found.",
+    "claim_quote": null,
+    "claimed_by": "The Francis Crick Institute (second internal investigation, opened in 2026 after its finding on a 2023 Nature paper by the same first author); no earlier public claimant found",
+    "claimed_at": null,
+    "claim_url": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news",
+    "method": "Institutional investigation of the papers Kevin Ng co-authored at the Crick; details of method not published",
+    "ai_assisted": false,
+    "evidence_offered": "The Crick statement lists the altered data entries (Figures 2B, 2C) and the mislabelled images (Supplementary Figure 6B). The investigation report itself has not been published.",
+    "status": "proven",
+    "status_basis": "The Francis Crick Institute's investigation found data falsification and fabrication in the paper and states that co-first author Kevin Ng admitted it and takes sole responsibility.",
+    "status_basis_quote": "However, the investigation found evidence of data falsification and fabrication in PMID: 35895836, Science Translational Medicine (2022), namely:",
+    "status_basis_source": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news",
+    "status_changed_at": "2026-10-14",
+    "status_limits": "The finding names Kevin Ng only; the Crick states there was no evidence of malpractice by any other author, including the corresponding author and lab head George Kassiotis. The same investigation of Ng's other Crick papers found no evidence of fabrication or inappropriate manipulation in them.",
+    "paper_status": "retracted",
+    "response": "The Crick states that Ng admitted the fabrication and falsification and takes sole responsibility, and that the corresponding author agreed to the retraction. No statement from Ng himself has been found; Retraction Watch could not reach him. A journal spokesperson told Retraction Watch that the Crick asked for the retraction on 8 September 2026 and named no other papers.",
+    "response_quote": "Co-first-author KN has admitted and takes sole responsibility for the data fabrication and falsification.",
+    "response_source": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news",
+    "summary": "The paper, from George Kassiotis's Retroviral Immunology laboratory at the Francis Crick Institute, reported that vaccination targeting the S2 subunit of the SARS-CoV-2 spike elicited broadly neutralizing antibodies in mice. After finding in 2025 that Kevin Ng was responsible for manipulated data in a 2023 Nature paper, the Crick opened a second investigation of the other papers he co-authored there. It found data falsification and fabrication in this paper: altered data entries in Figures 2B and 2C, and images in Supplementary Figure 6B that mostly do not show the viruses stated. The Crick says Ng admitted and takes sole responsibility, and found no evidence of malpractice by any other author. Science Translational Medicine retracted the paper on 14 October 2026. The Nature paper (10.1038/s41586-023-05771-9) was retracted on 14 January 2026; its notice says cell binding data were manipulated and that Ng was responsible, and the Crick's later statement calls that finding falsification and fabrication.",
+    "timeline": [
+      {
+        "at": "2022-07-27",
+        "event": "Paper published in Science Translational Medicine.",
+        "source": "https://api.crossref.org/works/10.1126/scitranslmed.abn3715"
+      },
+      {
+        "at": "2023-04-12",
+        "event": "Nature publishes 'Antibodies against endogenous retroviruses promote lung cancer immunotherapy' (10.1038/s41586-023-05771-9), with Ng as co-first author.",
+        "source": "https://www.nature.com/articles/s41586-026-10104-7"
+      },
+      {
+        "at": "2025",
+        "event": "A Crick Screening Committee investigates the Nature paper and finds Ng responsible for manipulated data; the Crick's annual statement records a falsification allegation upheld in full.",
+        "source": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/statement-on-research-integrity-2025"
+      },
+      {
+        "at": "2025-11-21",
+        "event": "Nature posts an editorial note of concern on the Nature paper after the Crick contacts the journal.",
+        "source": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/statement-on-research-integrity-2025"
+      },
+      {
+        "at": "2026-01-14",
+        "event": "Nature retracts the Nature paper; the notice says the Crick's investigation found Ng responsible for the manipulated analyses and that the authors retracted it.",
+        "source": "https://www.nature.com/articles/s41586-026-10104-7"
+      },
+      {
+        "at": "2026",
+        "event": "The Crick opens a second investigation of the other papers Ng co-authored there; it finds falsification and fabrication in this paper only.",
+        "source": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news"
+      },
+      {
+        "at": "2026-09-08",
+        "event": "The Crick asks Science Translational Medicine to retract the paper, according to a journal spokesperson quoted by Retraction Watch.",
+        "source": "https://retractionwatch.com/2026/10/14/former-crick-ph-d-student-loses-covid-vaccine-paper-for-fabrication/"
+      },
+      {
+        "at": "2026-10-14",
+        "event": "Science Translational Medicine retracts the paper (notice 10.1126/scitranslmed.aem5154, signed by Valda Vinson and Orla Smith).",
+        "source": "https://api.crossref.org/works/10.1126/scitranslmed.aem5154"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news",
+        "title": "2026 research integrity news",
+        "publisher": "The Francis Crick Institute",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "The representative images presented in Supplementary Figure 6B in most cases do not represent the viruses stated in the Figure legend.",
+        "relevance": "The institution's own finding on this paper, with the admission and the clearing of other authors. The page carries no date."
+      },
+      {
+        "url": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news",
+        "title": "2026 research integrity news",
+        "publisher": "The Francis Crick Institute",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "There was no evidence of malpractice by any other authors of the paper.",
+        "relevance": "Whom the finding clears."
+      },
+      {
+        "url": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news",
+        "title": "2026 research integrity news",
+        "publisher": "The Francis Crick Institute",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "The investigation found evidence of falsification and fabrication, and that co-first author Kevin Ng (KN) was responsible.",
+        "relevance": "The Crick's description of its 2025 finding on the Nature paper (PMID 37046094)."
+      },
+      {
+        "url": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/2026-research-integrity-news",
+        "title": "2026 research integrity news",
+        "publisher": "The Francis Crick Institute",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "With one exception, the investigation found no evidence of data fabrication or inappropriate manipulation for these papers.",
+        "relevance": "Scope of the second investigation: Ng's other Crick papers."
+      },
+      {
+        "url": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/statement-on-research-integrity-2025",
+        "title": "Statement on research integrity 2025 (section '2025 research integrity news')",
+        "publisher": "The Francis Crick Institute",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "The Francis Crick Institute's investigation found that co-first author Kevin Ng was responsible for this. There was no evidence of malpractice by other authors.",
+        "relevance": "The 2025 finding on the Nature paper; the Nature notice's link to '2025-research-integrity-news' now redirects here."
+      },
+      {
+        "url": "https://www.crick.ac.uk/about-us/our-approach-to-science/research-integrity/statement-on-research-integrity-2025",
+        "title": "Statement on research integrity 2025",
+        "publisher": "The Francis Crick Institute",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "The Crick contacted the journal, who issued an editorial note of concern (21st November 2025), followed by a retraction.",
+        "relevance": "Date of Nature's editorial note."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-026-10104-7",
+        "title": "Retraction Note: Antibodies against endogenous retroviruses promote lung cancer immunotherapy",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-01-14",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "The Francis Crick Institute’s investigation found that co-first author Kevin Ng was responsible for these analyses.",
+        "relevance": "Nature's notice on the other paper; it says 'manipulated' and does not itself use the words fabrication or falsification."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-026-10104-7",
+        "title": "Retraction Note: Antibodies against endogenous retroviruses promote lung cancer immunotherapy",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2026-01-14",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "The A549 cell binding data in Fig. 5c are manipulated and could not be reproduced.",
+        "relevance": "What the Nature notice found."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1126/scitranslmed.abn3715",
+        "title": "Crossref record for the paper",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2022-07-27",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "RETRACTED: SARS-CoV-2 S2–targeted vaccination elicits broadly neutralizing antibodies",
+        "relevance": "Current status: retracted, updated by notice 10.1126/scitranslmed.aem5154 on 2026-10-14. Authors and affiliations also from Europe PMC (PMID 35895836)."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1126/scitranslmed.aem5154",
+        "title": "Crossref record for the retraction notice",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-10-14",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "Retraction of the Research Article “SARS-CoV-2 S2–targeted vaccination elicits broadly neutralizing antibodies”",
+        "relevance": "The notice exists and is dated 14 October 2026; Crossref, Europe PMC and PubMed (PMID 42873900) carry no text of it."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/10/14/former-crick-ph-d-student-loses-covid-vaccine-paper-for-fabrication/",
+        "title": "Former Crick Ph.D. student loses COVID vaccine paper for fabrication",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-10-14",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "lead author Kevin Ng, formerly a Ph.D. student at the Francis Crick Institute in London, was responsible for fabricated data in one of the figures and falsifying images in another.",
+        "relevance": "Retraction Watch's account of the journal's notice, which we could not read."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/10/14/former-crick-ph-d-student-loses-covid-vaccine-paper-for-fabrication/",
+        "title": "Former Crick Ph.D. student loses COVID vaccine paper for fabrication",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-10-14",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "A spokesperson for Science Translational Medicine told us the Crick sent them a request to retract the paper on September 8.",
+        "relevance": "The journal's account, and its statement that no other Science-journal papers by Ng are under investigation."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/10/14/former-crick-ph-d-student-loses-covid-vaccine-paper-for-fabrication/",
+        "title": "Former Crick Ph.D. student loses COVID vaccine paper for fabrication",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-10-14",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "We were unable to find current contact information for Ng, and messages sent to his Instagram account went unanswered.",
+        "relevance": "No response from Ng."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/01/14/nature-retraction-francis-crick-institute-data-manipulation-phd-student/",
+        "title": "Nature retracts paper for data manipulation by Ph.D. student",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-01-14",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "The corresponding authors on the article — Kassiotis, Charles Swanton, and Julian Downward, all affiliated with the Crick Institute — agreed with the retraction, according to the statement",
+        "relevance": "The Nature paper's corresponding authors agreed to its retraction."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41586-022-04888-7",
+        "title": "GREM1 is required to maintain cellular heterogeneity in pancreatic cancer",
+        "publisher": "Nature (Springer Nature)",
+        "kind": "official",
+        "published_at": "2022",
+        "retrieved_at": "2027-01-01T13:44:00Z",
+        "quote": "Readers are alerted that concerns have been raised regarding the reliability of data presented in this article.",
+        "relevance": "Editor's note of 29 September 2026 on another paper Retraction Watch says Ng co-authored, after PubPeer comments; no ruling. Not part of this record's status."
+      }
+    ],
+    "open_questions": [
+      "The Science Translational Medicine retraction notice itself was not read: science.org answered with a Cloudflare bot challenge, the Internet Archive has no copy, and Crossref, Europe PMC and PubMed carry no text of it. Its wording is known only from Retraction Watch; the status rests on the Crick's own statement.",
+      "The Crick's 2026 statement carries no date; when it was posted is not known.",
+      "The Crick's investigation reports have not been published; Retraction Watch says the Crick did not answer its request for the full report.",
+      "No statement from Kevin Ng himself has been found; his admission is known only from the Crick's statement.",
+      "PubPeer's API lists one comment on this paper, dated 15 October 2026, after the retraction; no public claim before the Crick's finding was found.",
+      "Nature posted an editor's note on 29 September 2026 on a 2022 Nature paper (10.1038/s41586-022-04888-7) that Retraction Watch says Ng co-authored; the outcome of that inquiry is not known."
+    ],
+    "reviewed_at": "2027-01-01T14:00:02Z"
+  },
+  {
+    "slug": "liu-2024-natcommun-dropblot",
+    "title": "Single-cell western blotting paper in Nature Communications: random values used as plotting positions for vimentin-negative cells",
+    "scope": "paper",
+    "paper": {
+      "title": "DropBlot: single-cell western blotting of chemically fixed cancer cells",
+      "authors": [
+        "Yang Liu",
+        "Amy E. Herr"
+      ],
+      "journal": "Nature Communications",
+      "publisher": "Springer Nature",
+      "year": 2024,
+      "doi": "10.1038/s41467-024-50046-0",
+      "url": "https://doi.org/10.1038/s41467-024-50046-0"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of California, Berkeley",
+      "University of Georgia",
+      "Chan Zuckerberg Biohub San Francisco"
+    ],
+    "field": "bioengineering (single-cell protein analysis)",
+    "claim": "Both vimentin intensity columns behind the scatter plot in Figure 7f (457 cells from one patient sample) are reproduced by MATLAB’s random-number function, and every plotted dot sits where those values place it.",
+    "claim_quote": "MATLAB's rand() reproduces both columns in the source data: all 457 values of the first measure and 455 of the 457 values of the second, spread evenly between about 0.1 and 10.",
+    "claimed_by": "Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/",
+    "method": "An automated scan compared published source data with the output of common random-number generators started from common seeds. Blacklight describes its tooling as AI-powered.",
+    "ai_assisted": true,
+    "evidence_offered": "A match between the two vimentin columns of the Figure 7f source data and MATLAB rand() draws; Blacklight’s recipe page now gives code that reproduces all 914 values, with two constants fitted to the data.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": null,
+    "paper_status": "published",
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "summary": "Blacklight listed this 2024 paper on 10 December 2026, saying that both vimentin columns behind Figure 7f match MATLAB’s random-number output. Between 17 and 20 December it added a note of its own to the entry: the random values are plotting positions for cells classed as vimentin-negative, and they do not affect any reported numbers or conclusions. The same note says the paper does not describe the use of random positions and that the source data present them as measured intensities. The paper is still on Blacklight’s list. No reply from the authors or the journal was found, and the paper carries no notice.",
+    "timeline": [
+      {
+        "at": "2024-07-13",
+        "event": "Paper published in Nature Communications.",
+        "source": "https://www.nature.com/articles/s41467-024-50046-0"
+      },
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight listed the paper.",
+        "source": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "In the copy archived early on 17 December the entry is unchanged and has no note.",
+        "source": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-20",
+        "event": "In the copy archived on 20 December the entry carries Blacklight’s note that the values are plotting positions and do not affect reported numbers; the count for the second column now reads all 457 values.",
+        "source": "https://web.archive.org/web/20261220144226/https://blacklight.science/posts/papers-report-rng-data/"
+      },
+      {
+        "at": "2026-12-20",
+        "event": "Joe Bak-Coleman, a critic of Blacklight’s list, writes that the paper used simulated data for visualization, not analysis.",
+        "source": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/"
+      },
+      {
+        "at": "2027-01-01",
+        "event": "Blacklight’s list and its recipe page for the paper, read today, still list it with the note.",
+        "source": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC11246512/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://web.archive.org/web/20261211000031/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "MATLAB's rand() reproduces both columns in the source data: all 457 values of the first measure and 455 of the 457 values of the second, spread evenly between about 0.1 and 10.",
+        "relevance": "The first version of the claim."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC11246512/",
+        "title": "Both vimentin columns in Fig. 7f come from MATLAB's rand()",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "The randomly generated values are plotting positions for cells classified as vimentin-negative, which the figure groups in a \"Background\" box on logarithmic axes.",
+        "relevance": "Blacklight’s own note on the entry (in italics on its list)."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC11246512/",
+        "title": "Both vimentin columns in Fig. 7f come from MATLAB's rand()",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "so the random positions do not affect any reported numbers or conclusions. However, the use of random positions is not described in the paper, and the Source Data present them as measured intensities.",
+        "relevance": "Blacklight’s account of what the values do and do not affect. It does not withdraw the entry, call it an error or mention the authors."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "We don’t know how these numbers came to be in each paper, and we make no claims about intent.",
+        "relevance": "The audit group’s own caveat, which covers every paper on its list. The paper is still listed on this page, with the note."
+      },
+      {
+        "url": "https://web.archive.org/web/20261217002647/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "2026-12-16: Added author responses (italics)",
+        "relevance": "This copy’s latest change log entry; the DropBlot entry here has no note yet."
+      },
+      {
+        "url": "https://web.archive.org/web/20261220144226/https://blacklight.science/posts/papers-report-rng-data/",
+        "title": "Hundreds of papers report randomly generated numbers as data (archived copy)",
+        "publisher": "Blacklight Science, via the Internet Archive",
+        "kind": "archive",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "2026-12-17: Updated entries with later checks, corrected entries (italics)",
+        "relevance": "Dates the note to 17 or 18 December; the change log does not name the paper."
+      },
+      {
+        "url": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+        "title": "What Blacklights Reveal",
+        "publisher": "Joe Bak-Coleman",
+        "kind": "claim",
+        "published_at": "2026-12-20",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "contains another figure with simulated data used for visualization but not analysis.",
+        "relevance": "A critic’s view of the same case."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41467-024-50046-0",
+        "title": "DropBlot: single-cell western blotting of chemically fixed cancer cells",
+        "publisher": "Nature Communications",
+        "kind": "official",
+        "published_at": "2024-07-13",
+        "retrieved_at": "2027-01-01T13:50:00Z",
+        "quote": "DropBlot: single-cell western blotting of chemically fixed cancer cells",
+        "relevance": "The paper’s page, read today: no correction, editor’s note or other notice. Crossref also lists no update to the paper."
+      }
+    ],
+    "open_questions": [
+      "The status stays at “claimed”, as in the similar record li-2022-natcommun-mrna-lnp. Blacklight’s note accepts that the values do not affect reported numbers but keeps the entry on its list and says the source data present the values as measured intensities; it does not call its entry an error or withdraw it, as it did for li-2018-scirep-regret-risk and kim-2026-natcommun-optical-puf, so “disproven” would go further than the record.",
+      "Blacklight’s note does not say whether the authors contacted it. No statement by the authors or the journal was found.",
+      "The note is dated only from the change log and two archived copies (after early 17 December, before 20 December)."
+    ],
+    "reviewed_at": "2027-01-01T14:00:02Z"
+  },
+  {
+    "slug": "poultsci-2024-2025-broiler-feed-tables",
+    "title": "Three broiler-feed papers in Poultry Science retracted after the editor found identical and overlapping values in their tables",
+    "scope": "set",
+    "paper": null,
+    "papers_count": 3,
+    "papers_list_url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+    "institutions": [
+      "United Arab Emirates University",
+      "Zagazig University",
+      "National Research Centre (Egypt)",
+      "King Saud University"
+    ],
+    "field": "animal nutrition (poultry)",
+    "claim": "Concerns sent to Poultry Science after publication said the data in three papers on herbal growth promoters for broiler chickens were duplicated or fabricated: two of the papers, presented as separate studies, report dozens of identical values, and a third reports kidney-function data that overlap with a table in a 2020 paper in another journal.",
+    "claim_quote": "Post-publication, concerns were received by the Journal pertaining to data duplication and fabrication in the above-named article and in an earlier article published in the Journal",
+    "claimed_by": "Not named: concerns received by Poultry Science after publication, by the retraction notices’ account",
+    "claimed_at": null,
+    "claim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590077/",
+    "method": "Comparison of the values in the papers’ tables with each other and with an earlier paper; the notices do not say how the concerns were found.",
+    "ai_assisted": false,
+    "evidence_offered": "Not public beyond the retraction notices, which give the journal editor’s findings: 34 identical values for one treatment group and 29 for the control groups across two of the papers, and overlap between a kidney-function table and a table in a 2020 paper.",
+    "status": "likely",
+    "status_basis": "Poultry Science retracted all three papers in September 2026 at the Editor-in-Chief’s request after the editor confirmed identical or overlapping values, found the corresponding author’s response insufficient and lost confidence in the findings; the notices make no finding on how the values came about.",
+    "status_basis_quote": "The corresponding author responded to the Journal Editor but the response was not sufficient to address the concerns raised. The Editor has, therefore, lost confidence in the findings and the integrity of the article and has decided to retract it.",
+    "status_basis_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590077/",
+    "status_changed_at": "2026-09-12",
+    "status_limits": "The notices repeat the concern of fabrication but do not find fabrication or falsification, and name no one as responsible; they refer only to “the corresponding author”, and two of the three papers list more than one corresponding author. Other papers by the same researchers reported by Retraction Watch to be under investigation or under an expression of concern (in the Italian Journal of Animal Science and the Journal of Animal Science), and the 2020 paper the third notice compares with, are not covered by this record.",
+    "paper_status": "retracted",
+    "response": "Ahmed Elolimy, who is listed as a corresponding author on all three papers, told Retraction Watch that he and his co-authors strongly dispute the allegations of data fabrication and disagree with the retractions, that they were not given a fair chance at the journal to have their explanations and data considered, and that he has asked the Poultry Science Association to review the decisions. Co-author Mahmoud Madkour told Retraction Watch that Elolimy’s statement reflects their shared position. The Poultry Science Association and the editor-in-chief did not answer Retraction Watch.",
+    "response_quote": "strongly dispute the allegations of data fabrication and disagree with the decisions to retract our three papers.",
+    "response_source": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+    "summary": "Poultry Science retracted three papers on herbal alternatives to growth promoters in broiler chickens, published between December 2024 and May 2025, in notices dated September 2026. Two notices say the journal received concerns about data duplication and fabrication, and that the editor found 34 identical values for one treatment group and 29 for the control groups across the two papers, along with values that differ where they should be identical. The third notice says the concerns were about data fabrication and that the editor found overlap between a kidney-function table and a table in a 2020 paper in the Italian Journal of Animal Science. In each case the corresponding author’s response was judged insufficient and the editor lost confidence in the findings. The notices do not find fabrication or name anyone as responsible. Ahmed Elolimy, who is listed as a corresponding author on all three papers, told Retraction Watch that the authors strongly dispute the allegations of data fabrication.",
+    "timeline": [
+      {
+        "at": "2024-12",
+        "event": "“Impacts of dietary different levels of thyme leave powder as a natural growth promoter…” published in Poultry Science 103(12), article 104396.",
+        "source": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/"
+      },
+      {
+        "at": "2025-02",
+        "event": "“Optimizing broiler performance, carcass traits, and health: evaluating thyme and/or garlic powders…” published in Poultry Science 104(2), article 104689.",
+        "source": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/"
+      },
+      {
+        "at": "2025-05",
+        "event": "“Effects of lactic acid and herbal blend as antibiotic alternatives…” published in Poultry Science 104(5), article 105050.",
+        "source": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/"
+      },
+      {
+        "at": "2026-09-12",
+        "event": "Poultry Science posts retraction notices for all three papers (doi:10.1016/j.psj.2026.107588, 107587 and 107589; issue 105(11), November 2026).",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590077/"
+      },
+      {
+        "at": "2026-12-08",
+        "event": "Retraction Watch reports the retractions, the corresponding author’s dispute, and investigations of other papers by the same researchers at other publishers.",
+        "source": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590077/",
+        "title": "Retraction Notice to “Impacts of dietary different levels of thyme leave powder as a natural growth promoter on growth performance, carcass characteristics, and blood indices of broilers” [Poultry Science 103 (2024) 104396]",
+        "publisher": "Poultry Science (Elsevier), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-09-12",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "Tables 3-7 in the above-named article contain identical values with tables 3-5 in the earlier article. Specifically, 34 numerical values for the \"2% TP\" / \"TLP 2\" groups are identical. Additionally, 29 numerical values for the control groups in the two articles are identical.",
+        "relevance": "The editor’s finding for the first two papers. Read on PubMed Central; ScienceDirect answered with a bot challenge."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590077/",
+        "title": "Retraction Notice to “Impacts of dietary different levels of thyme leave powder…” [Poultry Science 103 (2024) 104396]",
+        "publisher": "Poultry Science (Elsevier), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-09-12",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "The Editor has, therefore, lost confidence in the findings and the integrity of the article and has decided to retract it.",
+        "relevance": "The reason for the retraction; the notice makes no finding on intent."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13589118/",
+        "title": "Retraction notice to “Optimizing broiler performance, carcass traits, and health: evaluating thyme and/or garlic powders as natural growth promoters in antibiotic-free diets” [Poultry Science 104 (2025) 104689]",
+        "publisher": "Poultry Science (Elsevier), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-09-12",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "Tables 3-5 in the above-named article and tables 3-7 in the second article show that 8 numerical values in the control groups (IGY, SOD, MDA, TG, HDL, VLDL, Feed conversion ratio in 31-38 d, and Feed conversion ratio in 1-38 d) are different when they should be identical.",
+        "relevance": "The matching notice for the second paper, with the same findings."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590093/",
+        "title": "Retraction notice to “Effects of lactic acid and herbal blend as antibiotic alternatives on growth, carcass traits, blood chemistry, and microbial load in broiler chickens” [Poultry Science 104 (2025) 105050]",
+        "publisher": "Poultry Science (Elsevier), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-09-12",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "Post-publication, concerns were received by the Journal pertaining to data fabrication. The Journal Editor investigated the concerns and concluded that there is overlap between the data presented in table 4, which represents data from kidney function tests, and data presented in table 5 of the following publication",
+        "relevance": "The notice for the third paper; the earlier publication is a 2020 paper in the Italian Journal of Animal Science."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+        "title": "Animal nutrition researcher loses three papers for manipulation, with more under investigation",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "strongly dispute the allegations of data fabrication and disagree with the decisions to retract our three papers.",
+        "relevance": "The corresponding author’s reply, given to Retraction Watch."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+        "title": "Animal nutrition researcher loses three papers for manipulation, with more under investigation",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "Our primary concern is that we were not afforded an adequate opportunity for a fair, transparent, and independent scientific investigation at the journal level, including substantive consideration of our scientific explanations, official reports, and the underlying data,",
+        "relevance": "Elolimy on the journal’s process."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+        "title": "Animal nutrition researcher loses three papers for manipulation, with more under investigation",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "Ahmed Elolimy , an animal nutrition researcher at United Arab Emirates University in Al Ain, is corresponding author on the Poultry Science papers.",
+        "relevance": "Identifies the corresponding author the notices refer to. Retraction Watch also names Elwy Ashour (Zagazig University) and Ayman Swelum as authors on all three papers and Mahmoud Madkour (National Research Centre, Egypt) on two."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+        "title": "Animal nutrition researcher loses three papers for manipulation, with more under investigation",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "He told us Elolimy’s statement “accurately reflects our shared collective position regarding these matters.”",
+        "relevance": "Co-author Mahmoud Madkour’s reply."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+        "title": "Animal nutrition researcher loses three papers for manipulation, with more under investigation",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2027-01-01T13:55:00Z",
+        "quote": "Two others in Journal of Animal Science , published by Oxford University Press, currently have expressions of concern about issues involving the “integrity and reliability of aspects of the work reported in this paper,” according to the May notices .",
+        "relevance": "Other papers by the same researchers, not covered by this record. Retraction Watch also reports a 2020 Italian Journal of Animal Science paper by Elolimy as “under investigation”."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11567014/",
+        "title": "Retracted paper, doi:10.1016/j.psj.2024.104396",
+        "publisher": "Poultry Science (Elsevier), via PubMed Central",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:57:47Z",
+        "quote": "This article has been retracted. See Poult Sci. 2026 Sep 12;105(11):107588",
+        "relevance": "The December 2024 paper as held by PubMed Central (first author Salma E. Deeb). Its author notes list Ahmed A. Elolimy as 'Co-corresponding author'."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11733046/",
+        "title": "Retracted paper, doi:10.1016/j.psj.2024.104689",
+        "publisher": "Poultry Science (Elsevier), via PubMed Central",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:57:47Z",
+        "quote": "This article has been retracted. See Poult Sci. 2026 Sep 12;105(11):107587",
+        "relevance": "The February 2025 paper as held by PubMed Central (first author Elwy A. Ashour). Its author notes list one corresponding author, Ahmed A. Elolimy."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11979515/",
+        "title": "Retracted paper, doi:10.1016/j.psj.2025.105050",
+        "publisher": "Poultry Science (Elsevier), via PubMed Central",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:57:47Z",
+        "quote": "This article has been retracted. See Poult Sci. 2026 Sep 12;105(11):107589",
+        "relevance": "The May 2025 paper as held by PubMed Central (first author Elwy A. Ashour). Its author notes list two corresponding authors, Ahmed A. Elolimy and Ayman A. Swelum."
+      }
+    ],
+    "open_questions": [
+      "Who raised the concerns, and whether they were first posted in public (for example on PubPeer), is not stated in the notices. PubPeer answered our search with a bot challenge.",
+      "The notices name no one as responsible and do not find fabrication or falsification. No institution is known to have investigated.",
+      "The notices speak of “the corresponding author” without a name. The papers as held by PubMed Central list Ahmed A. Elolimy as a corresponding author on all three: as co-corresponding author on the December 2024 paper, alone on the February 2025 paper, and with Ayman A. Swelum on the May 2025 paper. Which corresponding author answered the editor for each paper is not stated.",
+      "Retraction Watch gives Ayman Swelum’s affiliation as King Faisal University; the notices list King Saud University. The record uses the notices’ affiliations.",
+      "The Poultry Science Association has not said whether it will review the retractions, as Elolimy says he asked it to.",
+      "The retraction notices were read on PubMed Central; ScienceDirect answered with a bot challenge."
+    ],
+    "reviewed_at": "2027-01-01T14:00:02Z"
+  }
+]

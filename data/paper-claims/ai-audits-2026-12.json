@@ -174,7 +174,7 @@
     "response": "Ars Technica reported that around twenty authors had replied to Elton saying the data was included as an innocent mistake. One listed paper has been retracted.",
     "response_quote": "So far, around twenty authors have responded to Elton saying the data was included as an innocent mistake.",
     "response_source": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-    "summary": "Dan Elton of the Metascience Observatory released 380 papers on 10 December 2026, 147 of them also on Blacklight’s list. He said about 30 had been reviewed in detail by a person at that point. On 31 December the project page still listed 513 papers. The group's overview page gave 564 published findings, 47 of them reviewed by a person, and 606 papers that had passed its AI screening; it also listed two findings removed because their chance of a false match was not low enough. The overview page estimates the AI screening to be over 97% accurate and says mistakes are possible. Each finding page says nothing shown is intended as an accusation of misconduct. The overview page counts one retraction and no expressions of concern.",
+    "summary": "Dan Elton of the Metascience Observatory released 380 papers on 10 December 2026, 147 of them also on Blacklight’s list. He said about 30 had been reviewed in detail by a person at that point. On 1 January 2027 the project page still listed 513 papers. The group's overview page gave 564 published findings, 48 of them reviewed by a person, and 606 papers that had passed its AI screening; it also listed two findings removed because their chance of a false match was not low enough. The overview page estimates the AI screening to be over 97% accurate and says mistakes are possible. Each finding page says nothing shown is intended as an accusation of misconduct. The overview page counts one retraction and no expressions of concern; on 1 January its summary line also showed one erratum, which its own status breakdown on the same page did not, and it does not say which paper that is.",
     "timeline": [
       {
         "at": "2026-12-10",
@@ -194,6 +194,11 @@
       {
         "at": "2026-12-31",
         "event": "Overview page seen with 606 papers passing AI screening (577 on 30 December), 47 findings reviewed by a person (46) and 564 published findings (unchanged). The project list still showed 513 papers. Its data marked 122 papers \"authors responded\", against 64 on 30 December, by our count; the replies are known only from the group.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+      },
+      {
+        "at": "2027-01-01",
+        "event": "Overview page seen with 48 findings reviewed by a person (47 on 31 December) and 564 published findings (unchanged); the project list still showed 513 papers. The summary line reads 'Errata 1' while the status breakdown on the same page reads 'Erratum: 0'; the page does not say which paper. Still one retraction and no expressions of concern.",
         "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
       }
     ],
@@ -307,6 +312,16 @@
         "retrieved_at": "2026-12-31",
         "quote": "Papers with findings (513 papers)",
         "relevance": "Unchanged since 28 December. The per-paper data embedded in the page were compared with the 30 December copy: no paper added or removed; 58 more papers marked \"authors_responded\" and several findings reworded. Saved as claims-logs/mo-proj.html and mo-proj-31.json (extracted), with mo-proj-30.json for 30 December."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "title": "Findings | Scaling Forensic Metascience",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:43:00Z",
+        "quote": "Total published findings 564 Embargoed findings 0 Published reviewed findings 48 PubPeer comments submitted 12 Expressions of concern 0 Errata 1 Retractions 1",
+        "relevance": "The overview page's summary line on 1 January 2027. The status breakdown on the same page reads 'Erratum: 0'."
       }
     ],
     "open_questions": [
@@ -316,7 +331,7 @@
       "Which two findings were removed as statistical false positives? They are withdrawals of a listing by the claimant and would be disproven if either paper gets its own record.",
       "The group marks 122 papers as \"authors responded\" but most pages do not publish the reply. A reply known only from the group changes no status."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T14:00:02Z"
   },
   {
     "slug": "handmer-2026-alzheimers-image-reuse",

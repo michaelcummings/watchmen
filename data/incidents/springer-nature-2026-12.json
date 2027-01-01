@@ -1,6 +1,6 @@
 {
   "slug": "springer-nature-2026-12",
-  "title": "Springer Nature platforms offline from 24 December 2026; nature.com and SpringerLink back on 29 December, submission systems and company sites still down; company cites a cybersecurity incident",
+  "title": "Springer Nature platforms offline from 24 December 2026; nature.com and SpringerLink back on 29 December, submissions, company sites and orders still down; company cites a cybersecurity incident",
   "operator": "Springer Nature",
   "hosts": [
     "www.nature.com",
@@ -49,7 +49,7 @@
   "stated_reason_quote": "Springer Nature uncovered evidence of a cybersecurity incident on December 24th. The Company takes its role as guardian of the scientific record very seriously and took immediate action to protect data by proactively shutting down multiple systems and platforms.",
   "stated_reason_source": "https://www.webdisclosure.com/press-release/springer-nature-ag-co-kgaa-etr-notice-of-cybersecurity-incident-at-springer-nature-BbCfOpSy1uM",
   "reason_basis": "official",
-  "summary": "Springer Nature says it uncovered evidence of a cybersecurity incident on 24 December 2026 and shut down its systems and platforms itself; nature.com, SpringerLink, BMC, EMBO Press and the Snapp submission system were then offline for five days. The reading sites returned on 29 December (from 15:23 UTC by the monitor Notifier's count), and that evening the company said publishing \"will resume this week\" and that an update on new submissions would follow \"in the coming days\"; its information page, revised at 18:50 UTC on 30 December, repeats this, says institutional-subscription access is back, and still gives no date for submissions. When we checked at 13:38 to 13:44 UTC on 31 December, article pages loaded and none of 14 PDF requests returned the 503 notice seen the day before, but Snapp, the Nature manuscript-tracking site, the API, the company websites, the brand pages, springermedizin.de, springerprofessional.de, macmillaneducation.com and Nature Index were still unavailable. Since 31 December the name authorservices.springernature.com does not exist in DNS: the domain's own name server and three public resolvers answer NXDOMAIN, where it had answered normally at 12:07 UTC on 30 December; the company has said nothing about it. Crossref shows one new Springer Nature journal article for 30 December and none by 13:41 UTC on 31 December under the Springer, Nature and BMC prefixes, against 1,878 under the Springer prefix alone on 16 December. The company has still not said what kind of incident it was, whether data was taken or who was responsible, and ransomware.live lists no claim against it.",
+  "summary": "Springer Nature says it uncovered evidence of a cybersecurity incident on 24 December 2026 and shut down its systems and platforms itself; nature.com, SpringerLink, BMC, EMBO Press and the Snapp submission system were then offline for five days. The reading sites returned on 29 December (from 15:23 UTC by the monitor Notifier's count), and the company said publishing \"will resume this week\". Its FAQ, revised at 14:20 GMT on 31 December, says accepted papers at the final-version stage are beginning to be published again, that the submission platforms \"are still unavailable\" with an update due \"in the coming days\", that the cause is still under investigation, and that orders for books, journals and subscriptions will not be fulfilled before mid-January 2027 at the earliest. When we checked at 13:41 to 13:45 UTC on 1 January, nature.com and SpringerLink loaded and open-access PDFs downloaded, but Snapp, the Nature manuscript-tracking site, the API, the company websites, the brand pages, springermedizin.de, springerprofessional.de, macmillaneducation.com and Nature Index were still unavailable, and authorservices.springernature.com still did not exist in DNS. Crossref shows one new Springer Nature journal article for 30 December and none for 31 December or 1 January under the Springer, Nature, BMC and Palgrave prefixes, and the newest Nature research article listed is dated 23 December. The company has still not said what kind of incident it was, whether data was taken or who was responsible, and ransomware.live lists no claim against it.",
   "timeline": [
     {
       "at": "2026-12-10",
@@ -315,6 +315,46 @@
       "at": "2026-12-31T13:48:00Z",
       "event": "No company post after 29 December found on LinkedIn or Bluesky, and no EQS release after 29 December found.",
       "source": "https://www.linkedin.com/company/springernature"
+    },
+    {
+      "at": "2026-12-31T14:20:00Z",
+      "event": "Springer Nature revises its information page again ('Last updated and reviewed 31st December 2026 14:20 GMT'), now a longer FAQ. New answers: accepted papers at the version-of-record stage are 'beginning to' be published again; the submission platforms 'are still unavailable', with an update promised 'in the coming days' by email and social media; the cause is still being investigated; orders for books, journals and subscriptions cannot be processed or fulfilled, and fulfilment 'is not expected to resume before mid-January 2027 at the earliest'; other platforms 'such as springernature.com' are still being restored. A new question asks whether personal information, unpublished manuscripts or peer-review records were accessed or stolen; the answer says only that there is no evidence research data or records were affected.",
+      "source": "https://link.springer.com/information"
+    },
+    {
+      "at": "2027-01-01T13:41:09Z",
+      "event": "No company statement after 29 December found: the newest posts on Springer Nature's Bluesky account and public LinkedIn page are those of 29 December, its investor-relations news list and Webdisclosure's company page show nothing after the 29 December release. The company's X timeline could not be read.",
+      "source": "https://ir.springernature.com/news"
+    },
+    {
+      "at": "2027-01-01T13:41:35Z",
+      "event": "Ransomware.live still lists no claim against Springer Nature, only press coverage.",
+      "source": "https://www.ransomware.live/search?q=springer"
+    },
+    {
+      "at": "2027-01-01T13:42:18Z",
+      "event": "Our check, 13:41 to 13:42 UTC: nature.com and SpringerLink load. Snapp, the Nature submission and manuscript-tracking sites, the API, springernature.com, group.springernature.com, Springer Nature Experiments, springermedizin.de, springerprofessional.de, macmillaneducation.com and Nature Index are still unavailable, and so are the SpringerLink pages that springer.com, biomedcentral.com, springeropen.com, palgrave.com, apress.com and embopress.org redirect to. The support site's banner is unchanged from 31 December.",
+      "source": "https://www.nature.com/"
+    },
+    {
+      "at": "2027-01-01T13:42:31Z",
+      "event": "Our DNS check: the domain's own name server and the Cloudflare, Google and Quad9 resolvers still answer NXDOMAIN for authorservices.springernature.com. The zone's serial number has changed since 31 December (2017583769 then, 2017583775 now), so the zone was edited again; the name was not restored.",
+      "source": "https://authorservices.springernature.com/"
+    },
+    {
+      "at": "2027-01-01T13:42:43Z",
+      "event": "Our PDF test on nature.com: four of five PDFs download as files (three older papers and one registered on 29 December); the fifth, a subscription paper, leads to the article page. None returns the 503 notice of 30 December.",
+      "source": "https://www.nature.com/articles/s41598-019-56847-4.pdf"
+    },
+    {
+      "at": "2027-01-01T13:42:53Z",
+      "event": "The newest items on the Nature research and news listings are still dated 23 December, and on Scientific Reports and Nature Communications 24 December.",
+      "source": "https://www.nature.com/nature/research-articles"
+    },
+    {
+      "at": "2027-01-01T13:43:25Z",
+      "event": "Crossref shows no new journal article under 10.1007, 10.1038, 10.1186 or 10.1057 for 31 December or 1 January (30 December: one, under 10.1007), and no records of any kind deposited under 10.1007, 10.1038 or 10.1186 since 31 December.",
+      "source": "https://api.crossref.org/works?filter=prefix:10.1038,type:journal-article,from-created-date:2027-01-01,until-created-date:2027-01-01"
     }
   ],
   "sources": [
@@ -1457,6 +1497,186 @@
       "retrieved_at": "2026-12-31T13:48:25Z",
       "quote": "\"views\":2725517",
       "relevance": "About 2.7 million views, 5,786 reposts and 33,133 likes at 13:48 UTC on 31 December, up from 1.2 million views on 30 December. The mirror shows no Community Note."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ revised 31 December",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "FAQs related to Cybersecurity incident at Springer Nature – December 2026 Last updated and reviewed 31st December 2026 14:20 GMT Latest statement as of 30th Dec 18:00 GMT",
+      "relevance": "The page has been rewritten since our reading at 13:39 UTC on 31 December (then 'Last updated: Dec 30 2026 18:50 UTC'). The statement at the top is the same text as before; the page now dates it '30th Dec 18:00 GMT', where the previous version said 18:50 UTC. Read with curl and in a headless browser (same text); text saved as information-2027-01-01.txt. A Wayback Machine capture was requested at 13:44 UTC (https://web.archive.org/web/20270101134413/https://link.springer.com/information) but did not load for us afterwards, so we have not confirmed it."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ on orders and deliveries",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "We cannot currently process or fulfil orders for books, journals and subscriptions. Order fulfilment is not expected to resume before mid-January 2027 at the earliest.",
+      "relevance": "New. The first time the company has said the incident affects orders, and the first date it has given for any service: not before mid-January."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ on existing submissions",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "For accepted manuscripts that were at version of record (VOR) stage, we are beginning to publish these again.",
+      "relevance": "New. The company says publishing of accepted papers has begun again. Crossref shows no new journal article under the four main prefixes for 31 December or 1 January (see the Crossref observation), so we could not confirm it."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ on new submissions",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "If you are trying to submit an article, unfortunately our submission platforms are still unavailable. We are working to restore these as quickly and safely as possible and will provide an update in the coming days via email for those who have opted in to our mailing list and via social media.",
+      "relevance": "New wording. Confirms submission is closed; still no date."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ on the cause",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "Do you know what caused it? Our cybersecurity teams, supported by external experts, are still investigating the cause of this incident.",
+      "relevance": "New question and answer. The company still does not say what kind of incident it was."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ on personal data, manuscripts and peer review",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "Has any personal information, unpublished manuscripts, peer-review records or published research been accessed or stolen? Our cybersecurity team, supported by external specialists, has been and continues to urgently investigate the incident. Immediate action was taken to protect data by proactively shutting down multiple systems and platforms. There is no evidence that research data or records have been impacted by the incident.",
+      "relevance": "New. The company now names personal information, unpublished manuscripts and peer-review records in a question, but the answer speaks only of research data or records; it does not say whether personal information was accessed or taken."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ for institutions on customer data",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "At present, we have no evidence that research customer data has been impacted.",
+      "relevance": "New. The first company text since 25 December that speaks of customer data again (the LinkedIn post of 25 December said 'customer data'; this says 'research customer data')."
+    },
+    {
+      "url": "https://link.springer.com/information",
+      "title": "More information: FAQ on access and remaining platforms",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": "2026-12-31T14:20:00Z",
+      "retrieved_at": "2027-01-01T13:40:41Z",
+      "quote": "Other platforms such as springernature.com are still being restored.",
+      "relevance": "The company names springernature.com as still being restored. The same answer says content is available 'including through institutional subscriptions and Transformative Agreements' and advises readers who get a 503 or 'IP blocked' error to refresh, clear the cache or try another browser."
+    },
+    {
+      "url": "https://ir.springernature.com/news",
+      "title": "Springer Nature Investor Relations: news, 1 January",
+      "publisher": "Springer Nature (read by Watchmen)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:15Z",
+      "quote": "Springer Nature restores research content access following cybersecurity incident 29.12.2026 Notice of Cybersecurity Incident at Springer Nature 27.12.2026",
+      "relevance": "No release after 29 December (list rendered in a headless browser). Also read: the Bluesky account (newest post 29 December 20:20 UTC, via the public API at 13:40 UTC), the public LinkedIn company page (newest post ID activity-7543771962230108160, the 29 December post, at 13:41 UTC), Webdisclosure's company page (newest item 29 December at 13:41 UTC) and EQS News (its company page gave no results). The company's X timeline could not be read (the mirror's listing returned HTTP 500), and its ad-hoc release page returned 'Not Found'."
+    },
+    {
+      "url": "https://support.springernature.com/en/support/home",
+      "title": "Springer Nature Support home page, 1 January",
+      "publisher": "Springer Nature",
+      "kind": "official",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:58Z",
+      "quote": "We apologise for the continued inconvenience caused by the cybersecurity incident uncovered on December 24th. Our team is working around the clock to resolve the situation as quickly as possible. Please refer to our FAQs for the latest information, or use Request Support if you need further assistance.",
+      "relevance": "Banner unchanged from 31 December."
+    },
+    {
+      "url": "https://www.nature.com/",
+      "title": "Direct HTTP checks of Springer Nature hosts, 1 January 13:41 to 13:42 UTC",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:42:18Z",
+      "quote": "This Springer Nature application is currently unavailable. This could be due to abnormal network traffic or problems with our systems. Please try again later and thank you for your patience.",
+      "relevance": "The quoted notice is what www.springernature.com, group.springernature.com, submission.springernature.com (Snapp), experiments.springernature.com, dev.springernature.com, springermedizin.de, springerprofessional.de and macmillaneducation.com returned (HTTP 404, 'Application Unavailable'). submission.nature.com and nature.com/nature-index (where natureindex.com redirects) returned HTTP 404 with 'Some services on this site are currently unavailable. We are working to restore services as soon as possible, with services coming back online in phases as and when safe to do so.'; mts-nature.nature.com and api.springernature.com HTTP 503 'Katee - 503 - Service Unavailable'; media.springernature.com's root HTTP 502. authorservices.springernature.com did not resolve. nature.com and the SpringerLink home page loaded (SpringerLink in a headless browser; plain requests get a 'Client Challenge' page). Scientific American, Research Square, the support site, investor relations and Editorial Manager answered normally. Files: http-checks.txt, chr-checks.txt, http/, chr/."
+    },
+    {
+      "url": "https://link.springer.com/brands/springer",
+      "title": "SpringerLink brand pages, 1 January 13:42 UTC",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:42:17Z",
+      "quote": "Service Unavailable Sorry, the page you requested is unavailable. Try refreshing the page in a few minutes.",
+      "relevance": "Same notice, in a headless browser, on the pages that springer.com, springeropen.com (both to /brands/springer), biomedcentral.com (/brands/bmc), palgrave.com, apress.com and embopress.org (/partners/embo-press) redirect to."
+    },
+    {
+      "url": "https://authorservices.springernature.com/",
+      "title": "DNS lookups for authorservices.springernature.com, 1 January 13:42 UTC",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:42:31Z",
+      "quote": "{\"Status\":3,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"authorservices.springernature.com\",\"type\":1}],\"Authority\":[{\"name\":\"springernature.com\",\"type\":6,\"TTL\":3600,\"data\":\"pdns1.ultradns.net. hostmaster.springer.com. 2017583775 14400 900 604800 3600\"}]}",
+      "relevance": "Cloudflare's DNS-over-HTTPS answer at 13:42:24 UTC: status 3 is NXDOMAIN. Google's gave the same, with the same serial. Plain DNS queries at 13:42:31 UTC to the domain's own name server pdns1.ultradns.net (204.74.108.1) and to 1.1.1.1, 8.8.8.8 and 9.9.9.9 all answered NXDOMAIN for both the address (A) and an alias (CNAME); support.springernature.com resolved normally at the same name server. The zone serial was 2017583769 on 31 December. Files: doh-cloudflare.json, doh-google.json, dns-udp.txt."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-019-56847-4.pdf",
+      "title": "PDF requests, 1 January 13:42 UTC",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:42:43Z",
+      "quote": "200 application/pdf 3423674",
+      "relevance": "Status, type and size for this Scientific Reports PDF. Also requested: 10.1038/s41586-021-03819-2, 10.1038/387364a0 and 10.1038/s41538-026-01329-x (each a PDF file) and 10.1038/nature14539 (redirected to the article page, as for a reader without access). No SpringerLink PDFs were requested today. File: pdf-tests.txt."
+    },
+    {
+      "url": "https://www.nature.com/nature/research-articles",
+      "title": "Nature and other nature.com listings, 1 January",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:42:53Z",
+      "quote": "datetime=\"2026-12-23\"",
+      "relevance": "The newest date on the Nature research-article listing and the Nature news listing is 23 December; on Scientific Reports and Nature Communications, 24 December. File: listings.txt."
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=prefix:10.1038,type:journal-article,from-created-date:2027-01-01,until-created-date:2027-01-01",
+      "title": "Crossref REST API: journal articles registered 30 December 2026 to 1 January 2027",
+      "publisher": "Crossref (queried by Watchmen)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:43:25Z",
+      "quote": "\"total-results\":0",
+      "relevance": "The quoted answer is for 10.1038 on 1 January. Same query form as before, at 13:42 to 13:43 UTC: 30 December, 1 under 10.1007 (10.1007/s40948-026-01251-2) and 0 under 10.1038, 10.1186 and 10.1057; 31 December and 1 January, 0 under each. A query by deposit date (filter from-deposit-date:2026-12-31, any record type) returned 0 under 10.1007, 10.1038 and 10.1186, so nothing at all was deposited under those prefixes since 31 December. Registration can lag publication, and 1 January is a partial day and a holiday. Files: crossref/."
+    },
+    {
+      "url": "https://www.ransomware.live/search?q=springer",
+      "title": "Ransomware.live search for 'springer', 1 January",
+      "publisher": "Watchmen (direct observation)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:35Z",
+      "quote": "Press Coverage 1 Springer Nature 2026-12-24",
+      "relevance": "Only the press-coverage entry; no victim listing for Springer Nature. The victim results for 'springer' are unrelated companies."
+    },
+    {
+      "url": "https://x.com/RepThomasMassie/status/2137894062149763138",
+      "title": "Post by Rep. Thomas Massie, reach on 1 January",
+      "publisher": "fxtwitter mirror (read by Watchmen)",
+      "kind": "claim",
+      "published_at": "2026-12-29T12:50:39Z",
+      "retrieved_at": "2027-01-01T13:43:47Z",
+      "quote": "\"views\":2851253",
+      "relevance": "About 2.85 million views, 5,905 reposts and 33,849 likes at 13:43 UTC on 1 January; no Community Note shown. Same mirror, same time: the @MushtaqBilalPhD post about 578,000 views and the @Cernovich post about 120,000, neither with a Community Note. X itself was not read."
     }
   ],
   "claims": [
@@ -1549,28 +1769,31 @@
       "corroboration": "None found for a causal link. Since the article was published, nature.com and Springer Nature Link have come back (Springer Nature, 29 December), and in our sample all 25 flagged Springer Nature papers load (see the observation source). The Boston Globe reports the cover-up accusers offered no evidence of a connection (https://www.bostonglobe.com/2026/12/30/business/harvard-springer-cyberattack-research-data/)."
     }
   ],
-  "content_availability": "Article web pages on nature.com and SpringerLink load with their full text, and DOIs resolve to them (our check, 31 December 13:38 UTC). PDFs are available again: on 31 December none of 14 PDF requests returned the HTTP 503 notice that every older PDF we requested gave on 30 December (24 of 24). Open-access PDFs downloaded, including three that failed the day before, and subscription PDFs led to the article page, as they do for a reader without access. We did not test with institutional access, which the company says is restored (https://link.springer.com/information, updated 30 December 18:50 UTC). CASRAI found that some accepted papers posted early show only an abstract on the web page, their full text being in the PDF (https://casrai.org/news/springer-nature-access-restored-publishing-resumes-submissions-2026). Copies also remain in PubMed Central (for example https://pmc.ncbi.nlm.nih.gov/articles/PMC13893642/) and the Wayback Machine (for example https://web.archive.org/web/20261206113315/https://www.nature.com/articles/nature14539). Nature Index, the Springer Nature Experiments protocols site, springermedizin.de, springerprofessional.de and the Author Services site cannot be reached.",
+  "content_availability": "Article web pages on nature.com and SpringerLink load with their full text, and DOIs resolve to them (our checks, 31 December and 1 January 13:41 UTC). PDFs are available again: on 1 January four of five nature.com PDFs we requested downloaded as files, and the fifth, a subscription paper, led to the article page, as it does for a reader without access; on 31 December none of 14 PDF requests returned the HTTP 503 notice that every older PDF we requested gave on 30 December. We did not test with institutional access, which the company says is restored, including through Transformative Agreements; its FAQ tells readers who still get a 503 or 'IP blocked' error to refresh, clear the cache or try another browser (https://link.springer.com/information, revised 31 December 14:20 GMT). CASRAI found that some accepted papers posted early show only an abstract on the web page, their full text being in the PDF (https://casrai.org/news/springer-nature-access-restored-publishing-resumes-submissions-2026). Copies also remain in PubMed Central (for example https://pmc.ncbi.nlm.nih.gov/articles/PMC13893642/) and the Wayback Machine (for example https://web.archive.org/web/20261206113315/https://www.nature.com/articles/nature14539). Nature Index, the Springer Nature Experiments protocols site, springermedizin.de, springerprofessional.de and the Author Services site cannot be reached, and the company says it cannot currently fulfil orders for print books, journals or subscriptions.",
   "open_questions": [
-    "What kind of incident it was: the company has not said whether there was an intrusion, ransomware or data theft. Its FAQ, revised on 30 December, calls it a \"significant cybersecurity incident\" and still does not say.",
-    "Who was responsible. We found no verified claim of responsibility; ransomware.live listed none on 31 December. The Record reported on 28 December that a spokesperson did not answer whether the company had received a ransom demand.",
+    "What kind of incident it was: the company has not said whether there was an intrusion, ransomware or data theft. Its FAQ of 31 December says only that its teams 'are still investigating the cause of this incident'.",
+    "Who was responsible. We found no verified claim of responsibility; ransomware.live listed none on 1 January. The Record reported on 28 December that a spokesperson did not answer whether the company had received a ransom demand.",
     "The exact start. The company gives only the date; the monitor's first failure is 11:05 UTC, and one user post implies nature.com may have failed around 09:00 UTC.",
     "The exact time of the return, which the company has not given. The bracket from third parties: Notifier counts both sites up from 15:23 UTC on 29 December; a Wayback capture shows nature.com still unavailable at 16:57 UTC; CASRAI saw nature.com load by 17:21 UTC and SpringerLink articles from 17:46 UTC. The company's information page was marked 'Last updated: Dec 29 2026 19:00' with no time zone.",
-    "Whether unpublished manuscripts, peer reviews or author accounts were affected; no statement mentions them. The FAQ, revised on 30 December, still promises extended submission, revision and review deadlines but gives no dates.",
-    "Whether the 25 December assurance on customer data still stands; none of the releases of 27 and 29 December and neither version of the FAQ repeats or withdraws it. The FAQ speaks only of research records, and its 30 December revision drops the sentence \"Your research has not been lost.\" without saying why.",
-    "What \"research records\" covers; the German releases of 27 and 29 December say \"Forschungsdaten\" (research data), and LinkedIn says \"research information\".",
-    "When submissions return. The company says an update on new submissions will come \"in the coming days\"; none had come by 13:48 UTC on 31 December, when Snapp still returned \"Application Unavailable\" and the Nature manuscript-tracking site a 503.",
-    "Whether subscription PDFs download for readers with institutional access. The company says that access is restored; on 31 December we could test only as a reader without access (open-access PDFs downloaded, subscription PDFs led to the article page).",
-    "When the company websites (springernature.com, group.springernature.com), the brand pages that springer.com, biomedcentral.com, palgrave.com, apress.com and embopress.org redirect to, springermedizin.de, springerprofessional.de, macmillaneducation.com, Springer Nature Experiments, the API and Nature Index return.",
-    "Why authorservices.springernature.com stopped existing in DNS between 12:07 UTC on 30 December and 12:08 UTC on 31 December, and whether the Author Services site (editing and translation services) has moved or been taken down. The company has not mentioned it. The Wayback Machine's newest capture we could find is from 2 October 2026; its capture list refused our request on 31 December.",
-    "Whether publishing has resumed. The company said it would resume \"this week\"; Crossref shows one new Springer Nature journal article for 30 December and none by 13:41 UTC on 31 December under 10.1007, 10.1038, 10.1186 or 10.1057, and the newest Nature research article listed is dated 23 December.",
+    "Whether personal information, unpublished manuscripts, peer reviews or author accounts were accessed or taken. The FAQ of 31 December asks exactly this but answers only that there is no evidence research data or records were affected. It still promises extended submission, revision and review deadlines without dates.",
+    "What the customer-data assurance now covers: the 25 December LinkedIn post said 'customer data'; the FAQ of 31 December says there is no evidence that 'research customer data' has been impacted, without saying what that term includes. The releases of 27 and 29 December do not mention customer data.",
+    "What \"research records\" covers; the German releases of 27 and 29 December say \"Forschungsdaten\" (research data), LinkedIn says \"research information\", and the FAQ of 31 December says \"research data or records\".",
+    "When submissions return. The FAQ of 31 December says the submission platforms 'are still unavailable' and an update will come 'in the coming days'; none had come by 13:45 UTC on 1 January, when Snapp still returned 'Application Unavailable' and the Nature manuscript-tracking site a 503.",
+    "Whether publishing has resumed. The company said it would resume \"this week\", and its FAQ of 31 December says accepted papers at the version-of-record stage are 'beginning to' be published again; Crossref shows one new Springer Nature journal article for 30 December and none for 31 December or 1 January (by 13:43 UTC) under 10.1007, 10.1038, 10.1186 or 10.1057, nothing deposited under the first three since 31 December, and the newest Nature research article listed is dated 23 December.",
+    "Whether subscription PDFs download for readers with institutional access. The company says that access, including through Transformative Agreements, is restored; we could test only as a reader without access.",
+    "When orders resume. The FAQ of 31 December says orders for books, journals and subscriptions cannot be processed or fulfilled and that fulfilment 'is not expected to resume before mid-January 2027 at the earliest'. It does not say which systems are involved or whether electronic subscription renewals for 2027 are affected.",
+    "When the company websites (springernature.com, group.springernature.com), the brand pages that springer.com, biomedcentral.com, palgrave.com, apress.com and embopress.org redirect to, springermedizin.de, springerprofessional.de, macmillaneducation.com, Springer Nature Experiments, the API and Nature Index return. The FAQ names only springernature.com as 'still being restored'.",
+    "Why authorservices.springernature.com stopped existing in DNS between 12:07 UTC on 30 December and 12:08 UTC on 31 December, and whether the Author Services site (editing and translation services) has moved or been taken down. It still did not exist on 1 January, though the zone was edited again (new serial). The company has not mentioned it. The Wayback Machine's newest capture we could find is from 2 October 2026.",
+    "Why the information page now dates its statement '30th Dec 18:00 GMT' when the previous version said 'Dec 30 2026 18:50 UTC'; the text of the statement is unchanged.",
     "How many Springer Nature papers the Blacklight audit flagged: Nature's report says more than 250 of the 500, while some secondary coverage says 221.",
-    "Whether regulators or police are involved. We found no public record of this by 31 December; the 29 December release is corporate news, not an ad hoc disclosure, and does not mention authorities.",
+    "Whether regulators or police are involved. We found no public record of this by 1 January; none of the company's releases or FAQ versions mentions authorities.",
     "Which way the share moved when Frankfurt opened on 28 December: Reuters reports it 2.2% lower, dpa-AFX about 1% higher, onvista 0.4% higher and aktiencheck 0.8% higher on Tradegate. By 12:51 UTC it was 0.2% below its previous close on Xetra; on 29 December around 12:45 UTC it was 0.4% above it, at 25.10 EUR; on 30 December onvista showed it 0.4% lower at 25.00 EUR.",
     "The full text of the 28 December email to authors: we have Gizmodo's quotes and one researcher's paraphrase, not the email itself.",
-    "What databreaches.net (27 December), Forbes and MarketWatch report: not read (they refused our requests on 29 December). BleepingComputer and Science were behind a bot challenge on 30 December and were not re-read; the Boston Globe article of 30 December is paywalled after its opening paragraphs. The company's X timeline could not be read on 31 December.",
-    "No statement was found from the German BSI, a data-protection authority, police or prosecutors, BaFin, the UK ICO or NCSC, or from partners such as EMBO Press, Scientific American, DEAL or Jisc. We searched again on 31 December; we did not ask them.",
+    "What databreaches.net (27 December), Forbes and MarketWatch report: not read (they refused our requests on 29 December). BleepingComputer and Science were behind a bot challenge on 30 December and were not re-read; the Boston Globe article of 30 December is paywalled after its opening paragraphs. The company's X timeline could not be read on 31 December or 1 January.",
+    "New claims about the cause since 31 December: on 1 January Bluesky's public search (HTTP 403), Reddit's search (HTTP 403) and the Hacker News search API refused our requests, and X was read only through a mirror for posts already on record, so new posts there were not surveyed. Web searches found no new claim with wide reach and no fact-check.",
+    "No statement was found from the German BSI, a data-protection authority, police or prosecutors, BaFin, the UK ICO or NCSC, or from partners such as EMBO Press, Scientific American, DEAL or Jisc. We searched again on 1 January; we did not ask them.",
     "Whether any restored article differs from its pre-outage copy (text, figures or supplementary files). Our 30 December check shows only that 25 sampled flagged papers are present; no one has published a full comparison against archived copies or the Blacklight and Metascience Observatory lists that we could find.",
     "When the Editor's Note of 21 December 2026 on the Nature protein-cages paper was first shown; an Internet Archive capture from 17 December exists, but the Archive refused our requests (HTTP 429) on 30 and 31 December, so we could not compare."
   ],
-  "reviewed_at": "2026-12-31T14:01:46Z"
+  "reviewed_at": "2027-01-01T13:56:43Z"
 }

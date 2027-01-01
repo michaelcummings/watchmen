@@ -128,7 +128,7 @@
     "stated_reason_quote": "Metadata Search is experiencing intermittent timeouts due to an increase in automated traffic. We are planning to implement a longer-term solution in January, but we are expecting the service to be degraded until then.",
     "stated_reason_source": "https://stspg.io/9p0frdht6h7l",
     "reason_basis": "official",
-    "summary": "Crossref's search website returned 504 errors on 7 December and recovered the same day. Intermittent timeouts were logged again from 9 to 11 December. A third incident, opened on 22 December, is still listed as 'investigating' on 31 December with no update since its first post, and Crossref expects degraded service until a longer-term solution in January. In five requests a few seconds apart on 31 December, four returned HTTP 503 (about 2.1 seconds) and one returned the normal page (HTTP 200, 2.4 seconds); on 30 December one in five returned 503, and on 29 December two of three. The scheduled check at 12:08 UTC on 31 December got HTTP 200.",
+    "summary": "Crossref's search website returned 504 errors on 7 December and recovered the same day. Intermittent timeouts were logged again from 9 to 11 December. A third incident, opened on 22 December, is still listed as 'investigating' on 1 January 2027 with no update since its first post, and Crossref expects degraded service until a longer-term solution in January. On 1 January the scheduled check at 12:09 UTC got HTTP 503 on all three attempts, and five requests a few seconds apart at 13:34 UTC all returned HTTP 503 (about 2.1 seconds each); on 31 December four of five did, on 30 December one of five, and on 29 December two of three.",
     "timeline": [
       {
         "at": "2026-12-07T14:50:28Z",
@@ -163,6 +163,16 @@
       {
         "at": "2026-12-31T13:38:09Z",
         "event": "Status feed read: the 22 December incident 'Intermittent timeouts' is still 'investigating' with one update, posted at its opening; none newer. Five requests to search.crossref.org between 13:37:44Z and 13:38:09Z returned 503 (2.17 s), 503 (2.14 s), 503 (2.14 s), 503 (2.14 s), 200 (2.41 s). Status stays partial: no restoration notice and answers still intermittent.",
+        "source": "https://search.crossref.org/"
+      },
+      {
+        "at": "2027-01-01T12:09:05Z",
+        "event": "Watchmen scheduled check: HTTP 503 ('No server is available to handle this request') on all three attempts, the first scheduled check to count the site down.",
+        "source": "https://search.crossref.org/"
+      },
+      {
+        "at": "2027-01-01T13:34:39Z",
+        "event": "Status feed read at 13:34:12Z: the 22 December incident 'Intermittent timeouts' is still 'investigating' with one update, posted at its opening; none newer. Five requests to search.crossref.org between 13:34:14Z and 13:34:39Z all returned HTTP 503 (2.14 to 2.17 s each).",
         "source": "https://search.crossref.org/"
       }
     ],
@@ -236,16 +246,36 @@
         "retrieved_at": "2026-12-31",
         "quote": "Metadata Search is experiencing intermittent timeouts due to an increase in automated traffic. We are planning to implement a longer-term solution in January, but we are expecting the service to be degraded until then.",
         "relevance": "Still the only update on the 22 December incident, status 'investigating', not resolved when read at 13:37Z on 31 December."
+      },
+      {
+        "url": "https://status.crossref.org/api/v2/incidents.json",
+        "title": "Crossref status incident feed, read 1 January 2027",
+        "publisher": "Crossref",
+        "kind": "status-page",
+        "published_at": "2026-12-22T11:02:30Z",
+        "retrieved_at": "2027-01-01T13:34:12Z",
+        "quote": "Metadata Search is experiencing intermittent timeouts due to an increase in automated traffic. We are planning to implement a longer-term solution in January, but we are expecting the service to be degraded until then.",
+        "relevance": "Still the only update on the 22 December incident, status 'investigating', not resolved when read on 1 January 2027."
+      },
+      {
+        "url": "https://search.crossref.org/",
+        "title": "Five requests to search.crossref.org, 1 January 2027",
+        "publisher": "Watchmen",
+        "kind": "observation",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:34:39Z",
+        "quote": "503 Service Unavailable No server is available to handle this request.",
+        "relevance": "The whole page returned to each of our five requests (UTC, with seconds taken): 13:34:14 503 2.16 / 13:34:20 503 2.16 / 13:34:26 503 2.17 / 13:34:32 503 2.14 / 13:34:39 503 2.14. The scheduled check at 12:09 UTC got the same page three times. This is our measurement, not a statement by Crossref."
       }
     ],
     "claims": [],
     "content_availability": "DOI resolution and the Crossref API responded normally when checked. Only the search website is reported as degraded.",
     "open_questions": [
       "Source and purpose of the automated traffic.",
-      "What the 'longer-term solution in January' is and when it will be in place; Crossref has not said more than 'January' (status feed read 31 December).",
-      "Whether the intermittent 503 answers (four in five requests on 31 December, one in five on 30 December, two in three on 29 December) will stop; Crossref has posted no update since 22 December."
+      "What the 'longer-term solution in January' is and when it will be in place; Crossref has not said more than 'January' (status feed read 1 January 2027).",
+      "Whether the 503 answers are getting more frequent or the site was simply down when we looked: five of five requests failed on 1 January, four of five on 31 December, one of five on 30 December and two of three on 29 December, each a sample of a few seconds. Crossref has posted no update since 22 December."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T13:56:43Z"
   },
   {
     "slug": "trinity-college-dublin-2026-12",
@@ -306,6 +336,11 @@
       {
         "at": "2026-12-31T13:38:15Z",
         "event": "Service page read again: still headed 'Last updated: 4:00 pm, Wednesday 23 December' and still lists TARA and Digital Collections as unavailable. The Library's notice still carries 'Updated 17:00, Wednesday 16 December, 2026' and 'Currently unavailable' for TARA and Digital Collections. Direct checks at 13:38:30Z: www.tara.tcd.ie HTTP 403 (bot check; headless browser also stopped at a 'Just a moment...' check at 13:39Z); digitalcollections.tcd.ie HTTP 200 (a page was served, content not read); stella.catalogue.tcd.ie no response in 25 seconds. Notice unchanged.",
+        "source": "https://www.tcd.ie/news_events/articles/2026/update-service/"
+      },
+      {
+        "at": "2027-01-01T13:41:00Z",
+        "event": "Service page read again: still headed 'Last updated: 4:00 pm, Wednesday 23 December' and still lists TARA and Digital Collections as unavailable. The Library's notice still carries 'Updated 17:00, Wednesday 16 December, 2026'. Direct checks: www.tara.tcd.ie HTTP 403 (bot check) in 0.1 s; digitalcollections.tcd.ie HTTP 200 with a CAPTCHA page ('One More Step'), content not seen; stella.catalogue.tcd.ie no response in 30 s. Notice unchanged.",
         "source": "https://www.tcd.ie/news_events/articles/2026/update-service/"
       }
     ],
@@ -439,17 +474,48 @@
         "retrieved_at": "2026-12-31",
         "quote": "Just a moment... www.tara.tcd.ie Performing security verification",
         "relevance": "www.tara.tcd.ie answered HTTP 403 with a bot check at 13:38Z and again in a headless browser at 13:39Z; digitalcollections.tcd.ie answered HTTP 200 (about 1.2 s) but the page was not read; stella.catalogue.tcd.ie timed out after 25 s. TARA's own state is not visible from outside."
+      },
+      {
+        "url": "https://www.tcd.ie/news_events/articles/2026/update-service/",
+        "title": "Cybersecurity incident contained at Trinity, read 1 January",
+        "publisher": "Trinity College Dublin",
+        "kind": "official",
+        "published_at": "2026-12-23",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "Last updated: 4:00 pm, Wednesday 23 December",
+        "relevance": "Header unchanged; the page still says 'TARA and Digital Collections are unavailable.'"
+      },
+      {
+        "url": "https://www.tcdlibrary.ie/news/update-on-library-operations-following-cybersecurity-incident/",
+        "title": "Update on Library Operations following Cybersecurity Incident (re-read 1 January)",
+        "publisher": "The Library of Trinity College Dublin",
+        "kind": "official",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "Updated 17:00, Wednesday 16 December, 2026",
+        "relevance": "Library notice not updated since 16 December; still lists TARA and Digital Collections as currently unavailable."
+      },
+      {
+        "url": "https://www.tara.tcd.ie/",
+        "title": "Checks of Trinity hosts, 1 January",
+        "publisher": "Watchmen (own request)",
+        "kind": "observation",
+        "published_at": "2027-01-01T13:41:00Z",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "HTTP 403",
+        "relevance": "www.tara.tcd.ie answered HTTP 403 (bot check) to a plain request; digitalcollections.tcd.ie answered HTTP 200 with a 'Please complete the security check' CAPTCHA page; stella.catalogue.tcd.ie timed out after 30 s. The state behind the checks is not visible from outside."
       }
     ],
     "claims": [],
     "content_availability": "TARA and Digital Collections were listed as unavailable on 23 December. No official workaround for TARA was found.",
     "open_questions": [
-      "Whether TARA has returned since 23 December; on 31 December the plain request and a headless browser met a bot check, and Trinity's notice still lists it as unavailable.",
-      "Whether digitalcollections.tcd.ie serves its collections: it answered HTTP 200 on 31 December but the page was not read, and Trinity's notice lists it as unavailable.",
+      "Whether TARA has returned since 23 December; on 1 January the plain request met a bot check, and Trinity's notice still lists it as unavailable.",
+      "Whether digitalcollections.tcd.ie serves its collections: it answered HTTP 200 on 1 January but with a CAPTCHA page, and Trinity's notice lists it as unavailable.",
+      "Whether stella.catalogue.tcd.ie is up: it gave no response within 30 s on 1 January (as on 29-31 December); the notices do not name it.",
       "How the attackers got in.",
-      "No news report newer than the service page was found in a web search on 31 December; the service page has not changed since 23 December."
+      "No news report newer than the service page was found in a web search on 1 January; the service page has not changed since 23 December."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T13:56:43Z"
   },
   {
     "slug": "university-of-basel-2026-12",
@@ -504,6 +570,11 @@
       {
         "at": "2026-12-31T13:38:25Z",
         "event": "Update page and library notice re-read, both unchanged (newest entry 'Aktuelle Lage – 22.12.2026, 10.00 Uhr'; restriction until 11 January 2027, 17:00). edoc.unibas.ch answered HTTP 302 to the library notice page; the repository itself was not seen.",
+        "source": "https://edoc.unibas.ch/"
+      },
+      {
+        "at": "2027-01-01T13:41:00Z",
+        "event": "Update page and library notice re-read, both unchanged (newest entry 'Aktuelle Lage – 22.12.2026, 10.00 Uhr'; restriction until 11 January 2027, 17:00). edoc.unibas.ch redirected to the library notice (final page HTTP 200); the repository itself was not seen.",
         "source": "https://edoc.unibas.ch/"
       },
       {
@@ -602,18 +673,48 @@
         "retrieved_at": "2026-12-31",
         "quote": "Aufgrund der aktuellen Bedrohungslage durch Cyberangriffe schränkt die Universität Basel den Zugriff auf ihre Dienste aus dem Internet generell ein, und zwar von Mittwoch, 23.12.2026, 17.00 Uhr, bis Montag, 11.01.2027, 17.00 Uhr",
         "relevance": "Page unchanged from 30 December; newest entry dated 22.12.2026. In plain English: because of the current threat from cyberattacks the university restricts access to its services from the internet from 23 December 2026 to 11 January 2027."
+      },
+      {
+        "url": "https://www.unibas.ch/de/Aktuell/Update.html",
+        "title": "Update – Aktuelle Lage, read 1 January",
+        "publisher": "Universität Basel",
+        "kind": "official",
+        "published_at": "2026-12-22",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "Für externe Nutzende sind alle übrigen Online-Dienste der Universität Basel ausser den oben genannten Webseiten nicht erreichbar.",
+        "relevance": "Page unchanged; newest entry 'Aktuelle Lage – 22.12.2026, 10.00 Uhr'. In English: for outside users all other online services of the university except the named websites are not reachable."
+      },
+      {
+        "url": "https://ub.unibas.ch/de/news/details/eingeschraenkter-zugriff-auf-online-dienste-der-uni-basel-ueber-die-festtage/",
+        "title": "Library notice on restricted access, re-read 1 January",
+        "publisher": "Universitätsbibliothek Basel",
+        "kind": "official",
+        "published_at": "2026-12-23",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "edoc: https://edoc.unibas.ch",
+        "relevance": "Still lists edoc among the platforms not available externally; unchanged."
+      },
+      {
+        "url": "https://edoc.unibas.ch/",
+        "title": "edoc.unibas.ch, 1 January",
+        "publisher": "Watchmen (own request)",
+        "kind": "observation",
+        "published_at": "2027-01-01T13:41:00Z",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "Eingeschränkter Zugriff auf Online-Dienste der Universitätsbibliothek Basel",
+        "relevance": "The edoc address ended on the library's restriction notice (page title quoted), as on 29-31 December; the repository itself was not seen."
       }
     ],
     "claims": [],
     "content_availability": "The research portal Universe is closed. From 23 December to 11 January the university library lists edoc, emono, eterna and other platforms as reachable only from inside the university network or by VPN; swisscovery Basel, swisscollections and ub.unibas.ch stay reachable. e-rara, e-periodica, e-manuscripta and e-codices are run by other institutions and the library had no restriction reports for them.",
     "open_questions": [
-      "The hostname of the Universe portal is not stated by the university; the project page https://info.universe.unibas.ch answered HTTP 403 on 29 December (not read; not rechecked 31 December).",
+      "The hostname of the Universe portal is not stated by the university; the project page https://info.universe.unibas.ch answered HTTP 403 on 29 December (not read; not rechecked 1 January).",
       "When the Universe portal will reopen.",
       "Who was behind the attack; the university's notice of 18 December says it is not known.",
       "Whether edoc and the other library platforms return on 11 January as announced.",
-      "No report newer than the late-December coverage was found in a web search on 31 December."
+      "No report newer than the late-December coverage was found in a web search on 1 January."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T13:56:43Z"
   },
   {
     "slug": "mdx-tokyo-2026-12",
@@ -670,6 +771,11 @@
       {
         "at": "2026-12-31T13:38:25Z",
         "event": "mdx I news list read: the newest item is still dated 2026/12/25, the University of Tokyo announcement of the intrusion; no item after that date and no object storage restart date. mdx.jp answered HTTP 200.",
+        "source": "https://mdx.jp/mdx1/news/"
+      },
+      {
+        "at": "2027-01-01T13:40:58Z",
+        "event": "mdx I news list re-read: the newest item is still dated 2026/12/25, the University of Tokyo announcement of the intrusion; no item after that date, and no restart date for object storage. The University of Tokyo's own announcement page still shows the posting date 25 December 2026 and no later revision. Japanese web search found nothing newer.",
         "source": "https://mdx.jp/mdx1/news/"
       }
     ],
@@ -753,16 +859,36 @@
         "retrieved_at": "2026-12-31",
         "quote": "2026/12/25 ニュース 【mdx I】不正アクセスによる情報漏洩について（東京大学発表）",
         "relevance": "Newest item on the list is the 25 December notice 'About information leak due to unauthorised access (University of Tokyo announcement)'. The 24 December item is the notice that operation resumed with some services still restricted or suspended; the 10 December item announces the object storage stop. Nothing newer, and no restart date."
+      },
+      {
+        "url": "https://mdx.jp/mdx1/news/",
+        "title": "mdx1ニュース (mdx I news list), read 1 January 2027",
+        "publisher": "Information Technology Center, The University of Tokyo (mdx)",
+        "kind": "official",
+        "published_at": "2026-12-25",
+        "retrieved_at": "2027-01-01T13:40:58Z",
+        "quote": "2026/12/25 ニュース 【mdx I】不正アクセスによる情報漏洩について（東京大学発表）",
+        "relevance": "Newest item on the list is still the 25 December announcement of the intrusion (English: 'About information leakage due to unauthorised access, University of Tokyo announcement'). The next items are the 24 December operation-resumed notice (some services still restricted or suspended) and 22 December notices, including 【mdx I】年末年始期間のサービスの運用について (operation over the year-end holidays). Nothing dated after 25 December and no object storage restart date. The page is a redirect (HTTP 301) to the same list."
+      },
+      {
+        "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html",
+        "title": "データ活用社会創成プラットフォームにおける情報漏洩について, read 1 January 2027",
+        "publisher": "The University of Tokyo",
+        "kind": "official",
+        "published_at": "2026-12-25",
+        "retrieved_at": "2027-01-01T13:40:58Z",
+        "quote": "掲載日：2026年12月25日",
+        "relevance": "The university's announcement page, unchanged: posted 25 December 2026, no later revision date shown."
       }
     ],
     "claims": [],
     "content_availability": "Projects with approved addresses can use virtual machines. Object storage was reported as unavailable.",
     "open_questions": [
       "Which 15 projects were affected; the University of Tokyo announcement gives only the count, 15 of 224 as of 22 December.",
-      "When object storage will return; the operator's pages read on 31 December list a 10 December object storage stop notice but no restart date.",
-      "No news newer than the 25 December announcement was found in a Japanese web search on 31 December."
+      "When object storage will return; the operator's pages read on 1 January list a 10 December object storage stop notice but no restart date.",
+      "No news newer than the 25 December announcement was found on the mdx I news list, the University of Tokyo page or in a Japanese web search on 1 January."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T13:56:43Z"
   },
   {
     "slug": "cnrs-2026-12",
@@ -781,7 +907,7 @@
     "stated_reason_quote": "d'un niveau particulièrement grave et inédit",
     "stated_reason_source": "https://fr.news.yahoo.com/sport/menace-cyber-cnrs-d%C3%A9branche-vingtaine-161208610.html",
     "reason_basis": "reported",
-    "summary": "The CNRS disconnected about 20 applications it considers non-essential at 17:00 on 24 December and plans to restore them at 09:00 on 4 January, according to press reports quoting CNRS management. The CNRS information systems department's public service status page (meteo.dsi.cnrs.fr), read on 31 December, lists 27 applications as 'Application en maintenance jusqu'au lundi 4 janvier 2027' (in maintenance until Monday 4 January 2027), among them the CNRS directory, GESLAB, the Réséda applications and Portail DATA, and three online application portals for IT recruitment as in maintenance with no reopening date. That page gives no reason and does not mention a cyber threat; the cyber-threat reason is known only from press reports. The reports describe a planned precaution and do not report an attack on these applications. hal.science and www.cnrs.fr answered normally on 31 December.",
+    "summary": "The CNRS disconnected about 20 applications it considers non-essential at 17:00 on 24 December and plans to restore them at 09:00 on 4 January, according to press reports quoting CNRS management. The CNRS information systems department's public service status page (meteo.dsi.cnrs.fr), read again on 1 January, lists 27 applications as 'Application en maintenance jusqu'au lundi 4 janvier 2027' (in maintenance until Monday 4 January 2027), among them the CNRS directory, GESLAB, the Réséda applications and Portail DATA, and three online application portals for IT recruitment as in maintenance with no reopening date. That page gives no reason and does not mention a cyber threat; its last-update line still reads 23 December. The cyber-threat reason is known only from press reports, which describe a planned precaution and do not report an attack on these applications. hal.science and www.cnrs.fr answered normally on 1 January.",
     "timeline": [
       {
         "at": "2026-12-11",
@@ -806,6 +932,11 @@
       {
         "at": "2026-12-31T13:40:51Z",
         "event": "Watchmen read the CNRS information systems department's public service status page: 27 applications listed as in maintenance until Monday 4 January 2027, three IT recruitment portals in maintenance with no reopening date. The page gives no reason. hal.science and www.cnrs.fr answered HTTP 200; the CNRS press page still has no item on the disconnection.",
+        "source": "https://meteo.dsi.cnrs.fr/"
+      },
+      {
+        "at": "2027-01-01T13:41:06Z",
+        "event": "Watchmen re-read the CNRS service status page: still 27 applications in maintenance until Monday 4 January 2027 and three IT recruitment portals in maintenance with reopening soon; wording unchanged, last update line still 23/12/2026 10h24, no reason given. hal.science, www.cnrs.fr and the CNRS press page answered HTTP 200; the press page has no item on the disconnection. No CNRS statement and no new French press found.",
         "source": "https://meteo.dsi.cnrs.fr/"
       },
       {
@@ -904,16 +1035,36 @@
         "retrieved_at": "2026-12-31",
         "quote": "HTTP 200",
         "relevance": "hal.science answered in 0.6 s at 13:38:12Z; www.cnrs.fr/fr/presse answered HTTP 200 at 13:38:10Z and its text contains none of 'cyber', 'applicat', 'déconnect' or 'menace'."
+      },
+      {
+        "url": "https://meteo.dsi.cnrs.fr/",
+        "title": "Disponibilité des applications SI et services numériques du CNRS (Météo des services), read 1 January 2027",
+        "publisher": "CNRS, Direction des systèmes d'information",
+        "kind": "status-page",
+        "published_at": "2026-12-23T10:24:00+01:00",
+        "retrieved_at": "2027-01-01T13:41:06Z",
+        "quote": "Dernière mise à jour : le 23/12/2026 à 10h24",
+        "relevance": "Page unchanged (HTTP 200). English: 'Last update: 23/12/2026 at 10:24'. The line 'Application en maintenance jusqu'au lundi 4 janvier 2027' appears 27 times, and 'Application en maintenance, réouverture prochaine.' three times (the IT recruitment portals). The text does not contain cyber, sécurité or précaution, so it gives no reason."
+      },
+      {
+        "url": "https://hal.science/",
+        "title": "Direct HTTP check with a browser User-Agent, 1 January 2027",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2027-01-01T13:41:08Z",
+        "retrieved_at": "2027-01-01T13:41:08Z",
+        "quote": "HTTP 200",
+        "relevance": "hal.science answered in 0.6 s. www.cnrs.fr/fr answered HTTP 200 in 1.0 s and www.cnrs.fr/fr/presse HTTP 200 in 1.1 s; the press page text contains none of 'cyber', 'applicat' or 'déconnect'."
       }
     ],
     "claims": [],
     "content_availability": "No publication repository is reported as affected. hal.science answered HTTP 200 on 31 December, and HAL is not among the applications the CNRS status page lists as in maintenance. The applications listed as in maintenance are administrative and staff tools (directory, laboratory management, invoices, the Réséda applications, Portail DATA).",
     "open_questions": [
       "Whether the 27 applications the CNRS status page lists as in maintenance until 4 January are the same as the 'about 20' in press reports; the status page does not say why they are in maintenance.",
-      "No CNRS public statement of the reason was found on 2026-12-31: the cyber-threat reason is known through press reports of what CNRS management told France Inter, not from a CNRS page. The status page says only 'maintenance'.",
+      "No CNRS public statement of the reason was found on 2027-01-01 (status page, press page, searches): the cyber-threat reason is known through press reports of what CNRS management told France Inter, not from a CNRS page. The status page says only 'maintenance'.",
       "Whether the applications come back at 09:00 on 4 January as planned."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T13:56:43Z"
   },
   {
     "slug": "university-of-arizona-2026-12",
@@ -932,7 +1083,7 @@
     "stated_reason_quote": "As a precaution, we have temporarily removed access to university systems that require a NetID and password to sign in",
     "stated_reason_source": "https://it.arizona.edu/incident",
     "reason_basis": "official",
-    "summary": "The University of Arizona removed access to systems that need a NetID login after a cybersecurity incident on 24 December. Its incident page's newest update, 30 December 6:26 p.m. (no time zone stated), announces a set of frequently asked questions; they say the cause remains under investigation, the incident is not attributed to anyone, the university is working with law enforcement, and it cannot confirm whether personal, financial or research data was taken. The FAQs say the university expects to reopen on 4 January but 'not all systems will be restored at once', and that spring semester starts on 13 January; employees are advised to stop using university-owned devices. The Arizona Daily Star reported on 30 December that a dean told staff the chief information officer said full resolution would take 'several months at least'; that is second-hand and not on the university's page. The university's pages do not say what kind of incident it was, and no ransomware group was listed as claiming it on ransomware.live on 31 December. On 31 December lib.arizona.edu answered HTTP 200 and repository.arizona.edu returned HTTP 403, as on 29 and 30 December.",
+    "summary": "The University of Arizona removed access to systems that need a NetID login after a cybersecurity incident on 24 December. Its incident page's newest update, 30 December 6:26 p.m. (no time zone stated), announces a set of frequently asked questions; they say the cause remains under investigation, the incident is not attributed to anyone, the university is working with law enforcement, and it cannot confirm whether personal, financial or research data was taken. The FAQs say the university expects to reopen on 4 January but 'not all systems will be restored at once', and that spring semester starts on 13 January; employees are advised to stop using university-owned devices. The Arizona Daily Star reported on 30 December that a dean told staff the chief information officer said full resolution would take 'several months at least'; that is second-hand and not on the university's page. A message to faculty and staff from the president and provost, posted 31 December 4:51 p.m., says the university plans to reopen on Monday 4 January, that access to the ERP systems and email is lacking and 'some systems will remain unavailable'. The university's pages do not say what kind of incident it was, and no ransomware group was listed as claiming it on ransomware.live on 1 January. On 1 January lib.arizona.edu answered HTTP 200 and repository.arizona.edu returned HTTP 403, as on 29, 30 and 31 December.",
     "timeline": [
       {
         "at": "2026-12-24",
@@ -982,6 +1133,16 @@
       {
         "at": "2026-12-31T13:38:01Z",
         "event": "Incident page re-read; newest entry is the 30 December 6:26 p.m. update. lib.arizona.edu returned 200; repository.arizona.edu returned 403. No University of Arizona entry on ransomware.live.",
+        "source": "https://it.arizona.edu/incident"
+      },
+      {
+        "at": "2026-12-31T16:51:00",
+        "event": "University message to faculty and staff from the president and provost: the university plans to reopen on Monday 4 January; ERP systems and email are not available; UAGuest WiFi is working; some systems will remain unavailable; payroll will proceed as planned (time zone not stated on the page).",
+        "source": "https://it.arizona.edu/incident"
+      },
+      {
+        "at": "2027-01-01T13:40:51Z",
+        "event": "Incident page re-read; newest entry is the 31 December 4:51 p.m. message. lib.arizona.edu returned 200 at 13:40:52Z; repository.arizona.edu returned 403. No University of Arizona entry among 90 'arizona' victims on ransomware.live (newest listed 30 December, a health insurer). Web search found no press newer than 30 December.",
         "source": "https://it.arizona.edu/incident"
       }
     ],
@@ -1165,18 +1326,49 @@
         "retrieved_at": "2026-12-31",
         "quote": "HTTP 403",
         "relevance": "Same 403 response (239 bytes) as on 29 and 30 December. lib.arizona.edu answered HTTP 200 in 0.9 s at 13:38:02Z."
+      },
+      {
+        "url": "https://it.arizona.edu/incident",
+        "title": "Cybersecurity Incident Updates, 31 December message to faculty and staff",
+        "publisher": "University of Arizona",
+        "kind": "official",
+        "published_at": "2026-12-31T16:51:00",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "the university plans to reopen as scheduled on Monday, January 4. We ask all faculty and staff to return to work as planned",
+        "relevance": "Message headed 'December 31, 2026, 4:51 p.m.' and signed by President Suresh Garimella and Provost Patricia A. Prelock. Also says: 'We understand that how you go about your work will likely change for many of you, due to the lack of access to our ERP systems and email', 'The UAGuest WiFi network is working.' and 'some systems will remain unavailable'. It thanks the Arizona Department of Homeland Security for support. No incident type, no restoration date."
+      },
+      {
+        "url": "https://lib.arizona.edu/",
+        "title": "Direct HTTP check with a browser User-Agent, 1 January",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2027-01-01T13:40:51Z",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "HTTP 200",
+        "relevance": "lib.arizona.edu answered HTTP 200 in 0.8 s; https://repository.arizona.edu/ returned HTTP 403 in 0.6 s in the same run (same as 29-31 December)."
+      },
+      {
+        "url": "https://api.ransomware.live/v2/searchvictims/arizona",
+        "title": "ransomware.live victim search for 'arizona', 1 January",
+        "publisher": "Watchmen (own observation)",
+        "kind": "observation",
+        "published_at": "2027-01-01T13:41:00Z",
+        "retrieved_at": "2027-01-01T13:45:00Z",
+        "quote": "HTTP 200",
+        "relevance": "90 entries matching 'arizona'; none is the University of Arizona or arizona.edu (newest: Blue Cross Blue Shield of Arizona, 30 December). No group is listed as claiming the university as of 13:41Z on 1 January."
       }
     ],
     "claims": [],
-    "content_availability": "Services behind the university login (including email and UAWiFi) were still offline as of the 30 December update; the FAQs say restoration will be phased and not complete on 4 January. lib.arizona.edu answered on 31 December. repository.arizona.edu returned HTTP 403 'Forbidden' on 29, 30 and 31 December, so it could not be confirmed as reachable; the cause is unknown.",
+    "content_availability": "Services behind the university login (including email and UAWiFi) were still offline as of the 31 December message; the university says some systems will remain unavailable after the 4 January reopening. lib.arizona.edu answered on 1 January. repository.arizona.edu returned HTTP 403 'Forbidden' on 29 and 30 December and 1 January, so it could not be confirmed as reachable; the cause is unknown.",
     "open_questions": [
       "Whether licensed journals and databases are reachable by staff and students (updates say applications that need a NetID and password remain offline; library databases are not named).",
-      "Nature of the incident: the university's updates and FAQs through 30 December say the cause is under investigation; no attribution was found in press or on ransomware.live on 31 December. A dean's message reported by the Arizona Daily Star calls it 'a very sophisticated cyberattack' aimed at several universities; the university's page does not say so.",
-      "When access will be restored: the FAQs say not all systems will be back by the 4 January reopening; no date is given. 'Several months at least' for full resolution is reported second-hand, not stated by the university.",
+      "Nature of the incident: the university's updates and FAQs through 31 December say the cause is under investigation; no attribution was found in press or on ransomware.live on 1 January. A dean's message reported by the Arizona Daily Star calls it 'a very sophisticated cyberattack' aimed at several universities; the university's page does not say so.",
+      "When access will be restored: the 31 December message says the university plans to reopen on 4 January but 'some systems will remain unavailable', including ERP systems and email; no restoration date is given. 'Several months at least' for full resolution is reported second-hand (Arizona Daily Star, 30 December), not stated by the university.",
       "Whether personal, financial or research data was taken: the FAQs say this cannot be confirmed.",
-      "Why repository.arizona.edu has returned HTTP 403 since 29 December after returning 200 on 28 December (outage or block of automated clients)."
+      "Why repository.arizona.edu has returned HTTP 403 since 29 December after returning 200 on 28 December (outage or block of automated clients); still 403 on 1 January.",
+      "No press newer than 30 December was found in a web search on 1 January."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T13:56:43Z"
   },
   {
     "slug": "healthdata-gov-2026-12",
@@ -1416,7 +1608,7 @@
     "stated_reason_quote": "国内多所高校已出现论文、课件、实验数据被加密且无法恢复的情况",
     "stated_reason_source": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqcii5840616.shtml",
     "reason_basis": "reported",
-    "summary": "Media reports say Nanjing University of Information Science and Technology (NUIST) told its staff and students on 25 December that ransomware had encrypted papers, course materials and experimental data at several Chinese universities beyond recovery, without naming them. The earliest report found is by The Paper (澎湃新闻), published at 13:06 on 27 December; it gives the sentence as reported speech after '称' ('said'), not in quotation marks, and later reports (Ningbo, Eastmoney, Tencent, Sohu, CERNET) repeat The Paper's wording. The notice on NUIST's own bulletin site, read again on 31 December, has the same text as on 29 and 30 December and does not contain that sentence; its attached Word file, read on 31 December, uses the words 'cannot be recovered' only as general advice to back up data. The bulletin page's server reports it was last written on 28 December at 02:17 UTC, after the first reports, but that does not show whether the text was changed, and no archived copy from before 28 December was found. No outlet has corrected the report, no university has been named as a victim, and no affected university or authority has made a statement, so the losses are not established.",
+    "summary": "Media reports say Nanjing University of Information Science and Technology (NUIST) told its staff and students on 25 December that ransomware had encrypted papers, course materials and experimental data at several Chinese universities beyond recovery, without naming them. The earliest report found is by The Paper (澎湃新闻), published at 13:06 on 27 December; it gives the sentence as reported speech after '称' ('said'), not in quotation marks, and later reports (Ningbo, Eastmoney, Tencent, Sohu, CERNET, Yicai Global) repeat The Paper's wording. The notice on NUIST's own bulletin site, read again on 1 January, has the same text as on 29, 30 and 31 December and does not contain that sentence; its attached Word file, read on 31 December, uses the words 'cannot be recovered' only as general advice to back up data. The bulletin page's server reports it was last written on 28 December at 02:17 UTC, after the first reports, but that does not show whether the text was changed, and no archived copy from before 28 December was found. No outlet has corrected the report, no university has been named as a victim, and no affected university or authority has made a statement, so the losses are not established.",
     "timeline": [
       {
         "at": "2026-12-25",
@@ -1446,6 +1638,11 @@
       {
         "at": "2026-12-31T13:38:06Z",
         "event": "Watchmen re-read the NUIST notice (HTTP 200, same title, date and text; the sentence is not in it) and its attached Word file (created and last modified 2026-12-25T03:22:32Z per its metadata; no sentence about other universities). The page's Last-Modified header is 28 December 02:17:33 GMT. No correction by any outlet and no statement by a named university found.",
+        "source": "https://bulletin.nuist.edu.cn/info/1015/58814.htm"
+      },
+      {
+        "at": "2027-01-01T13:41:10Z",
+        "event": "Watchmen re-read the NUIST notice on its own bulletin site: still up (HTTP 200), same title, date line 2026-12-25 and same text; the sentence about other universities is not in it. The Last-Modified header now reads 28 December 2026 02:17:01 GMT (02:17:33 on 31 December), still after the first media report. Searches in Chinese and English found no named university, no statement by an affected university or an authority, and no correction; Yicai Global also repeats the sentence.",
         "source": "https://bulletin.nuist.edu.cn/info/1015/58814.htm"
       }
     ],
@@ -1569,16 +1766,36 @@
         "retrieved_at": "2026-12-31",
         "quote": "国内多所高校已出现论文、课件、实验数据被加密且无法恢复的情况",
         "relevance": "Reprint of The Paper's text (credits 澎湃新闻记者 钟煜豪). English: 'several universities in China have had papers, course materials and experimental data encrypted and unrecoverable.' Eastmoney (13:49, source 澎湃新闻), Tencent News (20:13 on 27 December) and Sohu reprints repeat the same sentence; none adds a source beyond the NUIST notice or names a victim. Saved as sweep-b/cn1.html (others cn2-cn5)."
+      },
+      {
+        "url": "https://bulletin.nuist.edu.cn/info/1015/58814.htm",
+        "title": "关于防范勒索病毒的紧急通知 (NUIST bulletin), read again 1 January 2027",
+        "publisher": "Nanjing University of Information Science and Technology, Information Construction and Data Management Center",
+        "kind": "observation",
+        "published_at": "2026-12-25",
+        "retrieved_at": "2027-01-01T13:41:10Z",
+        "quote": "近期勒索病毒攻击频发，利用AI实施的网络攻击明显增多。为保障我校网络与数据安全，现将有关要求通知如下：",
+        "relevance": "Read HTTP 200; same text as on 29 to 31 December. English: 'Recently ransomware attacks have been frequent, and AI-enabled network attacks have clearly increased. To protect our university's network and data security, the requirements are as follows:'. A search of the page text found none of 多所高校 (several universities) or 无法恢复 (cannot be recovered). Response header 'Last-Modified: Mon, 28 Dec 2026 02:17:01 GMT'; yesterday's reading was 02:17:33, so the server's timestamp moves by seconds between reads, which suggests it is regenerated rather than a sign of an edit (not established)."
+      },
+      {
+        "url": "https://www.yicaiglobal.com/news/chinese-universities-sound-alarm-over-growing-hacker-threat",
+        "title": "Chinese Universities Sound Alarm Over Growing Hacker Threat",
+        "publisher": "Yicai Global",
+        "kind": "news",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2027-01-01T13:41:10Z",
+        "quote": "with several Chinese universities reporting cases in which academic papers, teaching materials and experimental data were encrypted and could not be recovered",
+        "relevance": "English-language outlet attributing the same sentence to NUIST's notice; it names no affected university. It separately says another university in Hunan province said a local Chinese company was hit by a ransomware attack by overseas hackers (a different notice). Repeats the media claim; it is not a statement by an affected university or authority. Publication date taken from the page's related-links listing, approximate."
       }
     ],
     "claims": [],
     "content_availability": "Unknown. The NUIST notice and its attachment are public on its bulletin site (published 2026-12-25).",
     "open_questions": [
-      "Which universities were affected and when. No affected university had been named or had made a statement in searches on 2026-12-31 (Chinese and English).",
+      "Which universities were affected and when. No affected university had been named or had made a statement in searches on 2027-01-01 (Chinese and English); no statement by the Ministry of Education, CERNET or the police was found.",
       "How much research data was lost.",
-      "Where the sentence about other universities comes from: The Paper (27 December 13:06) first gave it as reported speech attributed to the NUIST notice, and other outlets repeat The Paper's wording; it is not in the notice text on NUIST's bulletin site (read 29, 30 and 31 December) nor in its attachment (read 29 and 31 December). The page was last written by the server on 28 December 02:17 UTC, after the first report; whether its text changed is not known, and no earlier archived copy was found. No outlet has said it asked NUIST, and none has published a correction.",
+      "Where the sentence about other universities comes from: The Paper (27 December 13:06) first gave it as reported speech attributed to the NUIST notice, and other outlets repeat The Paper's wording; it is not in the notice text on NUIST's bulletin site (read 29 December to 1 January) nor in its attachment (read 29 and 31 December). The page was last written by the server on 28 December 02:17 UTC, after the first report; whether its text changed is not known, and no earlier archived copy was found. No outlet has said it asked NUIST, and none has published a correction.",
       "Whether NUIST sent a different version (for example by email or a WeChat account) to staff and students; none was found."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T13:56:43Z"
   }
 ]

@@ -259,10 +259,10 @@
   },
   {
     "slug": "audit-science-2026-image-and-data-reuse",
-    "title": "Audit Science: 4,038 papers listed for reused images, duplicated data series or synthetic data",
+    "title": "Audit Science: 4,149 papers listed for reused images, duplicated data series or synthetic data (count of 1 January 2027)",
     "scope": "set",
     "paper": null,
-    "papers_count": 4038,
+    "papers_count": 4149,
     "papers_list_url": "https://audit.science/",
     "institutions": [],
     "field": "many fields, mostly biomedical",
@@ -284,7 +284,7 @@
     "response": null,
     "response_quote": null,
     "response_source": null,
-    "summary": "Audit Science, built by Marcus Buffett, runs automated scanners over open-access papers and publishes only findings that pass an auditor agent and an independent adversarial reviewer; on 31 December 2026 it reported 2,081,234 papers audited and 5,520 confirmed findings. Its own feed that day listed 4,038 papers under four issue types that describe images reused under different labels, data series copied or shifted from other series, or values matching synthetic or random-number output; on 30 December the same query gave 3,714. It describes its findings as discrepancies that change an outcome or undermine a key figure, and says it makes no allegation about intent. On 17 December Kingy AI re-checked four of its leads against the published files and found the files matched, while saying a match cannot establish intent; that reproduces the anomalies and does not change the status. No publisher, journal or institution has answered for the set as a whole.",
+    "summary": "Audit Science, built by Marcus Buffett, runs automated scanners over open-access papers and publishes only findings that pass an auditor agent and an independent adversarial reviewer; on 31 December 2026 it reported 2,081,234 papers audited and 5,520 confirmed findings. Its own feed that day listed 4,038 papers under four issue types that describe images reused under different labels, data series copied or shifted from other series, or values matching synthetic or random-number output; on 30 December the same query gave 3,714, and on 1 January 2027 it gave 4,149, with the site reporting 2,633,233 papers audited and 5,663 findings. It describes its findings as discrepancies that change an outcome or undermine a key figure, and says it makes no allegation about intent. On 17 December Kingy AI re-checked four of its leads against the published files and found the files matched, while saying a match cannot establish intent; that reproduces the anomalies and does not change the status. No publisher, journal or institution has answered for the set as a whole.",
     "timeline": [
       {
         "at": "2026-12-14",
@@ -309,6 +309,11 @@
       {
         "at": "2026-12-31",
         "event": "Our check: 4,038 papers were listed under the four issue types (5,113 papers with any finding); the site reported 2,081,234 papers audited and 5,520 confirmed findings.",
+        "source": "https://audit.science/rpc/findings.list?issue_types=cross_paper_image_reuse&issue_types=synthetic_or_prng_data&issue_types=unexplained_image_duplication&issue_types=vector_or_data_duplication"
+      },
+      {
+        "at": "2027-01-01",
+        "event": "Our check: 4,149 papers were listed under the four issue types (4,038 on 31 December); the site reported 2,633,233 papers audited and 5,663 findings. No notice or answer for the set as a whole was found.",
         "source": "https://audit.science/rpc/findings.list?issue_types=cross_paper_image_reuse&issue_types=synthetic_or_prng_data&issue_types=unexplained_image_duplication&issue_types=vector_or_data_duplication"
       }
     ],
@@ -522,6 +527,16 @@
         "retrieved_at": "2026-12-31",
         "quote": "Initialize Science Audit v2 monorepo (Rust workspace, Postgres schema, legacy Python archive)",
         "relevance": "The earliest commit, 14 December 2026; it calls the code version 2, so an earlier version existed."
+      },
+      {
+        "url": "https://audit.science/",
+        "title": "Audit Science — What peer review missed",
+        "publisher": "Audit Science",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:43:00Z",
+        "quote": "2,633,233 papers audited, 5,663 findings",
+        "relevance": "The site's own totals on 1 January 2027, from the page's description line. Its findings feed for the four issue types in this record gave a total of 4,149 papers the same day."
       }
     ],
     "open_questions": [
@@ -531,7 +546,7 @@
       "Some listings say the authors describe restricted data or that a shared control is possible; whether any listed paper discloses synthetic or reused data was not checked paper by paper.",
       "The 40 Parkinson’s image findings that Casey Handmer reproduced are also in this set (see handmer-2026-parkinsons-skin-cancer-als-image-reuse). The Duped portal (rtrd.dev/duped) says 74 of its image findings were cross-verified by Audit Science; the overlap was not measured."
     ],
-    "reviewed_at": "2026-12-31T14:01:46Z"
+    "reviewed_at": "2027-01-01T14:00:02Z"
   },
   {
     "slug": "ariely-2002-psychsci-deadlines",

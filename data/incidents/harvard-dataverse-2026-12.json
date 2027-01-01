@@ -1,6 +1,6 @@
 {
   "slug": "harvard-dataverse-2026-12",
-  "title": "Harvard Dataverse offline from 22 December, read-only since 29 December; spokesperson cites cybersecurity risk, the Crimson reports",
+  "title": "Harvard Dataverse read-only since 29 December after going offline on 22 December; no date for full service; spokesperson cites cybersecurity risk, the Crimson reports",
   "operator": "Harvard University (Institute for Quantitative Social Science, Harvard Library and Harvard University Information Technology)",
   "hosts": [
     "dataverse.harvard.edu"
@@ -22,7 +22,7 @@
   "stated_reason_quote": "Though the Dataverse website did not state a reason for the outage, Bailey confirmed in a later statement that Dataverse was also taken offline due to cybersecurity risks.",
   "stated_reason_source": "https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/",
   "reason_basis": "reported",
-  "summary": "Harvard Dataverse, the public research data repository at dataverse.harvard.edu, went offline on 22 December 2026 and has been readable in read-only mode since 29 December. On 31 December the home page loaded in a browser with the same banner as on 30 December: read-only, \"We have no indication that any data was lost\", logins, new accounts, Globus storage and editing, uploading or deleting unavailable, and an update to be posted after the winter break ends on 4 January 2027; the separate status page, still last updated 29 December, says \"No data was lost during our service outage\" and expects full service to return gradually during the week of 4 January. The only stated cause is second-hand: The Harvard Crimson reported that a HUIT spokesperson called the shutdown a precaution to reduce cybersecurity risk during the winter recess, and the Boston Globe, updated on 30 December, says Harvard did not respond to its own request for comment; no Harvard channel gives a cause in its own words. Separately, FAS Research Computing reported brute-force and password-reset attempts on its account portal with \"no signs of compromise\" and shut off twelve of its own sites at HUIT Security's request; no source says whether the Dataverse shutdown is part of the same response. Posts on X with millions of combined views, among them one by Rep. Thomas Massie on 29 December, link the outage to AI-detected research fraud or to data being deleted; none offers evidence of either, and DataCite lists no Harvard Dataverse DOI record created or changed since 22 December, which covers metadata only. Our API requests got HTTP 429 on 30 and 31 December, and two data projects report HTTP 403 for automated downloads since the restoration; Harvard has not said whether these limits are intended.",
+  "summary": "Harvard Dataverse, the public research data repository at dataverse.harvard.edu, went offline on 22 December 2026 and has been read-only since 29 December. On 1 January 2027 the home page and a dataset page loaded in a browser with the banner unchanged since 30 December: \"We have no indication that any data was lost\", logins, new accounts, Globus storage and editing, uploading or deleting unavailable, and an update on restoring full service to be posted after the winter break ends on 4 January 2027. The separate status page was rewritten on 31 December to the same words, dropping \"No data was lost during our service outage\" and the week of 4 January for full service; no Harvard page now gives a date. The only stated cause is second-hand: The Harvard Crimson reported that a HUIT spokesperson called the shutdown a precaution to reduce cybersecurity risk during the winter recess, and the Boston Globe says Harvard did not answer its own request; no Harvard channel gives a cause in its own words. Separately, FAS Research Computing reported brute-force and password-reset attempts on its account portal with \"no signs of compromise\" and shut off twelve of its own sites at HUIT Security's request; no source says whether the Dataverse shutdown is part of the same response. Posts on X with millions of combined views, one by Rep. Thomas Massie, link the outage to AI-detected research fraud or to data being deleted; none offers evidence, and DataCite lists no Harvard Dataverse DOI record created or changed since 22 December, which covers metadata only. Our API requests got HTTP 429 from 30 December to 1 January, and a data project still reports HTTP 403 for automated downloads; Harvard has not said whether these limits are intended.",
   "timeline": [
     {
       "at": "2026-12-15T01:16:29Z",
@@ -155,6 +155,11 @@
       "source": "https://dataverse.harvard.edu/"
     },
     {
+      "at": "2026-12-29T12:43:01Z",
+      "event": "Ben Silone posts on X a list of twelve research sites that went down, Harvard Dataverse among them, 'at the same time research errors and fraud has been making the news', and asks whether it is a coincidence. About 394,000 views by 1 January; ZeroHedge embedded it on 30 December.",
+      "source": "https://x.com/bsilone/status/2137892141988725188"
+    },
+    {
       "at": "2026-12-29T12:50:39Z",
       "event": "Rep. Thomas Massie posts on X that three major research repositories have gone offline 'on the heels of AI assisted discoveries of widespread fraud in the datasets'. The post names no repository; coverage ties it to Harvard Dataverse. About 2.7 million views by 31 December.",
       "source": "https://x.com/RepThomasMassie/status/2137894062149763138"
@@ -255,6 +260,16 @@
       "source": "https://www.bostonglobe.com/2026/12/30/business/harvard-springer-cyberattack-research-data/"
     },
     {
+      "at": "2026-12-31",
+      "event": "Harvard rewrites the Dataverse status page (page time 11:35 AM, zone not given) to the site banner's wording: 'We have no indication that any data was lost' and an update after the winter break ending 4 January 2027. The 29 December wording ('No data was lost during our service outage'; gradual restoration during the week of 4 January) is gone. Our read at 13:38 UTC on 31 December still showed the 29 December notice.",
+      "source": "https://support.dataverse.harvard.edu/status"
+    },
+    {
+      "at": "2026-12-31T13:05:39Z",
+      "event": "DysruptionHub reports the FASRC portal lockouts and the Dataverse shutdown together and says Harvard has not said whether the attack prompted either. It cites no new Harvard statement.",
+      "source": "https://dysruptionhub.com/harvard-research-computing-cyberattack/"
+    },
+    {
       "at": "2026-12-31T13:37:46Z",
       "event": "Watchmen browser read: the home page loads with the same read-only banner as on 30 December, word for word ('We have no indication that any data was lost'; update after the winter break ending 4 January 2027).",
       "source": "https://dataverse.harvard.edu/"
@@ -288,6 +303,41 @@
       "at": "2026-12-31T13:41:25Z",
       "event": "Carnegie Mellon's DataShop does not answer our request (connection timed out).",
       "source": "https://pslcdatashop.web.cmu.edu/"
+    },
+    {
+      "at": "2026-12-31T21:22:43Z",
+      "event": "A data project's automated check still cannot fetch its eight Harvard Dataverse files (HTTP 403 in the issue body).",
+      "source": "https://github.com/nikmarch/open-data-duck/issues/1862#issuecomment-8265744843"
+    },
+    {
+      "at": "2027-01-01T13:40:45Z",
+      "event": "Our first API request of the day gets HTTP 429 'Too Many Requests'. Plain requests to the status page now get HTTP 403 'Access Denied'; a headless browser with a normal browser user agent reads it.",
+      "source": "https://dataverse.harvard.edu/api/info/version"
+    },
+    {
+      "at": "2027-01-01T13:40:59Z",
+      "event": "Watchmen browser read of the status page: 'Last updated: December 31, 2026, at 11:35 AM', worded exactly like the site banner, with no date for full service.",
+      "source": "https://support.dataverse.harvard.edu/status"
+    },
+    {
+      "at": "2027-01-01T13:41:01Z",
+      "event": "Watchmen browser read: the home page loads with the banner unchanged since 30 December, and at 13:41:20 UTC a dataset page loads with it too.",
+      "source": "https://dataverse.harvard.edu/"
+    },
+    {
+      "at": "2027-01-01T13:41:28Z",
+      "event": "The search API (read in a browser) and, at 13:41:35 UTC, the file download that worked on 29 December answer HTTP 429, so downloads were not tested.",
+      "source": "https://dataverse.harvard.edu/api/access/datafile/13685143"
+    },
+    {
+      "at": "2027-01-01T13:41:35Z",
+      "event": "DataCite still lists no Harvard Dataverse DOI created after 2026-12-22T08:09:37Z and none updated after 2026-12-22T13:35:03Z (822,734 records), consistent with deposits and edits still being closed.",
+      "source": "https://api.datacite.org/dois?client-id=gdcc.harvard-dv&sort=-created&page[size]=1"
+    },
+    {
+      "at": "2027-01-01T13:42:27Z",
+      "event": "No other Harvard channel has anything new: HUIT's dashboard reads 'All Systems Operational' with no Dataverse incident; FASRC's page is unchanged since 24 December; the Dataverse Bluesky accounts, IQSS news, Dataverse Support news, the dataverse-community group, Harvard Library news and the Gazette say nothing on the outage.",
+      "source": "https://status.huit.harvard.edu/api/v2/summary.json"
     }
   ],
   "sources": [
@@ -1140,6 +1190,156 @@
       "retrieved_at": "2026-12-31T13:40:24Z",
       "quote": "None of Harvard’s 822,734 public records changed after December 22. That can’t prove no file was touched inside, but you can test that yourself now that both are back.",
       "relevance": "A check of the cover-up claims based on the DataCite and Crossref registers, matching our own DataCite reading. The page says an AI agent of the company wrote it, that it did not open Harvard's websites, and that the company sells AI agents. Not an independent fact-checker."
+    },
+    {
+      "url": "https://support.dataverse.harvard.edu/status",
+      "title": "Status | Dataverse Support",
+      "publisher": "Harvard Dataverse Support",
+      "kind": "status-page",
+      "published_at": "2026-12-31",
+      "retrieved_at": "2027-01-01T13:40:59Z",
+      "quote": "Harvard Dataverse Repository is available in read-only mode. Publicly accessible content can be viewed through the main pages. New account creation, logins, Globus storage access, and editing, uploading or deleting content are temporarily unavailable. We have no indication that any data was lost. We will post an update after the University winter break, ending January 4, 2027, with more information on restoring full service. We apologize for the inconvenience and appreciate your patience. (Last updated: December 31, 2026, at 11:35 AM)",
+      "relevance": "The status page was rewritten on 31 December (page time 11:35 AM, zone not given) to the site banner's wording. It drops 'No data was lost during our service outage' and the expectation of a gradual restoration during the week of 4 January 2027. Read in a headless browser with a normal browser user agent; plain requests got an 'Access Denied' page (see the next source)."
+    },
+    {
+      "url": "https://support.dataverse.harvard.edu/status",
+      "title": "Status page: 'Access Denied' to plain requests, 1 January",
+      "publisher": "Harvard Dataverse Support (Akamai edge)",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:40:45Z",
+      "quote": "You don't have permission to access \"http://support.dataverse.harvard.edu/status\" on this server.",
+      "relevance": "A plain request and a headless browser with its default user agent got HTTP 403 'Access Denied' from the page's edge network on 1 January; a headless browser with a normal browser user agent read the page. On earlier days plain reads were not refused this way. The quote checker may be refused too."
+    },
+    {
+      "url": "https://dataverse.harvard.edu/",
+      "title": "Harvard Dataverse home page banner, 1 January",
+      "publisher": "Harvard Dataverse",
+      "kind": "official",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:01Z",
+      "quote": "Harvard Dataverse Repository is available in read-only mode. Publicly accessible content can be viewed through the main pages. New account creation, logins, Globus storage access, and editing, uploading or deleting content are temporarily unavailable. We have no indication that any data was lost. We will post an update after the University winter break, ending January 4, 2027, with more information on restoring full service.",
+      "relevance": "The site banner is unchanged since 30 December, word for word. Read in a headless browser; a plain request got an AWS WAF challenge (HTTP 202, 'x-amzn-waf-action: challenge') at 13:41:35 UTC."
+    },
+    {
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TJCLKP",
+      "title": "Harvard Dataverse dataset page (doi:10.7910/DVN/TJCLKP), 1 January",
+      "publisher": "Harvard Dataverse",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:20Z",
+      "quote": "Open Source at Harvard (Harvard University)",
+      "relevance": "A public dataset page loads in a browser with the read-only banner."
+    },
+    {
+      "url": "https://dataverse.harvard.edu/api/info/version",
+      "title": "Harvard Dataverse API: HTTP 429 to our first request, 1 January",
+      "publisher": "Harvard Dataverse",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:40:45Z",
+      "quote": "Too Many Requests The user has sent too many requests in a given amount of time.",
+      "relevance": "Our first API request of the day was refused with HTTP 429, as on 30 and 31 December."
+    },
+    {
+      "url": "https://dataverse.harvard.edu/api/search?q=election&per_page=1",
+      "title": "Harvard Dataverse search API: HTTP 429 in a browser, 1 January",
+      "publisher": "Harvard Dataverse",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:28Z",
+      "quote": "Too Many Requests The user has sent too many requests in a given amount of time.",
+      "relevance": "The search API refused a request made from a headless browser as well."
+    },
+    {
+      "url": "https://dataverse.harvard.edu/api/access/datafile/13685143",
+      "title": "Harvard Dataverse file download: HTTP 429, 1 January",
+      "publisher": "Harvard Dataverse",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:35Z",
+      "quote": "Too Many Requests The user has sent too many requests in a given amount of time.",
+      "relevance": "The file download that worked for us on 29 December was refused with HTTP 429, so downloads remain untested since then."
+    },
+    {
+      "url": "https://api.datacite.org/dois?client-id=gdcc.harvard-dv&sort=-created&page[size]=1",
+      "title": "DataCite: newest Harvard Dataverse DOI",
+      "publisher": "DataCite",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:41:35Z",
+      "quote": "{\"total\":822734,\"doi\":\"10.7910/dvn/akn5ym\",\"created\":\"2026-12-22T08:09:37Z\"}",
+      "relevance": "Still no Harvard Dataverse DOI created after 2026-12-22T08:09:37Z; sorted by update, the newest is 10.7910/dvn/wxr8gs, updated 2026-12-22T13:35:03Z. Consistent with deposits and edits still being closed."
+    },
+    {
+      "url": "https://status.huit.harvard.edu/api/v2/summary.json",
+      "title": "HUIT status dashboard summary (JSON)",
+      "publisher": "Harvard University Information Technology",
+      "kind": "status-page",
+      "published_at": null,
+      "retrieved_at": "2027-01-01T13:42:20Z",
+      "quote": "All Systems Operational",
+      "relevance": "HUIT's dashboard lists no incident after 14 December 2026 and none about Dataverse in December."
+    },
+    {
+      "url": "https://status.rc.fas.harvard.edu/",
+      "title": "FAS Research Computing - Status",
+      "publisher": "FAS Research Computing, Harvard",
+      "kind": "status-page",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2027-01-01T13:42:20Z",
+      "quote": "These sites and their associated services will remain unavailable for the duration of winter recess (12/24 - 1/4). FASRC will provide updates after the break.",
+      "relevance": "Unchanged since 24 December (newest entry 4:26 PM UTC that day); Dataverse is not mentioned."
+    },
+    {
+      "url": "https://bsky.app/profile/harvarddataverse.bsky.social",
+      "title": "Harvard Dataverse on Bluesky",
+      "publisher": "Harvard Dataverse",
+      "kind": "social",
+      "published_at": "2026-12-22T17:46:51Z",
+      "retrieved_at": "2027-01-01T13:42:27Z",
+      "quote": "Announcing our official Dataverse Newsletter!",
+      "relevance": "The newest post on the Harvard Dataverse account (and the same on @dataverseorg.bsky.social) is still this 22 December newsletter post; nothing on the outage. IQSS on Bluesky last posted 1 December."
+    },
+    {
+      "url": "https://dysruptionhub.com/harvard-research-computing-cyberattack/",
+      "title": "Cyberattack locks Harvard researchers out of file systems",
+      "publisher": "DysruptionHub",
+      "kind": "news",
+      "published_at": "2026-12-31T13:05:39Z",
+      "retrieved_at": "2027-01-01T13:43:00Z",
+      "quote": "Harvard has not said whether the attack prompted those shutdowns or the earlier Dataverse closure.",
+      "relevance": "A cyber-incident news site that ties together the FASRC portal attempts and the Dataverse shutdown, relying on FASRC's notice, the Crimson and the Globe. It adds no Harvard statement on Dataverse. Its headline calls the portal events a cyberattack; FASRC's own notice reports 'no signs of compromise'."
+    },
+    {
+      "url": "https://x.com/bsilone/status/2137892141988725188",
+      "title": "Post by Ben Silone (@bsilone)",
+      "publisher": "X",
+      "kind": "claim",
+      "published_at": "2026-12-29T12:43:01Z",
+      "retrieved_at": "2027-01-01T13:44:06Z",
+      "quote": "Research paper and data websites that have gone down in the past few days, at the same time research errors and fraud has been making the news. This just a coincidence?",
+      "relevance": "A list of twelve services including Harvard Dataverse, posed as a question. Read through the fxtwitter mirror: about 394,000 views, 695 reposts and 2,909 likes at 13:44 UTC on 1 January 2027."
+    },
+    {
+      "url": "https://www.zerohedge.com/medical/media-blackout-great-ai-audit-flags-potential-research-fraud-sparking-trust-crisis-top",
+      "title": "Major Research Repositories Go Dark As \"Great AI Audit\" Flags Potential Fraud, Sparking 'Trust Crisis' At Top Colleges",
+      "publisher": "ZeroHedge",
+      "kind": "claim",
+      "published_at": "2026-12-30T17:30:00Z",
+      "retrieved_at": "2027-01-01T13:43:56Z",
+      "quote": "The institutions blame cybersecurity, and some of this was in motion before the flagged papers went viral.",
+      "relevance": "Embeds Ben Silone's list; republished by Renegade Tribune on 31 December. It also says 'Harvard's Dataverse is up but read-only until the week of Jan. 4.' It quotes no Harvard statement."
+    },
+    {
+      "url": "https://github.com/nikmarch/open-data-duck/issues/1862#issuecomment-8265744843",
+      "title": "Source upstream unreachable: growthlab_atlas_sitc (comment)",
+      "publisher": "GitHub (nikmarch/open-data-duck)",
+      "kind": "social",
+      "published_at": "2026-12-31T21:22:44Z",
+      "retrieved_at": "2027-01-01T13:45:00Z",
+      "quote": "8 table(s), listed in the issue body",
+      "relevance": "The data project's automated check still could not fetch its eight Harvard Dataverse files on 31 December at 21:22 UTC; the issue body gives HTTP 403 for them. The librarycard issue about 403s to GitHub runners (closed 29 December) and other GitHub issues searched have no update."
     }
   ],
   "claims": [
@@ -1273,29 +1473,39 @@
       "reach": "About 2.72 million views, 5,782 reposts and 33,118 likes at 13:41 UTC on 31 December (fxtwitter mirror). Covered by Soapcentral, which ties it to Harvard Dataverse. Already on the Springer Nature record; added to this record on 31 December.",
       "evidence_offered": "None given for a link. The post names no repository; it links a Grok conversation, which we could not read (HTTP 402).",
       "corroboration": "None found for a link. Harvard's notices give no cause; a HUIT spokesperson cited cybersecurity risk during the winter recess (The Harvard Crimson), and the Boston Globe reports that cover-up accusations came without evidence. Soapcentral reports a reply by Massie, 'Wow, it's worse than I knew. Who do you think is doing this?', which we did not read first-hand. DataCite shows no Harvard Dataverse DOI record created or changed since 22 December (metadata only)."
+    },
+    {
+      "claim": "Research sites, Harvard Dataverse among them, went down at the same time as research errors and fraud were in the news; posed as 'This just a coincidence?' (an implied link).",
+      "made_by": "Ben Silone (@bsilone) on X; embedded by ZeroHedge (30 December) and Renegade Tribune (31 December)",
+      "url": "https://x.com/bsilone/status/2137892141988725188",
+      "made_at": "2026-12-29T12:43:01Z",
+      "reach": "About 394,000 views, 695 reposts and 2,909 likes at 13:44 UTC on 1 January 2027 (fxtwitter mirror). Made before earlier passes but not recorded until now.",
+      "evidence_offered": "A list of twelve services that had outages; none given for a connection.",
+      "corroboration": "None found for a link. The only reason given for the Dataverse shutdown is cybersecurity risk during the winter recess, per a HUIT spokesperson quoted by The Harvard Crimson (https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/); Dataverse errors were recorded on 22 December (https://github.com/craigSochocki/receipts-v2/pull/311). The ZeroHedge article that embeds the post says 'The institutions blame cybersecurity, and some of this was in motion before the flagged papers went viral.'"
     }
   ],
-  "content_availability": "Since 2026-12-29 public datasets and files can be read on Harvard Dataverse in read-only mode (on 29 December we tested a dataset page, the search API and a file download; on 30 and 31 December the home page loaded in a browser, but the API answered our requests with HTTP 429 'Too Many Requests', so downloads were not re-tested, and an automated data project reports HTTP 403 on file downloads on 30 December). The site was briefly unavailable again on 30 December (HTTP 503 at 12:07 UTC, answering again by 13:30 UTC). Harvard says new accounts, logins, Globus storage and uploading, editing or deleting content are unavailable; the status page expects full service to return gradually during the week of 4 January 2027, while the site banner says only that an update will follow the winter break. Descriptions also remain readable at DataCite (for example https://api.datacite.org/dois/10.7910/dvn/tjclkp).",
+  "content_availability": "Since 2026-12-29 public datasets and files can be read on Harvard Dataverse in read-only mode (on 29 December we tested a dataset page, the search API and a file download; from 30 December to 1 January the home page loaded in a browser, and on 1 January a dataset page did too, but the API, the search API and a file download answered our requests with HTTP 429 'Too Many Requests', so downloads were not re-tested, and an automated data project still reports HTTP 403 on file downloads on 31 December). The site was briefly unavailable again on 30 December (HTTP 503 at 12:07 UTC, answering again by 13:30 UTC). Harvard says new accounts, logins, Globus storage and uploading, editing or deleting content are unavailable; since 31 December both the site banner and the status page say only that an update on restoring full service will follow the winter break ending 4 January 2027, with no date for it. Descriptions also remain readable at DataCite (for example https://api.datacite.org/dois/10.7910/dvn/tjclkp).",
   "open_questions": [
     "What caused the 504 errors on 2026-12-22. The Harvard Crimson reports that the University 'disabled' Dataverse that day and that a HUIT spokesperson called the shutdown a cybersecurity precaution, but no source says whether the 504s were part of the shutdown or a failure before it.",
-    "Why the plan changed between December 22 (restore soon at reduced capacity) and December 24 (offline through the break), and then again on December 29 (read-only during the break).",
+    "Why the plan changed between December 22 (restore soon at reduced capacity) and December 24 (offline through the break), then on December 29 (read-only during the break), and why on 30 and 31 December the banner and the status page dropped the week of 4 January as the expected return of full service.",
     "Whether HUIT Security's request to shut off specific sites covered Dataverse. The Crimson reports the spokesperson confirmed Dataverse was taken offline 'due to cybersecurity risks', but not whether it was part of the same request.",
     "Whether the December 21 Dataverse security release is related. The site now runs 6.13.1 (it ran 6.12.1 on 15 December); no source connects the upgrade to the outage.",
-    "Whether any data or accounts were affected. Harvard's status page (updated 29 December) says 'No data was lost during our service outage'; the site banner as reworded by 30 December says 'We have no indication that any data was lost'. Harvard has not explained the change of wording. Nothing says whether accounts or credentials were affected, and logins are still off.",
-    "When full service returns. The status page (still last updated 29 December) expects a gradual restoration during the week of 4 January 2027; the site banner, unchanged on 31 December, gives no date and says an update will be posted after the winter break. The Boston Globe, updated on 30 December, says full operations are expected 'next Monday' (4 January) without naming its source.",
+    "Whether any data or accounts were affected. On 29 December both Harvard pages said 'No data was lost during our service outage'; the site banner by 30 December and the status page on 31 December now say 'We have no indication that any data was lost'. Harvard has not explained the change of wording. Nothing says whether accounts or credentials were affected, and logins are still off.",
+    "When full service returns. Since 31 December neither the site banner nor the status page gives a date; both say an update will be posted after the winter break ending 4 January 2027. The Boston Globe, updated on 30 December, still says full operations are expected 'next Monday' (4 January) without naming its source.",
+    "The time zone of the status page's 'Last updated' times. The 31 December update gives 11:35 AM; our read at 13:38 UTC on 31 December still showed the 29 December notice, which fits Eastern time but the page does not say.",
     "What caused the HTTP 503 our check got at 12:07 UTC on 30 December, how long it lasted, and whether it was connected to the banner being reworded. The site answered again by 13:30 UTC. Harvard has said nothing about it, and no other report of it was found on GitHub or the HUIT and FASRC status pages.",
-    "Whether Harvard Dataverse is deliberately refusing or limiting some automated clients. One data project reports HTTP 403 to GitHub-hosted runners since 25 December (https://github.com/lincolnq/librarycard/issues/51), another reports HTTP 403 on eight file downloads on 30 December (https://github.com/nikmarch/open-data-duck/issues/1862), and our own API requests got HTTP 429 on 30 December and at our first request on 31 December. Harvard has not said whether rate limits or blocks were changed.",
-    "Press: The Harvard Crimson (28 December) and the Boston Globe (30 December, updated that evening) have covered the outage; both rely on the HUIT spokesperson's statement to the Crimson, and the Globe now says Harvard did not respond to it. Web searches on 31 December found no Inside Higher Ed, Chronicle of Higher Education, Times Higher Education, Science, Nature, Retraction Watch, BleepingComputer or The Record coverage, no Crimson follow-up, and no fact-check by Snopes, Reuters, AFP, PolitiFact, Lead Stories or Full Fact. Reddit, X Community Notes and any Harvard Dataverse account on X could not be read.",
-    "The Internet Archive holds no capture of the 24 December or the 29 December status notice; requests on 28 and 29 December produced none, and on 30 and 31 December the Archive refused our requests with HTTP 429, so the status page's wording rests on our own browser reads. The 29 December read-only home page was captured (https://web.archive.org/web/20261229133841/https://dataverse.harvard.edu/). The Archive lists a home-page capture from 2026-12-30T16:45:42Z, after the banner was reworded, but we could not read it (HTTP 429).",
+    "Whether Harvard Dataverse is deliberately refusing or limiting some automated clients. One data project reports HTTP 403 to GitHub-hosted runners since 25 December (https://github.com/lincolnq/librarycard/issues/51, closed 29 December), another still reported HTTP 403 on eight file downloads on 31 December (https://github.com/nikmarch/open-data-duck/issues/1862), our API, search and download requests got HTTP 429 from 30 December to 1 January (on 1 January the search API refused a browser too), and on 1 January plain requests to the support site's status page got HTTP 403 'Access Denied'. Harvard has not said whether rate limits or blocks were changed.",
+    "Press: The Harvard Crimson (28 December) and the Boston Globe (30 December, updated that evening) have covered the outage; both rely on the HUIT spokesperson's statement to the Crimson, and the Globe says Harvard did not respond to it. Neither article has changed since, and there is no Crimson follow-up. Searches on 1 January found no Inside Higher Ed, Chronicle of Higher Education, Times Higher Education, Science, Nature, Retraction Watch, BleepingComputer or The Record coverage, and no fact-check by Snopes, Reuters, AFP, PolitiFact or Lead Stories; smaller sites (DysruptionHub, CASRAI, The Factum) repeat the Crimson and Globe. Reddit, X Community Notes and any Harvard Dataverse account on X could not be read; the fxtwitter mirror showed no community note on the Massie, @disasterforthem or Silone posts on 1 January, which does not show that none exists.",
+    "The Internet Archive holds no capture of the 24, 29 or 31 December status notices; its last capture of the status page is from 22 December, and on 30 and 31 December and 1 January it refused our requests with HTTP 429, so the status page's wording rests on our own browser reads. The 29 December read-only home page was captured (https://web.archive.org/web/20261229133841/https://dataverse.harvard.edu/). The Archive lists a home-page capture from 2026-12-30T16:45:42Z, after the banner was reworded, but we could not read it (HTTP 429).",
     "The 22 December notice spoke of 'reduced capacity' and the 29 December notices of 'read-only mode'; whether these are the same plan is not stated.",
     "Whether the shutdown was planned in advance. Harvard Library's 9 December recess schedule does not mention Dataverse; the spokesperson's statement describes a precaution for the recess but does not say when it was decided.",
     "Whether FASRC's stated reasons for its own shutdowns ('increased threat of cyber attacks and minimal holiday staffing') applied to Dataverse. The HUIT spokesperson's statement cites cybersecurity risk during the recess and does not mention staffing.",
-    "No Harvard channel gives a cause or explains the restoration or the change of wording. As of 31 December there is no new post on the Harvard Dataverse Bluesky accounts (latest 22 December), the IQSS news page (latest 9 November), the Dataverse Support news page, the dataverse-community Google group, Harvard Library news, the Harvard Gazette, the HUIT status dashboard or the FASRC status page; the IQSS GitHub issues updated since 30 December do not concern the outage.",
+    "No Harvard channel gives a cause or explains the restoration or the changes of wording. As of 1 January there is no new post on the Harvard Dataverse or Dataverse Project Bluesky accounts (latest 22 December), the IQSS news page (latest 9 November), the Dataverse Support news page, the dataverse-community Google group, Harvard Library news, the Harvard Gazette, the HUIT status dashboard or the FASRC status page (latest 24 December).",
     "Exactly when read-only service began: between our check at 12:07 UTC and our probe at 13:34 UTC on 29 December. Nemos News Network said on 29 December at 00:09 UTC that the site appeared 'back up' by Monday; our checks on 28 December do not support that.",
     "Kari Lake's X post, which the Crimson reports and Primetimer dates to 27 December, was not found or read, so its exact wording, date and reach are not recorded first-hand. Bill Ackman's 'not a good look' post was read on 30 December; the post in which the Crimson says he called the outages 'a strange coincidence' was not found.",
     "Whether any dataset or file is missing or changed now that the site is readable. No deletion claim names a dataset, and we found no published comparison against archived lists of dataset titles or DOIs.",
     "Which three repositories Rep. Thomas Massie meant in his 29 December post. The post names none; it links a Grok conversation we could not read (HTTP 402), and the reply in which, per Soapcentral, he answered a list that included Harvard Dataverse was not read first-hand.",
     "Whether Carnegie Mellon's DataShop outage, cited in a claim on record, is part of the remote-access restrictions CMU described on 21 December after an 'AI-assisted attack'. CMU's message does not name DataShop, and DataShop did not answer our request on 31 December."
   ],
-  "reviewed_at": "2026-12-31T14:01:46Z"
+  "reviewed_at": "2027-01-01T13:56:43Z"
 }

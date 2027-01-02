@@ -129,5 +129,52 @@
     "title": "Retraction Watch, \"An Einstein Award, a hidden death revealed, 70,000: A look back at 2026\" (30 December 2026)",
     "judged_at": "2026-12-31",
     "why_out_of_scope": "Read in full on 31 December 2026: a roundup of the year's stories with no new claim or finding. The cases it mentions are on record already (Fernandez) or are not fabrication claims (the gene-editing trial death, fictionalised case reports)."
+  },
+  {
+    "slug": "paper-broadside-2026-ai-paper-registry",
+    "title": "Paper Broadside (github.com/stlin256/paper-broadside): volunteer registry of claims about faults in AI and robotics papers (opened 29 December 2026)",
+    "judged_at": "2027-01-02",
+    "why_out_of_scope": "Read on 2 January 2027: the registry held 258 cases (228 on AI, 30 older cross-field retraction notices kept apart), every one marked not assessed (未评估). The AI cases are about scoring rules and code, benchmark leakage, recomputed tables and similar errors; the largest categories are 评测口径 (evaluation protocol, 54) and 评分实现 (scoring implementation, 43), and no case text uses the words for fabrication or falsification (伪造, 篡改, 造假). Its governance page says a listing, a detection result or a retraction cannot alone prove misconduct, intent or personal responsibility. These are claims of error, not claims that data or images are not genuine. Look again if a case alleges made-up or altered results.",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/stlin256/paper-broadside/main/GOVERNANCE.md",
+        "quote": "登记、质疑、检测结果或撤稿均不能单独证明学术不端、主观意图或个人责任。",
+        "translation": "Registration, a challenge, a detection result or a retraction cannot by itself prove academic misconduct, subjective intent or personal responsibility.",
+        "retrieved_at": "2027-01-02T13:45:00Z"
+      },
+      {
+        "url": "https://casrai.org/news/volunteers-ai-tools-186-claims-ai-papers-paper-broadside-tencent-2026",
+        "quote": "The site’s own data mark none of the claims as confirmed by a second team, and none carries a reply from an author.",
+        "retrieved_at": "2027-01-02T13:45:00Z"
+      },
+      {
+        "url": "https://stlin256.github.io/paper-broadside/registry.json",
+        "quote": "\"assessment\": \"未评估\"",
+        "translation": "assessment: not assessed (all 258 cases)",
+        "retrieved_at": "2027-01-02T13:45:00Z"
+      }
+    ],
+    "not_read": "Individual case pages beyond the registry file; Chinese press coverage (Guancha, BlockBeats, Yicai).",
+    "start_at": "https://stlin256.github.io/paper-broadside/"
+  },
+  {
+    "slug": "handmer-2027-nobel-laureates-inconsistencies",
+    "title": "Casey Handmer, “Nobel laureates: Are they good at science relative to AI?” (2 January 2027): 1,005 problems in 663 papers",
+    "judged_at": "2027-01-02",
+    "why_out_of_scope": "Read on 2 January 2027: a language-model screen of laureates' free-to-read papers for numbers, equations and statements that do not agree with each other. It lists inconsistencies and calculation errors, not reused images or generated data, and its maker says most are ordinary slips and that the pages say nothing about why or who. The four red grades rest on notices already on record, not on new claims.",
+    "sources": [
+      {
+        "url": "https://science.caseyhandmer.com/nobel/",
+        "quote": "Most of these are the ordinary slips that every large body of work contains, and a Nobel laureate is often one of many authors.",
+        "retrieved_at": "2027-01-02T13:45:00Z"
+      },
+      {
+        "url": "https://science.caseyhandmer.com/nobel/",
+        "quote": "We say nothing about why it happened or who did it.",
+        "retrieved_at": "2027-01-02T13:45:00Z"
+      }
+    ],
+    "not_read": "The individual entries for the 18 orange and 4 red grades were not read one by one.",
+    "start_at": "https://science.caseyhandmer.com/nobel/"
   }
 ]

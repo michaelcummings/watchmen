@@ -21,7 +21,7 @@
   "stated_reason_quote": null,
   "stated_reason_source": null,
   "reason_basis": "none",
-  "summary": "ntrs.nasa.gov has not answered our scheduled checks on 31 December at 12:08 UTC or on 1 January 2027 at 12:09 UTC (three timeouts each); the site was counted up on 30 December at 12:07 UTC. On 1 January between 13:35 and 13:38 UTC the name resolved to two addresses but the connection to port 443 on both timed out, as did the API address, plain http, sti.nasa.gov and www.sti.nasa.gov, the same as on 31 December. www.nasa.gov and data.nasa.gov answered normally in the same minutes, so this is not a block of all NASA hosts. Requests made through a separate network on both days also got no data in 30 seconds, which does not settle whether the fault is at NASA or on the route to it. The Internet Archive's captures of both sites from 24 December show them working, with no notice of maintenance. We found no notice from NASA about the cause and no report of the outage by anyone else.",
+  "summary": "ntrs.nasa.gov has not answered our scheduled checks on 31 December at 12:08 UTC, 1 January 2027 at 12:09 UTC or 2 January at 12:09 UTC; the site was counted up on 30 December at 12:07 UTC. On 2 January at 13:36 UTC requests to ntrs.nasa.gov (https, its API address and plain http), sti.nasa.gov and www.sti.nasa.gov again timed out after 30 seconds, while www.nasa.gov and data.nasa.gov answered normally, so this is not a block of all NASA hosts. The same day, an independent multi-location checker (check-host.net) reported 'Connection timed out' for ntrs.nasa.gov from eight locations in Europe, Asia and the Middle East and for sti.nasa.gov from eight locations in South America, Asia and Europe (one of them refused the connection instead), while reaching www.nasa.gov from five locations; this points to the site not answering generally rather than only to our route, though it does not show the cause. The Internet Archive's newest captures of both sites are from 24 December and show them working, with no notice of maintenance. We found no notice from NASA about the cause and no report of the outage by anyone else.",
   "timeline": [
     {
       "at": "2026-12-30T12:07:00Z",
@@ -67,6 +67,21 @@
       "at": "2027-01-01T13:54:21Z",
       "event": "The Internet Archive's captures of 24 December, which we could not read on 31 December, loaded: ntrs.nasa.gov (01:52:38 UTC) shows the normal search page and sti.nasa.gov (01:48:17 UTC) its normal home page; neither carries a notice of maintenance or an outage. The Archive reports no newer capture of either.",
       "source": "https://web.archive.org/web/20261224015238/https://ntrs.nasa.gov/"
+    },
+    {
+      "at": "2027-01-02T12:09:00Z",
+      "event": "Scheduled Watchmen check again got no answer from ntrs.nasa.gov (connection timed out after 25 s).",
+      "source": "https://ntrs.nasa.gov/"
+    },
+    {
+      "at": "2027-01-02T13:36:21Z",
+      "event": "Requests made at 13:36:21 UTC each timed out after 30 s: ntrs.nasa.gov (https, /api/citations/search and plain http), sti.nasa.gov and www.sti.nasa.gov. ntrs.nasa.gov still resolves to the same two addresses. www.nasa.gov answered HTTP 200 in 0.17 s and data.nasa.gov HTTP 200 in 0.61 s in the same minute.",
+      "source": "https://ntrs.nasa.gov/"
+    },
+    {
+      "at": "2027-01-02T13:37:38Z",
+      "event": "An independent multi-location checker (check-host.net) reported 'Connection timed out' for https://ntrs.nasa.gov/ from eight locations (Spain, Indonesia, Israel, Iran, Japan, Poland, Singapore, UK) and for https://sti.nasa.gov/ from eight (Brazil, India, Iran, Kazakhstan, Russia, Ukraine; one Iranian node answered 'Connection refused'). In a control run it reached www.nasa.gov (HTTP 200) from five locations. A fetch through a separate network at about 13:40 UTC also got no data from ntrs.nasa.gov in 30 s.",
+      "source": "https://check-host.net/check-result/6603eaa8k88a"
     }
   ],
   "sources": [
@@ -149,15 +164,75 @@
       "retrieved_at": "2027-01-01T13:54:21Z",
       "quote": "STI Compliance and Distribution Services",
       "relevance": "The newest capture of sti.nasa.gov the Archive reports: the normal home page; the words maintenance, outage, unavailable and shutdown do not appear in it."
+    },
+    {
+      "url": "https://ntrs.nasa.gov/",
+      "title": "Watchmen observation of ntrs.nasa.gov, sti.nasa.gov and www.sti.nasa.gov, 2 January 2027",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-02T13:36:51Z",
+      "quote": "curl: (28) Connection timed out after 30000 milliseconds",
+      "relevance": "The answer to each of five requests started at 13:36:21 UTC: ntrs.nasa.gov over https, /api/citations/search?q=apollo, plain http, sti.nasa.gov and www.sti.nasa.gov. ntrs.nasa.gov, sti.nasa.gov and www.sti.nasa.gov all resolve to the same two addresses (161.40.161.143 and 161.40.161.179). A fetch through a separate network at about 13:40 UTC reported 'No data for 30s' for ntrs.nasa.gov."
+    },
+    {
+      "url": "https://www.nasa.gov/",
+      "title": "Watchmen observation of www.nasa.gov and data.nasa.gov, 2 January 2027",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-02T13:36:22Z",
+      "quote": "200 https://www.nasa.gov/",
+      "relevance": "www.nasa.gov answered HTTP 200 in 0.17 s and data.nasa.gov HTTP 200 in 0.61 s in the same minute as the timeouts. The www.nasa.gov home page text contains none of the words lapse, shutdown, maintenance, funding or Technical Reports."
+    },
+    {
+      "url": "https://check-host.net/check-result/6603eaa8k88a",
+      "title": "check-host.net HTTP check of https://ntrs.nasa.gov/ from eight locations, 2 January 2027",
+      "publisher": "check-host.net",
+      "kind": "observation",
+      "published_at": "2027-01-02",
+      "retrieved_at": "2027-01-02T13:37:38Z",
+      "quote": "\"uk1.node.check-host.net\":[[0,6.00554895401001,\"Connection timed out\",null,null]]",
+      "relevance": "An independent checking service with nodes on other networks. All eight nodes (Madrid, Jakarta, Netanya, Qom, Tokyo, Warsaw, Singapore, London) failed: seven with 'Connection timed out', the Qom node with 'Connect timeout'. Report page: https://check-host.net/check-report/6603eaa8k88a."
+    },
+    {
+      "url": "https://check-host.net/check-result/6603eaedk987",
+      "title": "check-host.net HTTP check of https://sti.nasa.gov/ from eight locations, 2 January 2027",
+      "publisher": "check-host.net",
+      "kind": "observation",
+      "published_at": "2027-01-02",
+      "retrieved_at": "2027-01-02T13:37:38Z",
+      "quote": "\"br1.node.check-host.net\":[[0,6.07762217521667,\"Connection timed out\",null,null]]",
+      "relevance": "All eight nodes (Sao Paulo, Mumbai, Shiraz, two in Tehran, Karaganda, Saint Petersburg, Kyiv) failed: five with 'Connection timed out', two with 'Connect timeout' and one with 'Connection refused'. Report page: https://check-host.net/check-report/6603eaedk987."
+    },
+    {
+      "url": "https://check-host.net/check-result/6603f716kfbf",
+      "title": "check-host.net HTTP check of https://www.nasa.gov/ (control), 2 January 2027",
+      "publisher": "check-host.net",
+      "kind": "observation",
+      "published_at": "2027-01-02",
+      "retrieved_at": "2027-01-02T13:38:30Z",
+      "quote": "\"de2.node.check-host.net\":[[1,0.011613130569458,\"OK\",\"200\",\"192.0.66.108\"]]",
+      "relevance": "Control: the same service reached www.nasa.gov with HTTP 200 from all five nodes (Germany, Italy, Portugal, Russia, Vietnam) minutes later, so its failures for ntrs.nasa.gov and sti.nasa.gov are not a fault of the checker."
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=ntrs.nasa.gov",
+      "title": "Internet Archive availability lookup for ntrs.nasa.gov, 2 January 2027",
+      "publisher": "Internet Archive",
+      "kind": "archive",
+      "published_at": null,
+      "retrieved_at": "2027-01-02T13:38:00Z",
+      "quote": "\"timestamp\": \"20261224015238\"",
+      "relevance": "The newest capture the Archive reports is still 24 December 2026. Its CDX index answered HTTP 429 (Too Many Requests), so failed captures after 28 December could not be listed."
     }
   ],
   "claims": [],
   "content_availability": "The Internet Archive's capture of the NTRS home page from 24 December 2026 loaded for us on 1 January 2027 (https://web.archive.org/web/20261224015238/https://ntrs.nasa.gov/). We did not test whether individual reports can be read there.",
   "open_questions": [
-    "NASA has given no reason that we can find. Searched on 31 December and 1 January: web search for NTRS outage and notices, nasa.gov (the NTRS page there returned 404 on 31 December), and the Internet Archive. sti.nasa.gov could not be reached, so its current notices were not read; its capture of 24 December carries none.",
-    "Whether the failure is at NASA or on the route from our address is not known; requests through one separate network on both days also got no answer, which does not settle it.",
-    "When the sites stopped answering: between our checks at 12:07 UTC on 30 December and 12:08 UTC on 31 December. The Internet Archive reports no capture of either site after 24 December.",
-    "No downtime tracker or social post about the outage was found; X, Bluesky, Mastodon, Reddit and Hacker News were not searched directly (web search only)."
+    "NASA has given no reason that we can find. Searched on 31 December, 1 and 2 January: web search for NTRS outage and notices, www.nasa.gov (its home page on 2 January carried no notice of a funding lapse, maintenance or NTRS), and the Internet Archive. sti.nasa.gov could not be reached, so its current notices were not read; its capture of 24 December carries none.",
+    "Whether the failure is at NASA or on the way to it: on 2 January a multi-location checker also could not connect from 16 locations in total (ntrs.nasa.gov and sti.nasa.gov), which points away from a problem on our own route, but nothing shows where the fault lies or whether it is deliberate.",
+    "When the sites stopped answering: between our checks at 12:07 UTC on 30 December and 12:08 UTC on 31 December. The Internet Archive reports no capture of either site after 24 December (its CDX index answered HTTP 429 on 2 January, so a newer failed capture could not be looked for).",
+    "No downtime tracker report or social post about the outage was found; X, Mastodon, Reddit and Hacker News were not searched directly (web search only), and no NASA STI account on Bluesky was found."
   ],
-  "reviewed_at": "2027-01-01T13:56:43Z"
+  "reviewed_at": "2027-01-02T13:49:54Z"
 }

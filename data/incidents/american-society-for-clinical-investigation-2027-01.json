@@ -1,0 +1,133 @@
+{
+  "slug": "american-society-for-clinical-investigation-2027-01",
+  "title": "Journal of Clinical Investigation sites (www.jci.org, insight.jci.org) not answering on 2 January 2027; no reason given",
+  "operator": "American Society for Clinical Investigation",
+  "hosts": [
+    "www.jci.org",
+    "jci.org",
+    "insight.jci.org",
+    "content.the-jci.org"
+  ],
+  "unaffected_hosts": [
+    "the-asci.org"
+  ],
+  "target_slugs": [
+    "jci"
+  ],
+  "status": "ongoing",
+  "started_at": "2027-01-02T12:09:00Z",
+  "ended_at": null,
+  "stated_reason": null,
+  "stated_reason_quote": null,
+  "stated_reason_source": null,
+  "reason_basis": "none",
+  "summary": "Our scheduled check at 12:09 UTC on 2 January 2027 could not reach www.jci.org, the Journal of Clinical Investigation's site, which had answered in every earlier daily check; a re-check at about 13:32 UTC with two retries also timed out. At 13:36 UTC requests to www.jci.org and jci.org over https and http, to the sister journal JCI Insight (insight.jci.org) and to content.the-jci.org all timed out after 30 seconds; all four names resolve to one address at a cloud host. An independent multi-location checker (check-host.net) also got 'Connection timed out' for www.jci.org from eight locations in Europe, Asia and the Middle East, so the failure is not limited to our network, but that does not show its cause. The American Society for Clinical Investigation's own site (the-asci.org) answered normally, and the JCI's Bluesky accounts posted as usual on 1 January without mentioning any problem. Neither the journal nor the society has said anything about it that we could find. Articles can still be read in PubMed Central and Europe PMC.",
+  "timeline": [
+    {
+      "at": "2027-01-01",
+      "event": "www.jci.org answered normally in Watchmen's daily check, as in every earlier check.",
+      "source": "https://www.jci.org/"
+    },
+    {
+      "at": "2027-01-01T14:08:38Z",
+      "event": "The JCI's Bluesky account posted a 2026 cover retrospective; no mention of any site problem.",
+      "source": "https://bsky.app/profile/jci.org/post/3n62eqmbyf32i"
+    },
+    {
+      "at": "2027-01-02T12:09:00Z",
+      "event": "Scheduled Watchmen check got no answer from www.jci.org (connection timed out after 25 s).",
+      "source": "https://www.jci.org/"
+    },
+    {
+      "at": "2027-01-02T13:32:00Z",
+      "event": "Watchmen re-check, with two retries, timed out again.",
+      "source": "https://www.jci.org/"
+    },
+    {
+      "at": "2027-01-02T13:36:21Z",
+      "event": "Requests to www.jci.org and jci.org (https and http), insight.jci.org and content.the-jci.org each timed out after 30 s. All four names resolve to the same address. the-asci.org answered HTTP 200 (redirected to beta.the-asci.org) in 0.63 s in the same minute, with no notice about the journals.",
+      "source": "https://www.jci.org/"
+    },
+    {
+      "at": "2027-01-02T13:37:38Z",
+      "event": "An independent multi-location checker (check-host.net) reported 'Connection timed out' for https://www.jci.org/ from eight locations (Switzerland, Indonesia, two in Israel, Iran, Netherlands, two in Poland); a TCP check of port 443 on the site's address from four more locations also timed out. A fetch through a separate network at about 13:40 UTC got no data in 30 s.",
+      "source": "https://check-host.net/check-result/6603ea92k891"
+    },
+    {
+      "at": "2027-01-02T13:41:18Z",
+      "event": "www.jci.org still did not answer (connection timed out after 20 s).",
+      "source": "https://www.jci.org/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.jci.org/",
+      "title": "Watchmen observation of www.jci.org, jci.org, insight.jci.org and content.the-jci.org, 2 January 2027",
+      "publisher": "Watchmen",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-02T13:36:51Z",
+      "quote": "curl: (28) Connection timed out after 30001 milliseconds",
+      "relevance": "The answer to each of six requests started at 13:36:21 UTC: https://www.jci.org/, https://jci.org/, http://www.jci.org/, http://jci.org/, https://insight.jci.org/ and https://content.the-jci.org/ (the last four reported 30000 or 30001 ms). All resolve to 45.79.183.19, an address of Akamai Connected Cloud (Linode) in New Jersey. The scheduled check at 12:09 UTC and the re-check at about 13:32 UTC also timed out (25 s each); a request at 13:40:58 UTC reported 'Connection timed out after 20001 milliseconds'."
+    },
+    {
+      "url": "https://check-host.net/check-result/6603ea92k891",
+      "title": "check-host.net HTTP check of https://www.jci.org/ from eight locations, 2 January 2027",
+      "publisher": "check-host.net",
+      "kind": "observation",
+      "published_at": "2027-01-02",
+      "retrieved_at": "2027-01-02T13:37:38Z",
+      "quote": "\"nl1.node.check-host.net\":[[0,3.00334215164185,\"Connection timed out\",null,null]]",
+      "relevance": "An independent checking service with nodes on other networks. All eight nodes (Zurich, Jakarta, Tel Aviv, Netanya, Shiraz, Amsterdam, two in Warsaw) failed: seven with 'Connection timed out', the Shiraz node with 'Connect timeout'. A TCP check of 45.79.183.19 port 443 (https://check-host.net/check-result/6603f725ke41) got 'Connection timed out' from Bulgaria, Indonesia, Portugal and Ukraine. In a control run minutes later the same service reached www.nasa.gov with HTTP 200 from five locations. Report page: https://check-host.net/check-report/6603ea92k891."
+    },
+    {
+      "url": "https://the-asci.org/",
+      "title": "Home - The American Society for Clinical Investigation",
+      "publisher": "American Society for Clinical Investigation",
+      "kind": "official",
+      "published_at": null,
+      "retrieved_at": "2027-01-02T13:36:22Z",
+      "quote": "Home - The American Society for Clinical Investigation",
+      "relevance": "The operator's own site answered HTTP 200 (after a redirect to beta.the-asci.org) in the same minute as the journal sites timed out. Its home page text contains none of the words outage, unavailable, maintenance or down: no notice about the journals."
+    },
+    {
+      "url": "https://bsky.app/profile/jci.org/post/3n62eqmbyf32i",
+      "title": "Journal of Clinical Investigation (jci.org) on Bluesky, latest post",
+      "publisher": "Journal of Clinical Investigation",
+      "kind": "social",
+      "published_at": "2027-01-01T14:08:38Z",
+      "retrieved_at": "2027-01-02T13:38:40Z",
+      "quote": "Looking back on 2026 with a year of JCI journal covers!",
+      "relevance": "The journal's newest post when read; neither it nor the JCI Insight account (insight.jci.org, newest post 2027-01-01T17:12:16Z) has posted anything about the sites being unreachable. Read through the public Bluesky API (app.bsky.feed.getAuthorFeed)."
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.jci.org",
+      "title": "Internet Archive availability lookup for www.jci.org and insight.jci.org",
+      "publisher": "Internet Archive",
+      "kind": "archive",
+      "published_at": null,
+      "retrieved_at": "2027-01-02T13:38:00Z",
+      "quote": "\"timestamp\": \"20261220195317\"",
+      "relevance": "The newest capture of www.jci.org the Archive reports is 20 December 2026 (status 200); for insight.jci.org it is 23 December 2026 (20261223225727). The Archive's CDX index answered HTTP 429, so captures or failed captures of the last three days could not be listed."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN:0021-9738%20AND%20IN_EPMC:Y%20AND%20FIRST_PDATE:%5B2026-10-01%20TO%202027-01-02%5D&format=json&pageSize=3&resultType=lite",
+      "title": "Europe PMC search for JCI articles with full text, October 2026 to January 2027",
+      "publisher": "Europe PMC",
+      "kind": "observation",
+      "published_at": null,
+      "retrieved_at": "2027-01-02T13:39:09Z",
+      "quote": "\"hitCount\":141",
+      "relevance": "Europe PMC holds 141 JCI items first published since 1 October 2026 with full text in Europe PMC (for example PMC13869424, published 15 December 2026), so recent articles can still be read there and in PubMed Central while the journal's site is unreachable. Items from the last two weeks (for example doi 10.1172/jci209395, 31 December) are listed without a PMC copy yet."
+    }
+  ],
+  "claims": [],
+  "content_availability": "Full texts of JCI articles are in PubMed Central and Europe PMC (Europe PMC lists 141 with full text first published since October 2026); the newest articles may not be there yet. The Internet Archive holds captures of www.jci.org up to 20 December 2026 and of insight.jci.org up to 23 December 2026.",
+  "open_questions": [
+    "Why the sites do not answer. The JCI and the American Society for Clinical Investigation have said nothing we could find: their Bluesky accounts (read 2 January) and the-asci.org carry no notice; X and LinkedIn were not read. Web search found no report of the outage.",
+    "Whether the sites are unreachable for everyone. An independent checker failed from eight locations and a TCP check from four more, and a separate network also got no answer, which points to a general failure, but no reader report or operator statement confirms it.",
+    "When it started: between the daily check of 1 January (up) and 12:09 UTC on 2 January. The Internet Archive's CDX index refused our requests (HTTP 429), so whether it recorded failures in between is not known.",
+    "Whether other services of the journals (submission system, email alerts) are affected; not tested."
+  ],
+  "reviewed_at": "2027-01-02T13:49:54Z"
+}

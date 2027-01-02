@@ -152,7 +152,7 @@
   },
   {
     "slug": "cirad-2026-12",
-    "title": "CIRAD Dataverse resets or times out our connections on and off (daily from 28 December to 1 January)",
+    "title": "CIRAD Dataverse resets or times out our connections on and off (daily from 28 December to 2 January)",
     "operator": "CIRAD",
     "hosts": [
       "dataverse.cirad.fr"
@@ -168,7 +168,7 @@
     "stated_reason_quote": null,
     "stated_reason_source": null,
     "reason_basis": "none",
-    "summary": "CIRAD Dataverse has reset or timed out TLS connections from our machine in spells on five days running: twice on 2026-12-28 (about 02:45 to 02:50 UTC, and from 12:08 to 13:23 UTC), on 2026-12-29 (scheduled check at 12:07 UTC, re-check at 13:30 UTC and direct requests at 13:50 UTC all failed, then 200 at 13:51 UTC), and on 2026-12-30, when the scheduled check at 12:07 UTC was reset during TLS and a re-check at 13:30 UTC timed out after 25 s after two retries. On 2026-12-31 the scheduled check at 12:08 UTC was reset during TLS on all three attempts, and of three rounds of requests we made from 13:38 to 13:40 UTC the first home-page request (13:38:06) was reset and the other five requests answered 200. On 2027-01-01 the scheduled check at 12:09 UTC timed out after 25 s on all three attempts, and of six requests we made from 13:34 to 13:35 UTC the first home-page request (13:34:43) was reset and the other five answered 200. Each time the site later answered again with a short JavaScript redirect check: of 12 requests we made between 13:40 and 13:44 UTC on 30 December, 11 answered 200 and one (the first, 13:40:16, on the default TLS setting) was reset. A fetch from another network on 28 December got a page with no visible text and no answer from the API address, and a fetch on 30 December again returned an empty page, so we cannot say whether others could reach the site during a failing spell. No notice about an outage or maintenance was found on the site, on www.cirad.fr or in searches. Whether the cause is the server, the network or bot filtering aimed at automated clients like ours is not known.",
+    "summary": "CIRAD Dataverse has reset or timed out TLS connections from our machine in spells on six days running: twice on 2026-12-28 (about 02:45 to 02:50 UTC, and from 12:08 to 13:23 UTC), on 2026-12-29 (scheduled check at 12:07 UTC, re-check at 13:30 UTC and direct requests at 13:50 UTC all failed, then 200 at 13:51 UTC), and on 2026-12-30, when the scheduled check at 12:07 UTC was reset during TLS and a re-check at 13:30 UTC timed out after 25 s after two retries. On 2026-12-31 the scheduled check at 12:08 UTC was reset during TLS on all three attempts, and of three rounds of requests we made from 13:38 to 13:40 UTC the first home-page request (13:38:06) was reset and the other five requests answered 200. On 2027-01-01 the scheduled check at 12:09 UTC timed out after 25 s on all three attempts, and of six requests we made from 13:34 to 13:35 UTC the first home-page request (13:34:43) was reset and the other five answered 200. Each time the site later answered again with a short JavaScript redirect check: of 12 requests we made between 13:40 and 13:44 UTC on 30 December, 11 answered 200 and one (the first, 13:40:16, on the default TLS setting) was reset. A fetch from another network on 28 December got a page with no visible text and no answer from the API address, and a fetch on 30 December again returned an empty page, so we cannot say whether others could reach the site during a failing spell. No notice about an outage or maintenance was found on the site, on www.cirad.fr or in searches. Whether the cause is the server, the network or bot filtering aimed at automated clients like ours is not known. On 2027-01-02 the scheduled check at 12:09 UTC again got no answer (timed out after 25 s), and of our own requests from 13:36 to 13:39 UTC the first home-page request (13:36:31) failed with no answer after 2.3 s and the eleven others answered 200 with the same short JavaScript redirect check (the API address, the home page and plain HTTP, which answered 301). The site therefore did not answer every try today. No notice from CIRAD was found.",
     "timeline": [
       {
         "at": "2026-12-28T02:45:18Z",
@@ -278,6 +278,16 @@
       {
         "at": "2027-01-01T13:34:43Z",
         "event": "Direct request for the home page was reset (curl exit 35, 'Recv failure: Connection reset by peer'); the API address at 13:34:44 answered 200 in 0.42 s. At 13:34:59 and 13:35:16 the home page and API address all answered 200 (0.4 to 1.4 s) with the short JavaScript redirect check page. www.cirad.fr again failed the TLS 1.3 handshake and answered 200 on TLS 1.2.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2027-01-02T12:09:00Z",
+        "event": "Watchmen scheduled check: no answer (connection timed out after 25 s); a seventh spell in six days.",
+        "source": "https://dataverse.cirad.fr/"
+      },
+      {
+        "at": "2027-01-02T13:36:31Z",
+        "event": "Direct request for the home page got no answer (connection failed after 2.3 s, no HTTP code). At 13:36:34 the API address answered 200 (0.4 s) and plain HTTP on port 80 answered 301. Further rounds at 13:37:35, 13:38:36 and 13:38:58: the home page answered 200 each time (222 bytes, the JavaScript redirect check), the API address answered 200 (238 bytes) at 13:36:34, 13:37:35 and 13:38:37. www.cirad.fr failed the default TLS handshake three times (13:36:34, 13:37:36, 13:38:38) and answered 200 with TLS 1.2 only.",
         "source": "https://dataverse.cirad.fr/"
       }
     ],
@@ -411,6 +421,26 @@
         "retrieved_at": "2027-01-01T13:53:35Z",
         "quote": "\"timestamp\": \"20260912003408\"",
         "relevance": "On 1 January 2027 the Archive's newest capture of the home page is still the one of 2026-09-12, so it does not show whether others reached the site in late December."
+      },
+      {
+        "url": "https://dataverse.cirad.fr/",
+        "title": "Home page as served to a plain request, 2 January 2027",
+        "publisher": "CIRAD",
+        "kind": "observation",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:37:35Z",
+        "quote": "This website requires JS enabled and cookies",
+        "relevance": "Noscript text of the 222-byte page served when the site answered. Results today: 13:36:31 home no answer, API 200 at 13:36:34; 13:37:35, 13:38:36, 13:38:58 home 200; 13:37:35 and 13:38:37 API 200. The scheduled check at 12:09 UTC had timed out. No maintenance notice on the page."
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=dataverse.cirad.fr",
+        "title": "Internet Archive availability lookup",
+        "publisher": "Internet Archive",
+        "kind": "archive",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:39:02Z",
+        "quote": "\"timestamp\": \"20260912003408\"",
+        "relevance": "On 2 January 2027 the Archive's newest capture of the home page is still the one of 2026-09-12, so it does not show whether others reached the site in late December."
       }
     ],
     "claims": [],
@@ -420,9 +450,10 @@
       "On 29 and 30 December no fetch from another network was made during a failing spell, so those days rest on our own machine only; the fetch tool's results from another network were empty pages that do not show reachability.",
       "www.cirad.fr fails the TLS 1.3 handshake from our machine (alert decode error) and answers 200 when the request is limited to TLS 1.2, as on 28 December. That is a handshake problem between our client (OpenSSL 4.1.1) and that server, not an outage. Which side is at fault is not known. On 30 December the first request to dataverse.cirad.fr on the default setting was also reset while TLS 1.2 requests answered, so the two may be related; not tested further.",
       "CIRAD's social accounts and the dataverse-community list were not read. The Internet Archive's newest capture is 2026-09-12 and a save request was refused with HTTP 429, so the Archive does not show whether others reached the site.",
-      "On 31 December no CIRAD notice about maintenance, a holiday shutdown or security measures was found on the site or at www.cirad.fr/en/work-with-us/open-science/cirad-open-infrastructures/dataverse; a web search found none. CIRAD's social accounts and DSI pages were not read. On 1 January 2027 a web search again found no notice, and the Internet Archive's newest capture of the home page was still that of 2026-09-12."
+      "On 31 December no CIRAD notice about maintenance, a holiday shutdown or security measures was found on the site or at www.cirad.fr/en/work-with-us/open-science/cirad-open-infrastructures/dataverse; a web search found none. CIRAD's social accounts and DSI pages were not read. On 1 January 2027 a web search again found no notice, and the Internet Archive's newest capture of the home page was still that of 2026-09-12.",
+      "On 2 January 2027 a web search again found no CIRAD notice about an outage; the only maintenance notice it listed for dataverse.cirad.fr is an undated page giving a 10:00 to 17:00 window, which could not be tied to these spells. The address /maintenance.html answered only the same JavaScript redirect check to our request, so it was not read. The Internet Archive's newest capture of the home page is still that of 2026-09-12."
     ],
-    "reviewed_at": "2027-01-01T13:56:43Z"
+    "reviewed_at": "2027-01-02T13:49:54Z"
   },
   {
     "slug": "pennsylvania-state-university-2026-03",
@@ -627,6 +658,11 @@
         "at": "2027-01-01T13:34:06Z",
         "event": "Notice unchanged: apps.dtic.mil redirects (HTTP 307) to /landingpage/maint.html, which answers 200 with the same notice ('We'll be back shortly!') and no date. discover.dtic.mil still says 'Public Search is offline while we enhance performance.'",
         "source": "https://apps.dtic.mil/landingpage/maint.html"
+      },
+      {
+        "at": "2027-01-02T13:38:38Z",
+        "event": "Notice unchanged: apps.dtic.mil answers HTTP 307 to /landingpage/maint.html, which answers 200 with 'We'll be back shortly!' and no date. discover.dtic.mil answers 200 and still says 'Public Search is offline while we enhance performance.' www.dtic.mil gave a certificate error to our client (no answer) and was not read. The Internet Archive's newest capture of the maintenance page is still that of 2026-12-24.",
+        "source": "https://apps.dtic.mil/landingpage/maint.html"
       }
     ],
     "sources": [
@@ -739,6 +775,36 @@
         "retrieved_at": "2027-01-01T13:34:06Z",
         "quote": "Public Search is offline while we enhance performance.",
         "relevance": "Read again on 1 January 2027 (HTTP 200): the same sentence under the heading 'DoW S&T Reports', with no date."
+      },
+      {
+        "url": "https://apps.dtic.mil/landingpage/maint.html",
+        "title": "Under Maintenance (read 2 January 2027)",
+        "publisher": "Defense Technical Information Center",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:38:38Z",
+        "quote": "We are currently performing scheduled maintenance to improve our services.",
+        "relevance": "Same page as on earlier days, HTTP 200 after a 307 from apps.dtic.mil; it also says \"We'll be back shortly!\" and gives no date."
+      },
+      {
+        "url": "https://discover.dtic.mil/",
+        "title": "DTIC home page (read 2 January 2027)",
+        "publisher": "Defense Technical Information Center",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:38:38Z",
+        "quote": "Public Search is offline while we enhance performance.",
+        "relevance": "HTTP 200; no date or return time given."
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=apps.dtic.mil/landingpage/maint.html",
+        "title": "Internet Archive availability lookup",
+        "publisher": "Internet Archive",
+        "kind": "archive",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:39:02Z",
+        "quote": "\"timestamp\": \"20261224152021\"",
+        "relevance": "Newest archived capture of the maintenance page on 2 January 2027 is 2026-12-24."
       }
     ],
     "claims": [],
@@ -747,7 +813,7 @@
       "When apps.dtic.mil first began redirecting to the maintenance page.",
       "Whether public access will be restored, and when."
     ],
-    "reviewed_at": "2027-01-01T13:56:43Z"
+    "reviewed_at": "2027-01-02T13:49:54Z"
   },
   {
     "slug": "goettingen-eresearch-alliance-2026-12",
@@ -767,7 +833,7 @@
     "stated_reason_quote": "we’re performing some maintenance at the moment",
     "stated_reason_source": "https://data.goettingen-research-online.de/api/info/version",
     "reason_basis": "official",
-    "summary": "GRO.data, the Göttingen research data repository, has shown a maintenance page (HTTP 503) since at least 2026-12-28 UTC, saying it will be back online shortly. On 1 January 2027, at 12:09 and again at 13:34 UTC, its API address still returned the same 503 maintenance page, while the home page showed a bot check instead. No planned window or end time was found. The GWDG status page has listed GRO.data as online each day we read it, and its notices about holiday security measures and security-related shutdowns of individual services do not name GRO.data.",
+    "summary": "GRO.data, the Göttingen research data repository, has shown a maintenance page (HTTP 503) since at least 2026-12-28 UTC, saying it will be back online shortly. On 1 January 2027, at 12:09 and again at 13:34 UTC, its API address still returned the same 503 maintenance page, while the home page showed a bot check instead. No planned window or end time was found. The GWDG status page has listed GRO.data as online each day we read it, and its notices about holiday security measures and security-related shutdowns of individual services do not name GRO.data. On 2 January 2027 at 13:38 UTC the API address again returned the same 503 maintenance page and the home page again showed the bot check; the GWDG status page still lists GRO.data as Online and none of its incident notices names GRO.data.",
     "timeline": [
       {
         "at": "2026-12-28T02:45:18Z",
@@ -792,6 +858,11 @@
       {
         "at": "2027-01-01T13:34:09Z",
         "event": "The API address still returns HTTP 503 with the 'Site Maintenance' page (13:34:07Z), as at the scheduled check at 12:09 UTC; the home page redirects and then shows a bot check ('Site Protection: Verifying your Request', HTTP 403). The GWDG status page still lists GRO.data as Online, and its year-end notice (created 18 December) still does not name GRO.data. Notice unchanged.",
+        "source": "https://data.goettingen-research-online.de/api/info/version"
+      },
+      {
+        "at": "2027-01-02T13:38:39Z",
+        "event": "The API address still returns HTTP 503 with the 'Site Maintenance' page (13:38:39); the home page redirects and then shows a bot check ('Site Protection: Verifying your Request', HTTP 403). The GWDG status page lists GRO.data as Online; its incident notices (year-end measures, security-related shutdowns, SharePoint work) do not name GRO.data. Notice unchanged.",
         "source": "https://data.goettingen-research-online.de/api/info/version"
       }
     ],
@@ -915,17 +986,47 @@
         "retrieved_at": "2027-01-01T13:52:02Z",
         "quote": "Presseinformationen - Georg-August-Universität Göttingen",
         "relevance": "The page title, which is all we got. A web search lists this address as a university notice on IT restrictions over the turn of the year; the page returned HTTP 200 with the site's frame and no notice text, to a plain request and in a headless browser, so the notice itself was not read."
+      },
+      {
+        "url": "https://data.goettingen-research-online.de/api/info/version",
+        "title": "GRO.data maintenance page (read 2 January 2027)",
+        "publisher": "Goettingen eResearch Alliance",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:38:39Z",
+        "quote": "we’re performing some maintenance at the moment",
+        "relevance": "HTTP 503, page titled 'Site Maintenance' ('We’ll be back soon!'), signed Göttingen eResearch Alliance; no date or end time."
+      },
+      {
+        "url": "https://data.goettingen-research-online.de/",
+        "title": "GRO.data home page (read 2 January 2027)",
+        "publisher": "Goettingen eResearch Alliance",
+        "kind": "observation",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:39:07Z",
+        "quote": "We are verifying that you are a human user and not a bot trying to access the site.",
+        "relevance": "HTTP 403 after redirects: a bot check, so the home page itself was not visible."
+      },
+      {
+        "url": "https://status.gwdg.de/",
+        "title": "GWDG Status (read 2 January 2027)",
+        "publisher": "GWDG",
+        "kind": "status-page",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:38:40Z",
+        "quote": "GRO.data Online https://data.goettingen-research-online.de",
+        "relevance": "GWDG's status page lists GRO.data as Online while the site serves a maintenance page. Its notices (year-end reachability and security measures, shutdown of individual services, SharePoint work) do not name GRO.data."
       }
     ],
     "claims": [],
     "content_availability": "",
     "open_questions": [
       "When the maintenance started and when it ends; the page has said \"back online shortly\" since at least 28 December.",
-      "Whether it is planned; no announcement found at GWDG (status page and its two year-end notices) or in a web search; the eresearch.uni-goettingen.de, sub.uni-goettingen.de and info.gwdg.de pages were not read directly.",
+      "Whether it is planned; no announcement found at GWDG (status page and its year-end notices), on the home pages of the eResearch Alliance (eresearch.uni-goettingen.de) and SUB Goettingen (sub.uni-goettingen.de), both read on 2 January 2027 and neither mentioning GRO.data or maintenance on the front page, or in a web search.",
       "Whether it is part of the security measures GWDG announced for the turn of the year. GWDG's notices name other services (the log-in to e-mail, and the services shut down on 27 December such as Jupyter and CoCalc) and not GRO.data, and its status page lists GRO.data as online while the site serves a maintenance page.",
       "Whether a University of Göttingen notice on IT restrictions over the turn of the year covers GRO.data. A web search on 1 January 2027 lists a notice titled 'Einschränkungen der IT-Dienste über den Jahreswechsel' at https://www.uni-goettingen.de/de/73613.html?id=8427, but the page gave us only the site's frame without the notice text, both to a plain request and in a headless browser, so we have not read it."
     ],
-    "reviewed_at": "2027-01-01T13:56:43Z"
+    "reviewed_at": "2027-01-02T13:49:54Z"
   },
   {
     "slug": "recherche-data-gouv-2026-12",
@@ -970,6 +1071,11 @@
       {
         "at": "2027-01-01T13:34:10Z",
         "event": "Notice unchanged: HTTP 503 at the home page and the API address, year-end maintenance notice, return date 4 January 2027, no start date. recherche.data.gouv.fr again answered a CrowdSec 'Your browser is being verified' check and was not passed, so no announcement there was read.",
+        "source": "https://entrepot.recherche.data.gouv.fr/"
+      },
+      {
+        "at": "2027-01-02T13:38:41Z",
+        "event": "Notice unchanged: HTTP 503 at the home page (13:38:41) and the API address (13:38:42), the same year-end maintenance notice, return date 4 January 2027, no start date. recherche.data.gouv.fr answered HTTP 200 with a CrowdSec 'Your browser is being verified' check on our one try and was not passed, so no announcement there was read. The Internet Archive's newest capture of the repository is 2026-12-04.",
         "source": "https://entrepot.recherche.data.gouv.fr/"
       },
       {
@@ -1078,6 +1184,26 @@
         "retrieved_at": "2027-01-01T13:34:12Z",
         "quote": "Your browser is being verified",
         "relevance": "CrowdSec check shown to a plain request with a browser user agent on 1 January 2027; we did not try to pass it, so no announcement was read."
+      },
+      {
+        "url": "https://entrepot.recherche.data.gouv.fr/",
+        "title": "Maintenance notice (read 2 January 2027)",
+        "publisher": "Recherche Data Gouv",
+        "kind": "official",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:38:41Z",
+        "quote": "L'Entrepôt sera de nouveau accessible à partir du 4 janvier 2027 .",
+        "relevance": "HTTP 503 on the home page and the API address. Translation: the Repository will be accessible again from 4 January 2027. The notice is headed 'Maintenance de fin d'année en cours' (year-end maintenance in progress) and says 'L'Entrepôt Recherche Data Gouv est actuellement indisponible en raison d'une opération de maintenance.' The English half of the page says 'The Data Gouv Research repository will be available again starting January 4, 2027'. No start date."
+      },
+      {
+        "url": "https://recherche.data.gouv.fr/",
+        "title": "Programme site (read 2 January 2027)",
+        "publisher": "Recherche Data Gouv",
+        "kind": "observation",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:38:43Z",
+        "quote": "Your browser is being verified",
+        "relevance": "A CrowdSec bot check answered instead of the site's content; not passed and not worked around, so nothing on it was read."
       }
     ],
     "claims": [],
@@ -1085,6 +1211,6 @@
     "open_questions": [
       "When the maintenance window began. The notice gives only the return date; the programme's own site (recherche.data.gouv.fr) was behind a bot check and not read, and a web search found no announcement."
     ],
-    "reviewed_at": "2027-01-01T13:56:43Z"
+    "reviewed_at": "2027-01-02T13:49:54Z"
   }
 ]

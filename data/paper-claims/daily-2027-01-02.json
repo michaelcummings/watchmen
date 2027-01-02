@@ -1,0 +1,557 @@
+[
+  {
+    "slug": "thada-2021-ijms-tlr4-tlr8-tuberculosis",
+    "title": "TLR4 and TLR8 tuberculosis immunity paper (International Journal of Molecular Sciences, 2021): retracted after the journal's investigation confirmed inappropriate editing and duplication in figures",
+    "scope": "paper",
+    "paper": {
+      "title": "Interaction of TLR4 and TLR8 in the Innate Immune Response against Mycobacterium Tuberculosis",
+      "authors": [
+        "Shruthi Thada",
+        "Gabor L. Horvath",
+        "Mario M. Müller",
+        "Nickel Dittrich",
+        "Melanie L. Conrad",
+        "Ralf R. Schumann",
+        "Sanne Burkert"
+      ],
+      "journal": "International Journal of Molecular Sciences",
+      "publisher": "MDPI",
+      "year": 2021,
+      "doi": "10.3390/ijms22041560",
+      "url": "https://doi.org/10.3390/ijms22041560"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "Charité – Universitätsmedizin Berlin",
+      "Bhagwan Mahavir Medical Research Centre",
+      "University of Bonn",
+      "Jena University Hospital",
+      "Ramananda College",
+      "University of Hyderabad",
+      "Broad Institute of MIT and Harvard",
+      "Massachusetts General Hospital",
+      "Osmania University",
+      "University Hospital of Ulm"
+    ],
+    "field": "immunology (tuberculosis, innate immunity)",
+    "claim": "Concerns sent to the journal after publication questioned the integrity of the paper's figures. The retraction notice says the journal's investigation confirmed signs of inappropriate editing in Figures 3 and 8 and duplications between Figure 3 and Supplementary Figure S3.",
+    "claim_quote": "Following publication, concerns were brought to the attention of the Editorial Office regarding the integrity of the figures presented in the article",
+    "claimed_by": "Not named: concerns brought to the journal's editorial office after publication, by the retraction notice's account",
+    "claimed_at": null,
+    "claim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/",
+    "method": "Not stated; the notice describes an editorial investigation of the figures.",
+    "ai_assisted": false,
+    "evidence_offered": "Not public beyond the retraction notice, which names the figures concerned: inappropriate editing within Figures 3 and 8, and duplications across Figure 3 and Supplementary Figure S3.",
+    "status": "likely",
+    "status_basis": "The International Journal of Molecular Sciences retracted the paper on 31 December 2026 after its editorial investigation confirmed signs of inappropriate editing and duplication in the figures and found the authors' explanations insufficient; the notice makes no finding on how this came about.",
+    "status_basis_quote": "which confirmed indications of inappropriate editing within Figure 3 and Figure 8 and duplications across Figure 3 and Supplementary Figure S3 presented in this article",
+    "status_basis_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/",
+    "status_changed_at": "2026-12-31",
+    "status_limits": "The notice is the journal's own and does not find fabrication or falsification or say who edited the figures; it names no author as responsible. No institutional investigation is mentioned.",
+    "paper_status": "retracted",
+    "response": "The notice says the authors cooperated with the investigation but that their explanations and supporting materials did not resolve the concerns, and that the authors disagreed with the retraction. No statement from the authors in their own words was found.",
+    "response_quote": "The authors disagreed with this decision.",
+    "response_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/",
+    "summary": "The International Journal of Molecular Sciences retracted a 2021 paper on how the immune receptors TLR4 and TLR8 interact in the response to Mycobacterium tuberculosis. The notice, dated 31 December 2026, says concerns were raised after publication about the integrity of the figures. It says the journal's investigation confirmed signs of inappropriate editing in Figures 3 and 8 and duplications between Figure 3 and Supplementary Figure S3. The authors cooperated, but the editorial board found their explanations insufficient and lost confidence in the findings. The authors disagreed with the retraction. The notice does not say who raised the concerns and does not rule on how the problems arose.",
+    "timeline": [
+      {
+        "at": "2021-02-04",
+        "event": "The paper was published.",
+        "source": "https://api.crossref.org/works/10.3390/ijms22041560"
+      },
+      {
+        "at": "2026-12-31",
+        "event": "The journal published the retraction notice (doi 10.3390/ijms0004827828).",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/",
+        "title": "RETRACTED: Thada et al. Interaction of TLR4 and TLR8 in the Innate Immune Response Against Mycobacterium Tuberculosis. Int. J. Mol. Sci. 2021, 22, 1560",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "Following publication, concerns were brought to the attention of the Editorial Office regarding the integrity of the figures presented in the article",
+        "relevance": "The claim, as the notice describes it."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/",
+        "title": "RETRACTED: Thada et al. … Int. J. Mol. Sci. 2021, 22, 1560 (retraction notice)",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "which confirmed indications of inappropriate editing within Figure 3 and Figure 8 and duplications across Figure 3 and Supplementary Figure S3 presented in this article",
+        "relevance": "The journal's finding: the basis for the status."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/",
+        "title": "RETRACTED: Thada et al. … (retraction notice)",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "Although the authors cooperated with the investigation, the explanations and supporting materials provided were not deemed sufficient by the Editorial Board to resolve the identified concerns.",
+        "relevance": "What the notice says of the authors' answer."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/",
+        "title": "RETRACTED: Thada et al. … (retraction notice)",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "The authors disagreed with this decision.",
+        "relevance": "The authors' position on the retraction, as the journal reports it."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.3390/ijms22041560",
+        "title": "Crossref record for doi 10.3390/ijms22041560",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "RETRACTED: Interaction of TLR4 and TLR8 in the Innate Immune Response against Mycobacterium Tuberculosis",
+        "relevance": "The publisher registered the retraction notice (10.3390/ijms0004827828) as type 'retraction', updating the paper on 31 December 2026. The author affiliations in this record come from the notice's front matter on PubMed Central."
+      }
+    ],
+    "open_questions": [
+      "Who raised the concerns, and whether they were first posted in public (for example on PubPeer), is not stated in the notice. PubPeer answers automated requests with a bot challenge and was not read.",
+      "No statement from the authors in their own words, or from their institutions, was found.",
+      "The notice names no one as responsible; whether any institution is investigating is not known."
+    ],
+    "reviewed_at": "2027-01-02T13:55:24Z"
+  },
+  {
+    "slug": "chaiprasongsuk-2020-ijms-hydroxylumisterols-keratinocytes",
+    "title": "Vitamin D photoproducts and skin cells paper (International Journal of Molecular Sciences, 2020): retracted after the journal found a figure panel duplicated from an earlier paper under different experimental conditions",
+    "scope": "paper",
+    "paper": {
+      "title": "Hydroxylumisterols, Photoproducts of Pre-Vitamin D3, Protect Human Keratinocytes against UVB-Induced Damage",
+      "authors": [
+        "Anyamanee Chaiprasongsuk",
+        "Zorica Janjetovic",
+        "Tae-Kang Kim",
+        "Cynthia J. Schwartz",
+        "Robert C. Tuckey",
+        "Edith K. Y. Tang",
+        "Chander Raman",
+        "Uraiwan Panich",
+        "Andrzej T. Slominski"
+      ],
+      "journal": "International Journal of Molecular Sciences",
+      "publisher": "MDPI",
+      "year": 2020,
+      "doi": "10.3390/ijms21249374",
+      "url": "https://doi.org/10.3390/ijms21249374"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of Alabama at Birmingham",
+      "Chulabhorn Royal Academy",
+      "Mahidol University",
+      "The University of Western Australia",
+      "VA Medical Center, Birmingham"
+    ],
+    "field": "dermatology (vitamin D, skin cell biology)",
+    "claim": "Concerns sent to the journal after publication questioned the integrity of an image in the paper. The journal's investigation found that a panel of Figure 8 duplicates a panel of Figure 6 of an earlier paper with a common author, where it represents different experimental conditions.",
+    "claim_quote": "Following publication, concerns were brought to the attention of the Editorial Office regarding the integrity of an image presented in this article",
+    "claimed_by": "Not named: concerns brought to the journal's editorial office after publication, by the journal's notices",
+    "claimed_at": null,
+    "claim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+    "method": "Not stated; the notices describe an editorial investigation with input from the authors' institution.",
+    "ai_assisted": false,
+    "evidence_offered": "Not public beyond the notices: the retraction notice names Figure 8 of this paper and Figure 6 of a 2020 paper in Free Radical Biology and Medicine (doi 10.1016/j.freeradbiomed.2020.05.016) by many of the same authors.",
+    "status": "likely",
+    "status_basis": "The International Journal of Molecular Sciences retracted the paper on 30 December 2026, replacing an expression of concern of April 2026, after an investigation with input from the relevant institution confirmed the panel duplication; the notice makes no finding on how it happened.",
+    "status_basis_quote": "The investigation confirmed panel duplication between Figure 8 presented in this article and Figure 6 published earlier in",
+    "status_basis_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+    "status_changed_at": "2026-12-30",
+    "status_limits": "The notice does not find fabrication or falsification or name anyone as responsible, and the outcome of the University of Alabama at Birmingham investigation named in the April 2026 expression of concern is not public. The earlier Free Radical Biology and Medicine paper carries no notice in Crossref and is not covered by this record.",
+    "paper_status": "retracted",
+    "response": "The notice says the authors cooperated and proposed revisions, but the editorial board did not find their explanations sufficient. It reports that two authors, U.P. and A.T.S. (Uraiwan Panich and Andrzej T. Slominski by the author list), agreed with the retraction, that A.C., C.R. and R.C.T. (Anyamanee Chaiprasongsuk, Chander Raman and Robert C. Tuckey) disagreed, and that the rest did not comment. No statement from the authors in their own words was found.",
+    "response_quote": "U.P. and A.T.S. have indicated agreement with this decision, while A.C., C.R. and R.C.T. have indicated their disagreement with this decision.",
+    "response_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+    "summary": "The International Journal of Molecular Sciences posted an expression of concern on this 2020 paper on 9 April 2026 over potential image issues, saying the University of Alabama at Birmingham's Office of Research was investigating. On 30 December 2026 the journal retracted the paper. The notice says the investigation, with input from the relevant institution, confirmed that a panel in Figure 8 duplicates one in Figure 6 of an earlier paper with a common author, where it represents different experimental conditions. The editorial board found the authors' explanations and proposed revisions insufficient and lost confidence in the findings. Two authors agreed with the retraction and three disagreed. The notice does not rule on how the duplication arose.",
+    "timeline": [
+      {
+        "at": "2020-12-09",
+        "event": "The paper was published.",
+        "source": "https://api.crossref.org/works/10.3390/ijms21249374"
+      },
+      {
+        "at": "2026-04-09",
+        "event": "The journal posted an expression of concern while the University of Alabama at Birmingham's Office of Research investigated.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13116447/"
+      },
+      {
+        "at": "2026-12-30",
+        "event": "The journal retracted the paper (notice doi 10.3390/ijms0004834002), replacing the expression of concern.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13116447/",
+        "title": "Expression of Concern: Chaiprasongsuk et al. Hydroxylumisterols, Photoproducts of Pre-Vitamin D3, Protect Human Keratinocytes Against UVB-Induced Damage. Int. J. Mol. Sci. 2020, 21, 9374",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-04-09",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "The Editor-in-Chief has decided to issue this expression of concern while an investigation is being conducted by the authors’ institution, University of Alabama at Birmingham’s Office of Research.",
+        "relevance": "The earlier notice, and the institution investigating."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+        "title": "RETRACTED: Chaiprasongsuk et al. Hydroxylumisterols, Photoproducts of Pre-Vitamin D3, Protect Human Keratinocytes Against UVB-Induced Damage. Int. J. Mol. Sci. 2020, 21, 9374",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "Following publication, concerns were brought to the attention of the Editorial Office regarding the integrity of an image presented in this article",
+        "relevance": "The claim, as the notice describes it."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+        "title": "RETRACTED: Chaiprasongsuk et al. … (retraction notice)",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "The investigation confirmed panel duplication between Figure 8 presented in this article and Figure 6 published earlier in",
+        "relevance": "The journal's finding: the basis for the status. The notice continues that the panel in the earlier paper, with a common author, represents different experimental conditions."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+        "title": "RETRACTED: Chaiprasongsuk et al. … (retraction notice)",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "with a common author, representing different experimental conditions",
+        "relevance": "Why this is a reuse under another label, which puts the case in scope."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+        "title": "RETRACTED: Chaiprasongsuk et al. … (retraction notice)",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "conducted an investigation with input from the relevant institution",
+        "relevance": "The institution took part; the notice does not report its conclusion."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/",
+        "title": "RETRACTED: Chaiprasongsuk et al. … (retraction notice)",
+        "publisher": "International Journal of Molecular Sciences (MDPI), via PubMed Central",
+        "kind": "official",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "U.P. and A.T.S. have indicated agreement with this decision, while A.C., C.R. and R.C.T. have indicated their disagreement with this decision.",
+        "relevance": "The authors' positions on the retraction, as the journal reports them."
+      },
+      {
+        "url": "https://api.crossref.org/works?filter=updates:10.1016/j.freeradbiomed.2020.05.016",
+        "title": "Crossref: notices that update 10.1016/j.freeradbiomed.2020.05.016",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "\"total-results\":0",
+        "relevance": "No correction, concern or retraction is registered for the earlier Free Radical Biology and Medicine paper the notice compares with."
+      }
+    ],
+    "open_questions": [
+      "The outcome of the University of Alabama at Birmingham Office of Research investigation named in the April 2026 expression of concern has not been found.",
+      "Who raised the concerns, and whether they were first posted in public (for example on PubPeer), is not stated. PubPeer answers automated requests with a bot challenge and was not read.",
+      "The notice gives authors' positions by initials only; the names here are matched from the paper's author list.",
+      "Whether the earlier Free Radical Biology and Medicine paper (2020) will receive a notice is not known."
+    ],
+    "reviewed_at": "2027-01-02T13:55:24Z"
+  },
+  {
+    "slug": "pang-2026-jtranslautoimmun-grn-klrb1-bmi",
+    "title": "Lupus and lung fibrosis biomarker paper (Journal of Translational Autoimmunity, 2026): all 90 BMI values in the patient table said to match random-number output; a corrigendum followed",
+    "scope": "paper",
+    "paper": {
+      "title": "GRN and KLRB1 define a shared peripheral-blood transcriptomic signature linking SLE and IPF",
+      "authors": [
+        "Lijun Pang",
+        "Yunfei Li",
+        "Junjie Chen",
+        "Shuangshuang Shang",
+        "Ming Li",
+        "Chuanbing Huang"
+      ],
+      "journal": "Journal of Translational Autoimmunity",
+      "publisher": "Elsevier",
+      "year": 2026,
+      "doi": "10.1016/j.jtauto.2026.100357",
+      "url": "https://doi.org/10.1016/j.jtauto.2026.100357"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "The First Affiliated Hospital of Anhui University of Chinese Medicine"
+    ],
+    "field": "rheumatology (systemic lupus erythematosus)",
+    "claim": "All 90 body-mass-index values of the hospital validation cohort in the supplementary workbook, summarised in Table 2 as clinical characteristics of real participants, match the output of R's random-number generator after set.seed(2026).",
+    "claim_quote": "All 90 BMI values in mmc2.xlsx, summarised in Table 2, match numbers generated by R's rnorm after set.seed(2026)",
+    "claimed_by": "The Metascience Observatory; also Blacklight Science",
+    "claimed_at": "2026-12-10",
+    "claim_url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357",
+    "method": "Automated matching of deposited supplementary data against common random-number generators started from common seeds. The Metascience Observatory's page says the finding was screened by an AI model (Claude Sonnet 5.5), written by another (Claude Opus 5.5) and not yet reviewed by a person.",
+    "ai_assisted": true,
+    "evidence_offered": "R code that reproduces all 90 values (90 of 90 by both groups' count), screenshots of the workbook and of Table 2 with the generated values beside them, and the mean ± SD of the generated values, which equal those printed in Table 2.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": null,
+    "paper_status": "corrected",
+    "response": "By the Metascience Observatory's account, which publishes a statement signed by Chuanbing Huang on behalf of all authors and dated 18 December 2026, the authors confirm that the 90 BMI values were not derived from patient records: the column was filled with placeholder values from a random-number script during data entry, because height and weight records were not available at the time, and was never replaced. They say BMI was not used in any analysis, that the recalculated values do not change the paper's conclusions, that there was no intent to alter the results, and that they take responsibility for the error. The journal published a corrigendum on 31 December 2026; its text could not be read.",
+    "response_quote": "We take responsibility for this error.",
+    "response_source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357",
+    "summary": "Blacklight Science and the Metascience Observatory listed this 2026 paper on 10 December 2026. They say all 90 BMI values of the paper's 90-person hospital cohort, in the supplementary workbook and summarised in Table 2, match R's random-number generator after set.seed(2026). The Metascience Observatory says it emailed the authors on 17 December and publishes a statement from them dated 18 December, in which they say the values were placeholders from a random-number script that were never replaced, give recalculated BMI values, and say BMI was not used in any analysis. Crossref shows that the journal published a corrigendum to the paper on 31 December 2026. Its text sits behind a bot challenge on ScienceDirect and was not read, so the status rests on the claim alone for now.",
+    "timeline": [
+      {
+        "at": "2026-02-20",
+        "event": "The paper was published online (first publication date in Europe PMC).",
+        "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.jtauto.2026.100357&format=json&resultType=core"
+      },
+      {
+        "at": "2026-12-10",
+        "event": "Blacklight and the Metascience Observatory published the finding.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "The Metascience Observatory emailed the authors, by its account.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357"
+      },
+      {
+        "at": "2026-12-18",
+        "event": "The authors replied, by the Metascience Observatory's account, with the statement it publishes.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357"
+      },
+      {
+        "at": "2026-12-31",
+        "event": "The journal published a corrigendum (doi 10.1016/j.jtauto.2026.100426), registered in Crossref as an erratum updating the paper.",
+        "source": "https://api.crossref.org/works?filter=updates:10.1016/j.jtauto.2026.100357"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357",
+        "title": "Potential issue(s) found in “GRN and KLRB1 define a shared peripheral-blood transcriptomic signature linking SLE and IPF”",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "All 90 BMI values in mmc2.xlsx, summarised in Table 2, match numbers generated by R's rnorm after set.seed(2026)",
+        "relevance": "The claim."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357",
+        "title": "Potential issue(s) found in “GRN and KLRB1 …”",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities.",
+        "relevance": "The group's caveat on the page."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357",
+        "title": "Potential issue(s) found in “GRN and KLRB1 …”",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "Written by Opus 5.5. Screened by AI (Claude Sonnet 5.5) on 14 Nov 2026; not yet reviewed by a human.",
+        "relevance": "How the finding was made; no person has reviewed it."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357",
+        "title": "Potential issue(s) found in “GRN and KLRB1 …” (statement from the authors, 18 December 2026)",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "During data entry, the BMI column was temporarily filled with values generated by a random-number script (R's rnorm after set.seed(2026)) because the paper records containing height and weight were not available to the person entering the data at that time.",
+        "relevance": "The authors' explanation, as published by the claimant; it does not move the status."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1016--j.jtauto.2026.100357",
+        "title": "Potential issue(s) found in “GRN and KLRB1 …” (statement from the authors, 18 December 2026)",
+        "publisher": "The Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "There was no intent to alter the study results or to misrepresent the findings",
+        "relevance": "The authors' statement on intent, as published by the claimant."
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC12955197/",
+        "title": "Recipe · Journal of Translational Autoimmunity 2026, doi:10.1016/j.jtauto.2026.100357",
+        "publisher": "Blacklight Science",
+        "kind": "claim",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "R's rnorm() reproduces all 90 BMI values in the supplementary data file.",
+        "relevance": "The second group's listing of the same values. Blacklight's list carries its caveat: 'We don’t know how these numbers came to be in each paper, and we make no claims about intent.'"
+      },
+      {
+        "url": "https://api.crossref.org/works?filter=updates:10.1016/j.jtauto.2026.100357",
+        "title": "Crossref: notices that update 10.1016/j.jtauto.2026.100357",
+        "publisher": "Crossref",
+        "kind": "official",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "Corrigendum to “GRN and KLRB1 define a shared peripheral-blood transcriptomic signature linking SLE and IPF” [J. Transl. Autoimmun. 12 (2026) 100357]",
+        "relevance": "The corrigendum exists and updates the paper (type 'erratum', 31 December 2026), with the paper's six authors as its authors. Its text was not read: ScienceDirect answered with a bot challenge and the Elsevier API returned metadata only."
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.jtauto.2026.100357&format=json&resultType=core",
+        "title": "Europe PMC record for doi 10.1016/j.jtauto.2026.100357",
+        "publisher": "Europe PMC",
+        "kind": "official",
+        "published_at": "2026-02-20",
+        "retrieved_at": "2027-01-02T13:50:00Z",
+        "quote": "Department of Rheumatology, The First Affiliated Hospital of Anhui University of Chinese Medicine, Hefei, Anhui, 230038, China.",
+        "relevance": "All six authors' affiliation."
+      }
+    ],
+    "open_questions": [
+      "The corrigendum (doi 10.1016/j.jtauto.2026.100426) could not be read: ScienceDirect answers automated requests with a bot challenge, the Elsevier API returned only metadata, and neither Europe PMC nor the Internet Archive held a copy on 2 January 2027. If it confirms the BMI values were placeholders replaced by measured values, the status would move to acknowledged.",
+      "The authors' statement is known only from the claimant's page; no statement in the authors' own channel, or from the journal or the hospital, was found.",
+      "The Metascience Observatory's page says no person has reviewed the finding and that it has not emailed the journal."
+    ],
+    "reviewed_at": "2027-01-02T13:55:24Z"
+  },
+  {
+    "slug": "bianchi-2022-jpe-training-within-industry",
+    "title": "Training Within Industry paper in the Journal of Political Economy (2022): seven firm variables in the replication files said to be Stata random draws",
+    "scope": "paper",
+    "paper": {
+      "title": "The Dynamics and Spillovers of Management Interventions: Evidence from the Training Within Industry Program",
+      "authors": [
+        "Nicola Bianchi",
+        "Michela Giorcelli"
+      ],
+      "journal": "Journal of Political Economy",
+      "publisher": "University of Chicago Press",
+      "year": 2022,
+      "doi": "10.1086/719277",
+      "url": "https://doi.org/10.1086/719277"
+    },
+    "papers_count": null,
+    "papers_list_url": null,
+    "institutions": [
+      "University of California, Los Angeles"
+    ],
+    "field": "economics (economic history)",
+    "claim": "Seven firm variables in the paper's replication files, which the paper and its appendix describe as coming from firms' financial statements, government schedules and lists of executives, equal draws from Stata's random-number generator started from its default seed; the same values are in the files behind published tables.",
+    "claim_quote": "Seven firm variables in the replication package (revenues, investment, current and total assets, inventory, the share of drafted employees and the share of managers who left) equal draws from Stata's random-number generator started from the seed every new Stata session uses.",
+    "claimed_by": "Metascience Observatory (finding written by an AI model and reviewed by Dan Elton)",
+    "claimed_at": "2026-12-17",
+    "claim_url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1086--719277#misc-ai-audits--seed-recovery",
+    "method": "Stata's default generator rewritten in Python and checked against Stata output; each stored value compared with the draw at its place in the sequence started from seed 123456789. The match was found by an AI model working with the group's RNGdetect tool. The replication files were read with Python; no package code was run and Stata was not run on the package's data.",
+    "ai_assisted": true,
+    "evidence_offered": "Match counts per variable (for example 125,227 to 125,229 of 125,229 firm-years for four balance-sheet variables, 46,300 of 46,300 values for the share of drafted employees), a control test against the next block of draws that matches no rows, and public code said to reproduce every number.",
+    "status": "claimed",
+    "status_basis": null,
+    "status_basis_quote": null,
+    "status_basis_source": null,
+    "status_changed_at": null,
+    "status_limits": null,
+    "paper_status": "published",
+    "response": null,
+    "response_quote": null,
+    "response_source": null,
+    "summary": "The Metascience Observatory says that seven firm variables in the journal's replication files for this 2022 paper, among them revenues, investment, assets, inventory and the share of drafted employees, can be regenerated value by value from Stata's random-number generator started from the seed Stata uses when no seed is set. It says the same values are in the files that feed published tables, while the package describes its datasets as made by stripping identifying information and the paper describes the variables as drawn from firms' records. The group calls this a lead for the authors and the journal, not a finding of misconduct, and says the most likely honest explanation is simulated stand-in values left in the files. Its page records that the authors were emailed on 14 December 2026 and shows no reply. The same page carries two earlier cards on unusual distributions in the same files, and Retraction Watch reports that a co-author of a different 2020 paper has asked the same journal to retract that paper; this record covers only the random-draw claim about this paper.",
+    "timeline": [
+      {
+        "at": "2026-12-07",
+        "event": "The group posted its first card on the replication files, on firm variables with distributions real firm records do not produce; it says a thread on X had raised the pattern in trained firms' sales the same day.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1086--719277"
+      },
+      {
+        "at": "2026-12-14",
+        "event": "The random-draw finding was reviewed by Dan Elton and the authors were emailed, according to the page's timeline.",
+        "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1086--719277#misc-ai-audits--seed-recovery"
+      },
+      {
+        "at": "2026-12-17",
+        "event": "The finding was published; Dan Elton linked it in a comment on Retraction Watch the same day.",
+        "source": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1086--719277#misc-ai-audits--seed-recovery",
+        "title": "Potential issue(s) found in “The Dynamics and Spillovers of Management Interventions: Evidence from the Training Within Industry Program”",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2027-01-02T13:45:00Z",
+        "quote": "In war_variables.dta , 125,227 to 125,229 of the 125,229 firm-years with data match for each variable, to the rounding of the stored numbers.",
+        "relevance": "The claim and its counts."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1086--719277#misc-ai-audits--seed-recovery",
+        "title": "Same page: the group's caveat",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2027-01-02T13:45:00Z",
+        "quote": "These are leads for the authors and the journal, not a finding of misconduct. The most likely honest explanation is that these variables were filled in with simulated values in Stata, for example to stand in for missing or confidential items or as placeholders while the code was written, and that the simulated values stayed in the files used for the published tables. The package does not say so.",
+        "relevance": "The claimant's own caveat and its suggested honest explanation."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1086--719277#misc-ai-audits--seed-recovery",
+        "title": "Same page: which published results use the values",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": "2026-12-17",
+        "retrieved_at": "2027-01-02T13:45:00Z",
+        "quote": "These feed Table 1, the balance tests of Table 2 (and Tables A2 and C2), and the log-investment results of Tables A6 and A7.",
+        "relevance": "Why the claim concerns the published paper and not only a data file."
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1086--719277",
+        "title": "Same page: standing disclaimer",
+        "publisher": "Metascience Observatory",
+        "kind": "claim",
+        "published_at": null,
+        "retrieved_at": "2027-01-02T13:45:00Z",
+        "quote": "Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities.",
+        "relevance": "The group's general caveat."
+      },
+      {
+        "url": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/",
+        "title": "More papers by UCLA economist under question after AER retraction",
+        "publisher": "Retraction Watch",
+        "kind": "news",
+        "published_at": "2026-12-09",
+        "retrieved_at": "2027-01-02T13:45:00Z",
+        "quote": "a 2022 JPE paper that seems to include unlikely statistical properties",
+        "relevance": "Independent outlet reporting that commenters had raised concerns about the paper; a reader comment on the same page, from Dan Elton on 17 December 2026, links the finding."
+      }
+    ],
+    "open_questions": [
+      "No reply from either author has been found. The group's page says the authors were emailed on 14 December 2026 and lists the journal as not yet emailed.",
+      "Crossref listed no correction, expression of concern or retraction for the paper on 2 January 2027.",
+      "The claim says the files contain generated values; it does not say who produced the files or how they came to be used. Nothing on record attributes them to either author.",
+      "Nicola Bianchi's institution is not given in the sources read.",
+      "The group says its Stata reconstruction was checked against Stata's own output, but Stata was not run on the package's data. No independent reproduction has been found."
+    ],
+    "reviewed_at": "2027-01-02T13:55:24Z"
+  }
+]

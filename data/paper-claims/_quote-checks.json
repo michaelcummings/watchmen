@@ -71,6 +71,16 @@
   "http": "200 text/html; charset=UTF-8",
   "source": "https://ori.hhs.gov/content/case-summary-brigidi-gian-stefano"
  },
+ "chaiprasongsuk-2020-ijms-hydroxylumisterols-keratinocytes": {
+  "key": "e9b7a30b4a701ee6",
+  "checked_at": "2027-01-02T13:55:39.714Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "via": "the page itself",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925653/"
+ },
  "dannenberg-subbaramaiah-2023-weill-cornell": {
   "key": "2e8b6be958ae28c1",
   "checked_at": "2026-12-31T14:58:41.657Z",
@@ -308,6 +318,16 @@
   "how": "the whole quote is on the page",
   "http": "200 application/pdf",
   "source": "https://boardoftrustees.stanford.edu/wp-content/uploads/sites/5/2023/07/Scientific-Panel-Final-Report.pdf"
+ },
+ "thada-2021-ijms-tlr4-tlr8-tuberculosis": {
+  "key": "7f9af8f8a50b7e6f",
+  "checked_at": "2027-01-02T13:55:39.542Z",
+  "fetched": true,
+  "ok": true,
+  "how": "the whole quote is on the page",
+  "http": "200 text/html; charset=utf-8",
+  "via": "the page itself",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930741/"
  },
  "vaitiekenas-2020-science-full-shell-nanowires": {
   "key": "12073ebb304f4d95",
